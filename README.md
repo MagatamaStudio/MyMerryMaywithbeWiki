@@ -38,9 +38,6 @@ mkdocs.yml                 mkdocs 配置（含 nav）
 ## 部署
 
 推送 `main` 后由 `.github/workflows/pages.yml` 把 `site/` 发布到 GitHub Pages。
-首次需要在 Settings → Pages → Build and deployment → Source 选 **GitHub Actions**。
-
-站点地址形如 `https://<用户名>.github.io/MyMerryMaywithbeWiki/`。
 
 ## 已知问题
 
