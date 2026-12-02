@@ -35,15 +35,6 @@ site/                      构建好的静态站点（GitHub Pages 直接发布�
 mkdocs.yml                 mkdocs 配置（含 nav）
 ```
 
-## 本地预览
-
-```bash
-python -m http.server 8788
-# 打开 http://127.0.0.1:8788/site/
-```
-
-也可以 `pip install mkdocs-material && mkdocs serve`，或直接用任意 Markdown 查看器打开 `docs/`。
-
 ## 部署
 
 推送 `main` 后由 `.github/workflows/pages.yml` 把 `site/` 发布到 GitHub Pages。
