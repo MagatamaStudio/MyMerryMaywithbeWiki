@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D12 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>D12</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a> ｜ 源文件 <code>D12.txt</code> ｜ 日文 199 行 ｜ 中文 199 行
+｜ 出场：浩人、草津みのり</p>
+</blockquote>
+<blockquote>
+<p>中日对照：199 / 199 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p>明るいうちに来週予定の授業の準備は済ませた。</p>
+<blockquote>
+<p>趁天还亮，我把下周要上的课备好了。</p>
+</blockquote>
+<p>忙しかったり、何かに集中できたせいで良い気分転換にもなった。</p>
+<blockquote>
+<p>也许是因为忙起来、专心做事的缘故，心情转换得不错。</p>
+</blockquote>
+<p>篠片さんは、まだ戻ってきていない。</p>
+<blockquote>
+<p>筱片还没回来。</p>
+</blockquote>
+<p>レゥちゃんに関しても、連絡がまだだったから、なにもわからない。</p>
+<blockquote>
+<p>蕾那边也还没有联络，什么情况都不知道。</p>
+</blockquote>
+<p>久しぶりの一人の時間。</p>
+<blockquote>
+<p>久违的一个人待着。</p>
+</blockquote>
+<p>気が落ち着く、と言えなくもないけど、今となっては一人でいる事の孤独感の方が大きいような気がする。</p>
+<blockquote>
+<p>虽然也能说让人感到安心，但到了现在，感觉还是独自一人的孤独感更强烈一些。</p>
+</blockquote>
+<p>ここの町に来てから、他人と一緒にいる事の楽しさを実感してきたからだろうか。</p>
+<blockquote>
+<p>大概是来到这座小镇后，体会到和别人在一起的快乐了吧。</p>
+</blockquote>
+<p>……珍しく電話だ。間違い電話だろうか？</p>
+<blockquote>
+<p>…难得响了电话。是打错了吗？</p>
+</blockquote>
+<p><strong>【浩人】</strong>「はい。もしもし」</p>
+<blockquote>
+<p>「喂，您好」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……草津です」</p>
+<blockquote>
+<p>「…我是草津」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。草津さん、岸森だけど。どうした？」</p>
+<blockquote>
+<p>「啊，草津同学，我是岸森。怎么了？」</p>
+</blockquote>
+<p>努めて明るい声を出してみる。</p>
+<blockquote>
+<p>我尽量用开朗的声音回话。</p>
+</blockquote>
+<p>そっちの方が彼女も気が楽だろう。</p>
+<blockquote>
+<p>这样她也能轻松一点。</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……あの、よければ会えますか？」</p>
+<blockquote>
+<p>「…那个，如果方便的话，能见一面吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……なにかあったのか？」</p>
+<blockquote>
+<p>「…发生什么事了吗？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「あ、ううん。何も。暇なら気晴らしにどう？　と思って」</p>
+<blockquote>
+<p>「啊，没有。没什么。就是有空的话，出来换换心情吗？我是这么想的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。構わないよ。どうすればいい？」</p>
+<blockquote>
+<p>「嗯，没关系。要怎么做？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「待ち合わせで。いいですか？」</p>
+<blockquote>
+<p>「在车站碰头。可以吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ははは、なんだかデートみたいだな。いいよ」</p>
+<blockquote>
+<p>「哈哈哈，感觉好像约会一样啊。好啊」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……バス停で待ってます。お願いします。それじゃ」</p>
+<blockquote>
+<p>「…我在公交站等你。拜托了。再见」</p>
+</blockquote>
+<p>……草津さんは、軽口に乗ってこなかった。</p>
+<blockquote>
+<p>…草津没有接我的玩笑。</p>
+</blockquote>
+<p>普段なら気にならないような事だったけど、状況が状況だ。</p>
+<blockquote>
+<p>平常根本不会在意的小事，现在却让我不安。</p>
+</blockquote>
+<p>適当に身支度を整えて、慌てて公民館を出る。</p>
+<blockquote>
+<p>我随便收拾了一下，慌忙离开公民馆。</p>
+</blockquote>
+<p>すでに草津さんは、バス停に来ていた。</p>
+<blockquote>
+<p>草津已经在公交站了。</p>
+</blockquote>
+<p>屋根つきの古びた待合所には入らず、停留所を示す標識の傍に立っている。</p>
+<blockquote>
+<p>她没有进有屋顶的老旧候车亭，就站在站牌旁边。</p>
+</blockquote>
+<p>表情は硬く、電話口の声そのままだった。</p>
+<blockquote>
+<p>表情很僵硬，和电话里的声音一样。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「草津さん、待った？」</p>
+<blockquote>
+<p>「草津同学，等很久了？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……ううん。今来たところだから」</p>
+<blockquote>
+<p>「…没有。我也刚到」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どうする？　どこか、お茶でも……って、ここじゃ何もないか」</p>
+<blockquote>
+<p>【浩人」「要怎么办？找个地方喝茶…啊，这里好像也没有」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「商店街まで行くか？」</p>
+<blockquote>
+<p>「要不要走到商店街？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ううん……いい」</p>
+<blockquote>
+<p>「不用…没关系」</p>
+</blockquote>
+<p>彼女の顔が浮かない。</p>
+<blockquote>
+<p>她的脸色很差。</p>
+</blockquote>
+<p>草津さんは無言のまま歩き始めた。</p>
+<blockquote>
+<p>草津默默走了起来。</p>
+</blockquote>
+<p>オレはそれについては何も言わず、彼女の横に並ぶ。</p>
+<blockquote>
+<p>我什么也没问，跟在她身旁。</p>
+</blockquote>
+<p>夕焼けがオレ達の横から照らされ、長い影がついてまわった。</p>
+<blockquote>
+<p>夕阳从我们侧面照来，拉出长长的影子。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……何かあったか？」</p>
+<blockquote>
+<p>「…发生什么事了吗？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「どうしてそう思うの？」</p>
+<blockquote>
+<p>「你为什么这么觉得？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「呼び出すには訳があるだろ」</p>
+<blockquote>
+<p>「主动找我，肯定有原因吧」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「サブ」</p>
+<blockquote>
+<p>「萨布」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え？」</p>
+<blockquote>
+<p>「哎？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「サブじゃあたしの横を歩くには役不足だと思ったから。それだけ」</p>
+<blockquote>
+<p>「我觉得萨布陪在我身边还不够。就这样而已」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「役者不足の間違いだろ？　……それじゃあ君がサブに釣り合わないことになる」</p>
+<blockquote>
+<p>【浩人」「你是想说配不上吧？…那这样反而是你配不上萨布了」</p>
+</blockquote>
+<p>そこで初めて、彼女は笑顔を作った。</p>
+<blockquote>
+<p>她第一次露出了一点笑容。</p>
+</blockquote>
+<p>自嘲的な笑いだろうと、今は構わない気がする。</p>
+<blockquote>
+<p>就算是自嘲的笑，现在我也不在乎。</p>
+</blockquote>
+<p>でも……それでさえ一瞬のことで、草津さんはまた、沈んだ声と顔を取り戻した。</p>
+<blockquote>
+<p>但是…那也只是一瞬间，草津又恢复了沉重的表情和声音。</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……前も聞いたよ」</p>
+<blockquote>
+<p>「…我之前也问过」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「サブだけじゃない。みんな心配してる」</p>
+<blockquote>
+<p>「不只是萨布。大家都在担心你」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……どうして？」</p>
+<blockquote>
+<p>「…为什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それがわからないなら、勉強不足だよ、人生のな」</p>
+<blockquote>
+<p>「连这都不懂，你的人生课学得还不够啊」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「…………」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p>浮かない顔の理由は、一つしかない。</p>
+<blockquote>
+<p>她心情不好的理由只有一个。</p>
+</blockquote>
+<p>おじいさんだ。その事が彼女の心を占めているに違いない。</p>
+<blockquote>
+<p>是爷爷。这件事一定占据了她全部的心。</p>
+</blockquote>
+<p>しかし彼女はその事については触れてこない。</p>
+<blockquote>
+<p>但她却完全不提。</p>
+</blockquote>
+<p>もしかしたら、呼び出されたオレも場違いかもしれない。</p>
+<blockquote>
+<p>或许，连我这个被叫来的人，在这里也是多余的。</p>
+</blockquote>
+<p><strong>【みのり】</strong>「せんせい、ごめんなさい。忙しいのに呼び出したりして」</p>
+<blockquote>
+<p>「老师，对不起。明明你很忙，还叫你出来」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「いいよ、気にすんな。これも勉強だよ」</p>
+<blockquote>
+<p>「没事，别在意。这也是学习啊」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……勉強？」</p>
+<blockquote>
+<p>「…学习？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。『教師』という職業のな」</p>
+<blockquote>
+<p>「嗯。作为『老师』的学习」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……そうなんだ」</p>
+<blockquote>
+<p>「…是吗」</p>
+</blockquote>
+<p>彼女の負担にならないように選んだ言葉が、結局は逆効果だとすぐに気づく。</p>
+<blockquote>
+<p>我为了不给她负担说的话，却反而起了反效果。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ……いや、すまん。別にそういう意味じゃ」</p>
+<blockquote>
+<p>「啊…不，抱歉。我不是那个意思」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「あのね、せんせい、聞きたい事があるの」</p>
+<blockquote>
+<p>「那个，老师，我有件事想问你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なに？」</p>
+<blockquote>
+<p>「什么事？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……内緒の話、なんだけど」</p>
+<blockquote>
+<p>「…是秘密的事」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「オレがおしゃべりだと思うか？」</p>
+<blockquote>
+<p>「你觉得我是大嘴巴吗？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「そうじゃないけど……迷惑だと思ったら、いいから」</p>
+<blockquote>
+<p>「不是的…可是如果你觉得麻烦，就直说好了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんな事思うわけないだろ。言ってみろよ」</p>
+<blockquote>
+<p>【浩人」「我怎么会那么想。你说吧」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「うん、あのね……どうして、命って限りがあるの？」</p>
+<blockquote>
+<p>「嗯，那个…为什么，生命是有限的呢？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…哎？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「せんせいを目指しているなら知っているでしょ？　ねえ、どうして？」</p>
+<blockquote>
+<p>「你想当老师，一定知道吧？呐，为什么？」</p>
+</blockquote>
+<p>そんなの判るわけない。なんて答えたらいいかわからない。</p>
+<blockquote>
+<p>这种问题我怎么可能知道。我不知道该怎么回答。</p>
+</blockquote>
+<p>オレが答えに迷っていると草津さんはさらに表情を曇らせてゆく。</p>
+<blockquote>
+<p>我正犹豫着，草津的表情更加阴沉了。</p>
+</blockquote>
+<p>草津さんは別に生物学の質問をしているわけじゃない。</p>
+<blockquote>
+<p>草津并不是在问我生物学的问题。</p>
+</blockquote>
+<p>その答えがわかるなら、世の中はもっと幸福になっている。</p>
+<blockquote>
+<p>如果这种问题有答案，世界会幸福更多。</p>
+</blockquote>
+<p>オレは、情けないが答えずに無言でいた。</p>
+<blockquote>
+<p>尽管很难堪，我还是沉默着，没有回答。</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……ごめんなさい。無理な事聞いちゃって」</p>
+<blockquote>
+<p>「…对不起。我问了不可能回答的问题」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……オレこそ答えられなくてごめん」</p>
+<blockquote>
+<p>「…是我没能回答，对不起」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……じっちゃん」</p>
+<blockquote>
+<p>「…爷爷」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…哎？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「じっちゃん、自分で起き上がれなくなっちゃったの。あたしが身体を支えて起こしているんだけど、じっちゃんの身体が日を追うごとに軽くなるの」</p>
+<blockquote>
+<p>「爷爷，已经没办法自己起身了。我要扶着他才能坐起来，可是爷爷的身体一天比一天轻」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そうか」</p>
+<blockquote>
+<p>「…是吗」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「なんだかね、じっちゃんの命が少しずつ……」</p>
+<blockquote>
+<p>「总觉得，爷爷的生命正在一点点…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「草津さん！　……君が希望を失ったら、おじいさんは何を支えにすればいい？」</p>
+<blockquote>
+<p>「草津同学！…如果你失去希望，爷爷要靠什么支撑下去？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……そうだよね。ごめん」</p>
+<blockquote>
+<p>「…说得也是呢。对不起」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「謝る相手はオレじゃない」</p>
+<blockquote>
+<p>【浩人」「你不该跟我道歉」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「そっか……」</p>
+<blockquote>
+<p>「是吗…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……オレこそごめん。他人なのに、偉そうな事を言って。何も力になってあげられないのに」</p>
+<blockquote>
+<p>「…该道歉的是我。明明是外人，还说大话。却什么忙也帮不上」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ううん。そんな事ないよ。あたし、これでも感謝しているんだよ」</p>
+<blockquote>
+<p>「没有。才不是那样。我真的，很感谢你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「感謝？　どうして？」</p>
+<blockquote>
+<p>「感谢？为什么？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「だって、本音を言えるのはせんせいだけだもん」</p>
+<blockquote>
+<p>「因为，只有在老师面前，我才能说真心话」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか……」</p>
+<blockquote>
+<p>「是吗…」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「他の誰にもいえないよ。こんな愚痴」</p>
+<blockquote>
+<p>「我跟谁都不能说。这种抱怨」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「この町の人や家族には『絆』が強すぎて言えないよ……」</p>
+<blockquote>
+<p>「这座小镇的人、家人，我们之间的『羁绊』太深了，我说不出口…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……絆」</p>
+<blockquote>
+<p>「…羁绊」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「そう。今ある幸福が永遠だって信じる事の大切さと、そんな事はある訳がないという現実を見る大切さ、その両方を見るには『絆』が強すぎるよ」</p>
+<blockquote>
+<p>「嗯。相信现在的幸福会永远持续的重要，和看清不可能永远幸福的现实的重要，两边都要看的话，羁绊就太重了」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「だって、じっちゃんとは永遠に一緒にいたいもん……例えそれが不可能だと思っても、そう願いたいもん」</p>
+<blockquote>
+<p>「因为，我想永远和爷爷在一起…就算明明知道不可能，我还是想这么许愿」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ね、せんせい、そんな事を願うあたしはいけない子なの？　それに気づいても、希望を持たなきゃいけないの？　現実に目を向けるのは罪なの？　永遠の命を願うのは罪なの？」</p>
+<blockquote>
+<p>「呐，老师，许愿这种事的我是坏孩子吗？就算明白现实，也必须抱有希望吗？面对现实是一种罪吗？渴望永恒的生命是一种罪吗？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「そんなありえない夢をじっちゃんに求めちゃいけないの？」</p>
+<blockquote>
+<p>「我不该对爷爷奢求这种不可能的梦吗？」</p>
+</blockquote>
+<p>……彼女は泣くのを必死にこらえていた。</p>
+<blockquote>
+<p>…她拼命忍着不哭。</p>
+</blockquote>
+<p>彼女の祖父を通じて知ってしまった罪に怯えていた。</p>
+<blockquote>
+<p>她在害怕透过爷爷得知的那份残酷。</p>
+</blockquote>
+<p>同時に、オレがあまりにも無力な事を自覚させられる。</p>
+<blockquote>
+<p>同时，我也被迫意识到自己有多无力。</p>
+</blockquote>
+<p>彼女の持っている重さというものを、全て共有する事ができないもどかしさ。</p>
+<blockquote>
+<p>我无法分担她心中全部的重量，这种焦虑。</p>
+</blockquote>
+<p>オレは期間限定の見習い教師。</p>
+<blockquote>
+<p>我只是个限期的实习老师。</p>
+</blockquote>
+<p>悲しい事に限られた期間の間、彼女を見守る事しかできない。</p>
+<blockquote>
+<p>可悲的是，我只能在有限的时间里陪着她。</p>
+</blockquote>
+<p>そう、限られた間しかできない。</p>
+<blockquote>
+<p>对，只有有限的时间。</p>
+</blockquote>
+<p>優しく手を握る</p>
+<blockquote>
+<p>轻轻握住她的手</p>
+</blockquote>
+<p>励ます</p>
+<blockquote>
+<p>鼓励她</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……あ」</p>
+<blockquote>
+<p>「…啊」</p>
+</blockquote>
+<p>オレは彼女の手を優しく握った。</p>
+<blockquote>
+<p>我轻轻握住了她的手。</p>
+</blockquote>
+<p>彼女は小さな声を出して驚いたが、それ以上何も言わなかった。</p>
+<blockquote>
+<p>她小声惊呼了一下，却没有再说话。</p>
+</blockquote>
+<p>こんなことで、彼女の気持ちをいたわる事なんかできないのも知っている。</p>
+<blockquote>
+<p>我也知道，这样根本安慰不了她。</p>
+</blockquote>
+<p>しかしこれしかできない。</p>
+<blockquote>
+<p>可是我只能这么做。</p>
+</blockquote>
+<p>オレが彼女に対して発する全ての言葉は軽薄そうに見えて止まないから。</p>
+<blockquote>
+<p>因为不管我说什么，听起来都很轻浮。</p>
+</blockquote>
+<p>固い殻の中に閉じこもってしまった彼女の心に、オレの体温を伝えるために。</p>
+<blockquote>
+<p>只为了把我的温度，传给她封闭在硬壳里的心。</p>
+</blockquote>
+<p>君は孤独じゃないとわからせるために。</p>
+<blockquote>
+<p>只为了让她知道，你不是一个人。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「少なくとも、オレは草津さんが心配だ」</p>
+<blockquote>
+<p>「至少，我很担心你，草津同学」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「あたし……が？」</p>
+<blockquote>
+<p>「我…？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。なんだか見ていて辛い」</p>
+<blockquote>
+<p>「嗯。看着你，我很难受」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「本当に辛いのはあたしじゃないよ……」</p>
+<blockquote>
+<p>「真正难受的人不是我啊…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうやって、強がっている様が辛いんだよ。泣きたい時には涙を流して泣けばいいじゃないか」</p>
+<blockquote>
+<p>「我就是看你这样逞强，才难受。想哭的时候，哭出来就好了啊」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……だって」</p>
+<blockquote>
+<p>「…可是」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だってじゃない」</p>
+<blockquote>
+<p>【浩人」「没有可是」</p>
+</blockquote>
+<p>オレは彼女の手をすこし強く握った。</p>
+<blockquote>
+<p>我稍微用力握紧她的手。</p>
+</blockquote>
+<p>ぴくんと彼女の身体が反応する。</p>
+<blockquote>
+<p>她的身体轻轻抖了一下。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それすらもガマンしてたら、どうするんだ？」</p>
+<blockquote>
+<p>「连哭都要忍，你要怎么办？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……せんせい」</p>
+<blockquote>
+<p>「…老师」</p>
+</blockquote>
+<p>おずおずと、彼女の手はオレの手から離れた。</p>
+<blockquote>
+<p>她怯生生地，把手从我手中抽开。</p>
+</blockquote>
+<p>その仕草に少し戸惑いの色が見られる。</p>
+<blockquote>
+<p>那个动作里，能看出一丝困惑。</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……ありがとう。でもね、泣くのはもう少し後にする」</p>
+<blockquote>
+<p>「…谢谢你。但是，我要再等一下再哭」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「草津さん……」</p>
+<blockquote>
+<p>「草津同学…」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「もっともっと、本当に泣きたい時がやってきたら、泣く事にする」</p>
+<blockquote>
+<p>「等我真的、真的想哭的时候，我再哭」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「無理しなくてもいいんだぞ？」</p>
+<blockquote>
+<p>「你不用勉强自己啊？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ううん。無理なんかしてないよ。その時がやってきたらせんせい、その時はせんせいの胸、貸してくれる？」</p>
+<blockquote>
+<p>「没有。我没有勉强。到那时候，老师，可以借我你的肩膀吗？」</p>
+</blockquote>
+<p>即答できないオレの事を見透かし、彼女は涙目でくすりと笑った。</p>
+<blockquote>
+<p>她看穿了无法立刻回答的我，含泪轻轻笑了。</p>
+</blockquote>
+<p>そして、少しはにかみながら笑みを浮かべる。</p>
+<blockquote>
+<p>然后，有些害羞地露出微笑。</p>
+</blockquote>
+<p>彼女はついと一歩下がり、背筋を伸ばしてオレを見つめた。</p>
+<blockquote>
+<p>她轻轻后退一步，挺直背看着我。</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ありがと。またなんかあったら相談していい？」</p>
+<blockquote>
+<p>「谢谢。下次有事，还能找你商量吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。いつでも」</p>
+<blockquote>
+<p>「嗯。随时都可以」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「うん。じゃあ、せんせい、ばいばい」</p>
+<blockquote>
+<p>「嗯。那，老师，拜拜」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ……あ、草津さん！」</p>
+<blockquote>
+<p>「嗯…啊，草津同学！」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……なに？」</p>
+<blockquote>
+<p>「…怎么了？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「また何かあったら電話しろよ」</p>
+<blockquote>
+<p>「再有什么事，就打电话给我」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「何もなくても電話しろよ」</p>
+<blockquote>
+<p>「就算没事，也可以打」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……え？」</p>
+<blockquote>
+<p>「…哎？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「サブよりもオレのほうが気晴らしになるんだったら、な」</p>
+<blockquote>
+<p>「如果我比萨布更能让你散心的话」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……うん。ありがと」</p>
+<blockquote>
+<p>「…嗯。谢谢你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。じゃあまたな」</p>
+<blockquote>
+<p>「嗯。那再见」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「うん。じゃあね」</p>
+<blockquote>
+<p>「嗯。拜拜」</p>
+</blockquote>
+<p>草津さんはゆっくりと振り向いて家路へとついた。</p>
+<blockquote>
+<p>草津慢慢转身，朝家里走去。</p>
+</blockquote>
+<p>彼女は途中で一回だけ振り返って手を振った。</p>
+<blockquote>
+<p>她在路上只回头一次，朝我挥了挥手。</p>
+</blockquote>
+<p>オレは彼女の姿が見えなくなるまでずっと見送っていた。</p>
+<blockquote>
+<p>我一直目送她，直到看不见为止。</p>
+</blockquote>
+<p>まるでそうする事で彼女の力になればいいと願いながら。</p>
+<blockquote>
+<p>仿佛这样做，就能成为她的力量，我这么祈祷着。</p>
+</blockquote>
+<p>ずっと、見送っていた。</p>
+<blockquote>
+<p>一直，目送着她。</p>
+</blockquote>
+<p>それを見届けてから、公民館へ向かって歩き出す。</p>
+<blockquote>
+<p>确认她到家后，我才转身走向公民馆。</p>
+</blockquote>
+<p>そろそろレゥちゃんを迎えに行く時間だから、篠片さんも戻ってる頃だろう。</p>
+<blockquote>
+<p>差不多该去接蕾了，筱片应该也回来了。</p>
+</blockquote>
+<p>レゥちゃんの方へ気持ちを切り替えようとはしてみたけど、すぐには無理そうだった。</p>
+<blockquote>
+<p>我试着把心情切换到蕾的事上，却没办法马上做到。</p>
+</blockquote>
+<p>なにか力になれることはないだろうかと、考えながら帰り道を進んでいたが、結局は上手い考えなど浮かぶはずもない。</p>
+<blockquote>
+<p>我一边走一边想，有没有什么能帮到她的事，结果却什么也想不出来。</p>
+</blockquote>
+<p>すくなくとも、彼女の悩みを払拭できることなど、何もない。</p>
+<blockquote>
+<p>至少，我没有任何能消除她烦恼的办法。</p>
+</blockquote>
+<p>だからこそ、彼女の力になれないかと、ずっと考えていた。</p>
+<blockquote>
+<p>正因为这样，我才一直想着，能不能为她做点什么。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……ひとりで抱え込むなよ」</p>
+<blockquote>
+<p>「…别一个人扛着」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……けどさ」</p>
+<blockquote>
+<p>「…可是」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「少なくとも、心配しているのは君だけじゃない」</p>
+<blockquote>
+<p>「至少，担心你的人不只有你一个」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「そんなの、わかってるよ」</p>
+<blockquote>
+<p>「那种事，我知道」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「君のおじいさんは幸せだと思う」</p>
+<blockquote>
+<p>「我觉得你的爷爷很幸福」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「そうか、な」</p>
+<blockquote>
+<p>「是吗」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「いろんな人に見守られている。そして君を始めとした多くの人が心配している」</p>
+<blockquote>
+<p>「他被很多人守护着。包括你在内，很多人都在担心他」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だから、今見える事だけで判断するのは、きっと愚かだ」</p>
+<blockquote>
+<p>「所以，只看眼前的情况来判断，一定是不对的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……すごく曖昧だけど、オレはそう思う」</p>
+<blockquote>
+<p>【浩人」「…虽然很模糊，但我是这么想的」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「せんせいは？」</p>
+<blockquote>
+<p>「老师呢？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「もちろんオレも心配している。まだ出会って短い間だけど、お世話になってるからな」</p>
+<blockquote>
+<p>【浩人」「当然我也担心。虽然认识不久，但他很照顾我」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そして……君のことも心配してる」</p>
+<blockquote>
+<p>「而且…我也担心你」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……うん、わかってる。せんせい、ありがとう」</p>
+<blockquote>
+<p>「…嗯，我知道。老师，谢谢你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「気にするな」</p>
+<blockquote>
+<p>「别在意」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「なんだか愚痴を言いたかったんだ」</p>
+<blockquote>
+<p>「我只是，好想把心里的话说出来」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それならまた愚痴を言いに来いよ。それと」</p>
+<blockquote>
+<p>「那下次想说就再来找我。还有」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「なに？」</p>
+<blockquote>
+<p>「嗯？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「勉強もしっかりしろよ。テスト近いんだろ？」</p>
+<blockquote>
+<p>「也要好好念书。考试快到了吧？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……そうだね」</p>
+<blockquote>
+<p>「…说得也是呢」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「オレがいる間なら勉強見てやるから」</p>
+<blockquote>
+<p>「我在的话，可以帮你辅导」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「あたし、せんせいの担当の公民は得意だからいらない」</p>
+<blockquote>
+<p>「我最擅长老师教的公民课，不用啦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なら、他の教科でもさ、なんでもいいから」</p>
+<blockquote>
+<p>「那其他科目也可以，随便什么」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「英語とか、できるの？」</p>
+<blockquote>
+<p>「英语之类的，你会吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……がんばるよ」</p>
+<blockquote>
+<p>「…我会努力」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ははは。せんせいのお世話にならないようにがんばる。せんせい、ありがと」</p>
+<blockquote>
+<p>「哈哈哈。我会努力不让老师操心的。老师，谢谢你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「いいや、大した事はしてないから」</p>
+<blockquote>
+<p>「不会，我没做什么」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「ううん…………そんなことない、あの」</p>
+<blockquote>
+<p>「没有…不是的，那个」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ん？」</p>
+<blockquote>
+<p>「嗯？」</p>
+</blockquote>
+<p><strong>【みのり】</strong>「……ううん、やっぱいいや。なんでもない」</p>
+<blockquote>
+<p>【实里」「…没有，还是算了。没什么」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか？」</p>
+<blockquote>
+<p>「是吗？」</p>
+</blockquote>
+<p>オレは彼女と別れた後、くるりと振り返り歩き出した。</p>
+<blockquote>
+<p>和她分开后，我转身走了起来。</p>
+</blockquote>
+<p>途中一回振り返ったら草津さんが立ち尽くしてオレを見送ってくれていた。</p>
+<blockquote>
+<p>中途回头一次，看到草津还站在原地目送我。</p>
+</blockquote>
+<p>その視線を背に受けたまま、公民館へ向かって歩き出す。</p>
+<blockquote>
+<p>我背着她的视线，走向公民馆。</p>
+</blockquote>
+<p>そろそろレゥちゃんを迎えに行く時間だから、篠片さんも戻ってる頃だろう。</p>
+<blockquote>
+<p>差不多该去接蕾了，筱片应该也回来了。</p>
+</blockquote>
+<p>レゥちゃんの方へ気持ちを切り替えようとはしてみたけど、すぐには無理そうだった。</p>
+<blockquote>
+<p>我试着把心情切换到蕾的事上，却没办法马上做到。</p>
+</blockquote>
+<p>なにか力になれることはないだろうかと、考えながら帰り道を進んでいたが、結局は上手い考えなど浮かぶはずもない。</p>
+<blockquote>
+<p>我一边走一边想，有没有什么能帮到她的事，结果却什么也想不出来。</p>
+</blockquote>
+<p>すくなくとも、彼女の悩みを払拭できることなど、何もない。</p>
+<blockquote>
+<p>至少，我没有任何能消除她烦恼的办法。</p>
+</blockquote>
+<p>だからこそ、彼女の力になれないかと、ずっと考えていた。</p>
+<blockquote>
+<p>正因为这样，我才一直想着，能不能为她做点什么。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

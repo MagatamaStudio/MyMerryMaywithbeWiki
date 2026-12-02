@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D07 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>D07</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a> ｜ 源文件 <code>D07.txt</code> ｜ 日文 198 行 ｜ 中文 198 行
+｜ 出场：篠片由真、レゥ、浩人、恭平</p>
+</blockquote>
+<blockquote>
+<p>中日对照：198 / 198 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p><strong>【由真】</strong>「レゥちゃーん！　はやくしないと先にお風呂いっちゃうよー！」</p>
+<blockquote>
+<p>「蕾！再不快点我就先去洗澡咯！」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あうぅ、もうちょっとー！」</p>
+<blockquote>
+<p>「呜…再等一下啦！」</p>
+</blockquote>
+<p><strong>【由真】</strong>「まったく」</p>
+<blockquote>
+<p>「真是的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「まあまあ……大目に見てやれよ、あの子も頑張っているんだから」</p>
+<blockquote>
+<p>「好了好了…就多包容她一下吧，那孩子也很努力了」</p>
+</blockquote>
+<p><strong>【由真】</strong>「だれかしら？」</p>
+<blockquote>
+<p>「你是谁啊？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ちょっと、オレが見てくるよ」</p>
+<blockquote>
+<p>「等一下，我去看看」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「はい……どちらさまです？」</p>
+<blockquote>
+<p>「您好…请问是哪位？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「オレだ」</p>
+<blockquote>
+<p>「是我」</p>
+</blockquote>
+<p>その声を聞いて、何か変な胸騒ぎを感じ、急いでドアの鍵を外した。</p>
+<blockquote>
+<p>听到那个声音，心里莫名一阵不安，我连忙打开了门锁。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「すまんな、こんな時間に」</p>
+<blockquote>
+<p>「抱歉啊，这么晚过来」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……なんの用ですか？」</p>
+<blockquote>
+<p>「…请问有什么事吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「おいおい、そんな警戒しなくてもいいだろ、少しいいか？」</p>
+<blockquote>
+<p>「喂喂，不用这么戒备吧，耽误你一下可以吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「またですか？」</p>
+<blockquote>
+<p>「又来吗？」</p>
+</blockquote>
+<p>その質問に、面倒くさいのか、その必要性を感じなかったのか……</p>
+<blockquote>
+<p>对于这个问题，他不知是觉得麻烦，还是认为没有回答的必要…</p>
+</blockquote>
+<p>どちらにせよ、彼は答えなかった。</p>
+<blockquote>
+<p>无论如何，他都没有回应。</p>
+</blockquote>
+<p>そして一言言った。</p>
+<blockquote>
+<p>然后只说了一句话。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え？　オレですか？　レゥちゃんじゃなくて？」</p>
+<blockquote>
+<p>「哎？是我吗？不是蕾吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥなら毎日いやになるほど調べている。今日は浩人に用があるんだよ」</p>
+<blockquote>
+<p>「蕾的话我每天都调查到烦。今天我有事找你，浩人」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「はあ」</p>
+<blockquote>
+<p>「是吗」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「どうだ？　外で？」</p>
+<blockquote>
+<p>「怎么样？出去说？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「こんな時間だって言うのに暑いな」</p>
+<blockquote>
+<p>「明明都这么晚了，还这么热啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……ええ」</p>
+<blockquote>
+<p>「…是啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「なんだ寡黙だな、今更無口な男がもてると信じているのか？」</p>
+<blockquote>
+<p>「怎么这么沉默，现在还相信沉默寡言的男生会受欢迎吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「いや」</p>
+<blockquote>
+<p>「不」</p>
+</blockquote>
+<p>正直言って彼は苦手だ。</p>
+<blockquote>
+<p>老实说，我很不擅长应付他。</p>
+</blockquote>
+<p>オレの全てを上回る言動で、しかもそれを自覚しているような感じがある。</p>
+<blockquote>
+<p>他的言行处处压过我一头，而且还一副心知肚明的样子。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「とにかく、取って食わないから安心しろ」</p>
+<blockquote>
+<p>「总之，我不会吃了你，放心吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どうして、こんな時間に？」</p>
+<blockquote>
+<p>「为什么，要在这种时候过来？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ん、ああ……ちょっとな」</p>
+<blockquote>
+<p>「嗯，啊…有点事」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「まさかレゥちゃんに何か！」</p>
+<blockquote>
+<p>「难道蕾她出了什么事！」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「考えすぎだ」</p>
+<blockquote>
+<p>「你想太多了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……ちなみに……あの初日の事故以来、何かあったんですか？」</p>
+<blockquote>
+<p>「…对了…自从第一天那场事故之后，发生什么事了吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いや、何も。問題なしだ。オレ達がレゥを不必要にいじる気がないのを感じたのか、内部のシステムは自由に見させてくれる」</p>
+<blockquote>
+<p>「不，什么都没有。没问题。我们没有要无端刁难蕾的意思，系统内部也允许我们自由查看」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ただし、見せてくれるだけだがな」</p>
+<blockquote>
+<p>「不过，也就只是允许查看而已」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…哎？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いじろうとすると、途端にあの時の予兆が起こるんだよ」</p>
+<blockquote>
+<p>「一旦想要动手修改，当时那种预兆就会立刻出现」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「まるでレゥちゃんが無意識に拒否するみたいだ」</p>
+<blockquote>
+<p>「简直就像蕾在无意识中抗拒一样」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「まあな。ちなみにお前、詳しいのか？　……ってそんな顔してないな」</p>
+<blockquote>
+<p>「算是吧。对了，你对这方面很了解吗？…看你的表情就知道不是了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……確かにそうですけど、顔で決められるのはどうかと思いますが」</p>
+<blockquote>
+<p>「…确实是这样没错，但我不觉得光凭表情就能下定论」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ははは、悪い悪い。いやな、何か気になったものだから」</p>
+<blockquote>
+<p>「哈哈哈，抱歉抱歉。我只是有点在意而已」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「何をです？」</p>
+<blockquote>
+<p>「在意什么？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥのシステムがそこまで拒否する原因、もしくは現在の状態に改造した張本人についてだよ。ボディを乗っ取ったくせに、親であるオレ達の言う事を聞かない」</p>
+<blockquote>
+<p>「蕾的系统会抗拒到这种程度的原因，或是把她改造成现在这样的元凶。明明占据了身体，却不听我们这些创造者的话」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……乗っ取ったって、その言い方は正しいかどうかわかりません」</p>
+<blockquote>
+<p>「…占据身体，这种说法到底对不对我也不清楚」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「でも事実を一番的確に表現している言葉じゃないか？」</p>
+<blockquote>
+<p>「但这不是最准确描述事实的词吗？」</p>
+</blockquote>
+<p>オレは答えなかった。</p>
+<blockquote>
+<p>我没有回答。</p>
+</blockquote>
+<p>すると彼は、ため息をついてさらに言葉を続ける。</p>
+<blockquote>
+<p>于是他叹了口气，继续说了下去。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「まただんまりか」</p>
+<blockquote>
+<p>「又不说话了啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「『沈黙は金なり』という言葉があります」</p>
+<blockquote>
+<p>「有句名言叫『沉默是金』」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「だが、ディベートの作戦としては最低の戦法だ。覚えておけ」</p>
+<blockquote>
+<p>「但作为辩论策略，这是最烂的战法。给我记好了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……それに、オレは詳しい事なんか知りません」</p>
+<blockquote>
+<p>「…而且，我根本不清楚详细情况」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「確かにな。浩人に聞くぐらいなら、うちの会社のデータにアクセスするよ」</p>
+<blockquote>
+<p>「那倒也是。与其问你，我还不如去查我们公司的数据」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「確かに。ちなみに、あなたはいつもそうなんですか？」</p>
+<blockquote>
+<p>「确实。对了，你一直都是这样吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「オレは、あなたに隠し立てすることなんか無いですよ」</p>
+<blockquote>
+<p>「我对你没有任何隐瞒哦」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そうだよな、お前は『善意の第三者』だ。オレ達が来るまでレゥを保護してくれた。逆にオレ達より知っていることは少ないし、隠す必要も無い。違うか？」</p>
+<blockquote>
+<p>「没错，你是『善意的第三者』。在我们来之前一直保护着蕾。你知道的本来就比我们少，也没必要隐瞒。不是吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「はい、その通りです」</p>
+<blockquote>
+<p>「是，没错」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ＯＫ、わかった。じゃあ次の質問だ……いいか、慎重に考えろよ」</p>
+<blockquote>
+<p>「OK，明白了。那我问下一个问题…听好，仔细想清楚」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃんのためになり、それでオレの知っていることならなんでも喋りますよ」</p>
+<blockquote>
+<p>「只要是为了蕾，我知道的事情都会说出来」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「軽々しく宣言しない方がいいぜ」</p>
+<blockquote>
+<p>「你最好别这么轻易表态」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「三週間と六日前……つまり東南アジア地域よりやや北よりの静止衛星上でレゥが実に久しぶりに補足された時の事だ」</p>
+<blockquote>
+<p>「三周零六天前…也就是在东南亚偏北的静止卫星上，时隔许久重新捕获到蕾的时候」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そのときオレはここにいませんでしたよ」</p>
+<blockquote>
+<p>「那时候我并不在这里」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「最後まで話を聞くほうが利口だ。その時、『ここ』では何が起きていた？」</p>
+<blockquote>
+<p>「听到最后才是聪明的做法。那时候，『这里』发生了什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……それでも答えは一緒です。オレはここにいませんでした。知る由もないです」</p>
+<blockquote>
+<p>「…就算你这么问，答案还是一样。我当时不在这。不可能知道」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「だからまだ話は終わってないし、そもそもここまででお前の返答なんか誰も期待してない」</p>
+<blockquote>
+<p>「所以我话还没说完，而且本来就没人期待你现在的回答」</p>
+</blockquote>
+<p>いちいち棘のある言い方をするこの男に、反感は強くなる一方だった。</p>
+<blockquote>
+<p>我对这个句句带刺的男人越来越反感。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「あの日…………あれが出現した」</p>
+<blockquote>
+<p>「那天…那个东西出现了」</p>
+</blockquote>
+<p>そう言って恭平さんは、視線はオレに固定したまま、すっと右腕を海の方に伸ばした。</p>
+<blockquote>
+<p>说完，恭平先生的视线牢牢锁定着我，缓缓将右臂朝大海的方向伸出。</p>
+</blockquote>
+<p>その指の先には…………船があった。</p>
+<blockquote>
+<p>他指尖的前方…有一艘船。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…哎？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そう……あの船の事故があった日なんだよ」</p>
+<blockquote>
+<p>「没错…就是那艘船出事的那天」</p>
+</blockquote>
+<p>彼がそう言った瞬間に、オレの脳裏によぎったのはレゥちゃんとの初対面の姿、保健室のベッドで目を覚ました時の事、そして草津さんの姿、そしておじいさんの顔だった。</p>
+<blockquote>
+<p>他说出这句话的瞬间，我脑海里闪过的是和蕾初次见面的样子、她在保健室床上醒来的场景、还有草津小姐的身影，以及老爷爷的脸。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「その奇妙な符号の一致があったから、少し調べてみた。―死傷者ゼロ、おまけに生還した者もゼロ、つまり中はもぬけのから……おかしいとは思わないか？」</p>
+<blockquote>
+<p>「因为出现了这种奇怪的巧合，我就稍微查了一下。零伤亡，而且连生还者都是零，也就是里面空空如也…你不觉得很奇怪吗？」</p>
+</blockquote>
+<p>彼の態度は相変わらず飄々としている。</p>
+<blockquote>
+<p>他的态度依旧轻描淡写。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「もちろん、レゥとの関連性は今のところない。だがオレの直感がなにかおかしいと言ってるんだ」</p>
+<blockquote>
+<p>「当然，目前和蕾没有关联。但我的直觉告诉我，哪里不对劲」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんな事言われても、オレはなにも知らないですよ」</p>
+<blockquote>
+<p>「就算你这么说，我也什么都不知道啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そう。お前は知らない。なにも知らない。だから、その事について詳しい人間は誰だ？」</p>
+<blockquote>
+<p>「没错。你不知道。什么都不知道。那么，对这件事清楚的人是谁？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「…………え」</p>
+<blockquote>
+<p>「…诶」</p>
+</blockquote>
+<p>話が少し意外な方向に曲がってきている。</p>
+<blockquote>
+<p>话题开始朝着意外的方向偏转。</p>
+</blockquote>
+<p>レゥちゃんの話が、この町全体の何かに直結しかかっている。</p>
+<blockquote>
+<p>关于蕾的事，似乎和这座城镇的某个秘密紧紧相连。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「教えて欲しいんだ。この事について知っている人間を」</p>
+<blockquote>
+<p>「我想让你告诉我。知道这件事的人」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「この世界のどこかにいるかもしれない生存者なら、知ってるでしょうね」</p>
+<blockquote>
+<p>「如果是可能活在世界某处的幸存者，那应该知道吧」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「答えとしては『当たらずとも遠からず』だな」</p>
+<blockquote>
+<p>「这个答案算是『虽不中亦不远矣』」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なら、この町の警察」</p>
+<blockquote>
+<p>「那，就是这个镇上的警察」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そこは当然当たっている。しかし何も掴めなかった。彼らもまだ何も掴んでいない」</p>
+<blockquote>
+<p>「这点当然没错。但他们什么都没查到。至今依旧毫无头绪」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なら……誰も知らないですよ」</p>
+<blockquote>
+<p>「那…就没人知道了啊」</p>
+</blockquote>
+<p>そんな答え方をしなくても知っている。</p>
+<blockquote>
+<p>其实我不用这样回答也清楚。</p>
+</blockquote>
+<p>この事件について知っている人間を。</p>
+<blockquote>
+<p>清楚知道这件事的人是谁。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「だからレゥが何か知っているかと思ったんだが……生憎、そこらへんのデータは全てアクセスできない」</p>
+<blockquote>
+<p>「所以我才以为蕾知道些什么…可惜，那部分的数据全都无法访问」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……どういう意味です？」</p>
+<blockquote>
+<p>「…这是什么意思？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「正確には誰かの手によって……守られている」</p>
+<blockquote>
+<p>「准确地说，是被某人…保护起来了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それって……もしかしてその船にいたはずの誰か……」</p>
+<blockquote>
+<p>「那难道是…当时本该在那艘船上的某个人…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そう考えるのは早計だ。少なくとも、レゥとあの船の事故の関連性はまだない。もしかしたら、オレの考え過ぎかもしれないがな」</p>
+<blockquote>
+<p>「现在这么想还太早。至少，蕾和那起船难的关联还不存在。说不定，只是我想多了而已」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「とりあえず、レゥに一番近いお前のところにやってきたんだが……本当に心当たりがないか？」</p>
+<blockquote>
+<p>「总之，我才来找最接近蕾的你…你真的没有头绪吗？」</p>
+</blockquote>
+<p>彼はオレから視線を外さない。</p>
+<blockquote>
+<p>他的视线始终没有离开我。</p>
+</blockquote>
+<p>オレも視線を外す事ができない。</p>
+<blockquote>
+<p>我也无法移开目光。</p>
+</blockquote>
+<p>心当たりがあるといえば、草津さんちのおじいさんだ。</p>
+<blockquote>
+<p>要说有头绪的话，就只有草津家的老爷爷。</p>
+</blockquote>
+<p>しかし、その事を彼に告げてはいけないんじゃないかと、ふと思った。</p>
+<blockquote>
+<p>但是，我忽然觉得，不能把这件事告诉他。</p>
+</blockquote>
+<p>もし喋れば、草津さん達になにか危害が加わるような、そんな気がした。</p>
+<blockquote>
+<p>我有种预感，一旦说出口，草津小姐他们就会遭遇危险。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……いや」</p>
+<blockquote>
+<p>「…没有」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「何も知らないですよ」</p>
+<blockquote>
+<p>「我什么都不知道」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そうか……それならいい」</p>
+<blockquote>
+<p>「这样啊…那就算了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あの……あの船自体は調査したんですか？」</p>
+<blockquote>
+<p>「那个…那艘船本身你们调查过吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いいや。今、管轄水域の海上保安庁に調べさせてもらえるように申請はした。だがいつになるのかはさっぱりだし、期待はしてない」</p>
+<blockquote>
+<p>「没有。我已经申请让管辖海域的海上保安厅去调查，但完全不知道要等到什么时候，也不抱期待」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どうしてです？」</p>
+<blockquote>
+<p>「为什么？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「すでに原因不明で捜査は終了している。めぼしいものはもう何もないだろ」</p>
+<blockquote>
+<p>「调查已经以原因不明告终了。能查的线索早就没了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そうですよね」</p>
+<blockquote>
+<p>「…说的也是呢」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「だが、いつかは行かなきゃいけないだろう。あそこにレゥとの関連性が少しでもあるならな」</p>
+<blockquote>
+<p>「但总有一天必须去一趟。如果那里和蕾有哪怕一丝关联的话」</p>
+</blockquote>
+<p>オレはそこまでの執念と手回しのよさに違和感を覚えていた。</p>
+<blockquote>
+<p>我对这份执着与周全的安排感到违和。</p>
+</blockquote>
+<p>レゥちゃんが突発的に現れた原因を探るにしては、そこまで調べる必要があるのだろうか？</p>
+<blockquote>
+<p>就算是要追查蕾突然出现的原因，有必要查到这种地步吗？</p>
+</blockquote>
+<p>それともレゥちゃん以外にも何か調査目的があるのだろうか？</p>
+<blockquote>
+<p>还是说，除了蕾之外，他还有别的调查目的？</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あの……ひとついいですか？」</p>
+<blockquote>
+<p>「那个…我可以问一个问题吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「なんだ？」</p>
+<blockquote>
+<p>「什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃんが現れた原因を探るだけなら、そこまでの調査の必要性は無いと思うんですが」</p>
+<blockquote>
+<p>「如果只是要追查蕾出现的原因，我觉得没必要调查到这种程度」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……どうしてそう思う？」</p>
+<blockquote>
+<p>「…你为什么会这么想？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃんの存在自体がバグならば、そのバグの原因を彼女の身体の外に求める必要性がないからです」</p>
+<blockquote>
+<p>「因为如果蕾的存在本身就是异常，那就没必要从她身体之外去寻找异常的原因」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「なるほどな。確かに道理はあっている」</p>
+<blockquote>
+<p>「原来如此。确实有道理」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そう認めるならどうしてそこまでするんですか？」</p>
+<blockquote>
+<p>「既然你认同，为什么还要做到这种地步？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それは機密事項だ」</p>
+<blockquote>
+<p>「那是机密事项」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そうですか」</p>
+<blockquote>
+<p>「…这样啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……と言っても納得してない顔してるしな、機密に抵触しない事だけでも話してやるよ」</p>
+<blockquote>
+<p>「…就算这么说，你一脸无法接受的样子，我就告诉你一些不涉及机密的内容吧」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥ―いやレプリスなら全ての個体にセキュリティが施されている」</p>
+<blockquote>
+<p>「蕾…不，所有的雷普利斯个体都设有安全防护」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それが不正な手段で破られた可能性が高い」</p>
+<blockquote>
+<p>「它极有可能被不正当手段破解了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「セキュリティ破り……でも、全てのシステムには弱点があります」</p>
+<blockquote>
+<p>「破解防护…但是，所有系统都有弱点」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「理論上では確かにそうだ。だがな、レプリスのセキュリティは過去一度も破られた事が無いんだ。詳しい事は話せないが、全く発想を変えた技術を採用している」</p>
+<blockquote>
+<p>「理论上确实如此。但是，雷普利斯的防护至今从未被攻破过。详细情况不能说，但它采用了完全颠覆思路的技术」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「もちろん、過去さまざまな組織がそのセキュリティを破ろうとしただろう。しかしそれが成功した形跡は今のところ何もない」</p>
+<blockquote>
+<p>「当然，过去各种组织都试图攻破它。但至今没有任何成功的迹象」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥがそれに当てはまるなら、第一号だ。それなら、その原因と、実行した人間を特定しなくてはならない」</p>
+<blockquote>
+<p>「如果蕾属于首例，那就必须查明原因，锁定作案的人」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「絶対のシステムは存在しないと自覚していながら、その可能性を否定していたとは……まさしく『矛盾』という言葉がぴったりですね」</p>
+<blockquote>
+<p>「明明知道绝对的系统不存在，却又否定这种可能…简直再适合『矛盾』这个词不过了」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「皮肉なら、笑って受け止めておく。……とにかくその仮説がもしあっているならば、我が社ではその対策を立てなくてはならない」</p>
+<blockquote>
+<p>「要是讽刺的话，我就笑着收下了。…总之，如果这个假设成立，我们公司就必须制定对策」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「我が社― レゥちゃんのためではないんですね」</p>
+<blockquote>
+<p>「你们公司…原来不是为了蕾啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レプリスは我が社の主要な収益部門だ。オレはその実務責任者の一人だからな」</p>
+<blockquote>
+<p>「雷普利斯是我们公司的主要收益部门。我是实际业务负责人之一」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「せめてそこで、嘘でも『レゥちゃんのため』と言ってくれたら少しは見直すんですが……残念です」</p>
+<blockquote>
+<p>「哪怕是谎言，你只要说一句『是为了蕾』，我都会对你稍微改观一点…真遗憾」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……レプリスに心はあるか否か？」</p>
+<blockquote>
+<p>「…雷普利斯到底有没有心？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ありますよ、レゥちゃんを見ていたらよくわかるじゃないですか」</p>
+<blockquote>
+<p>「有啊，看着蕾你就应该很清楚了吧」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ならコンピューターは？」</p>
+<blockquote>
+<p>「那电脑呢？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「話がずれてますよ」</p>
+<blockquote>
+<p>「你跑题了哦」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いいから答えろ。能力が高いコンピューターが人間と同等の記憶および演算ができたとする、ならば人間と同じものなのか？」</p>
+<blockquote>
+<p>「少废话，回答我。如果高性能电脑能拥有和人类同等的记忆与运算能力，那它和人类是一样的吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「違う。コンピュータはあくまでもコンピュータです」</p>
+<blockquote>
+<p>「不一样。电脑终究只是电脑」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ならば、人間の神経を伝達する際にかかる電荷と全く同じ条件の導線がある。ならばこれを神経細胞とみなしていいのか？　どうだ？」</p>
+<blockquote>
+<p>「那如果有导电条件和人类神经传递完全一致的导线。这能被视为神经细胞吗？你觉得？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「違う。別の物として考える以外、選択肢がないでしょ」</p>
+<blockquote>
+<p>「不一样。只能把它当成别的东西」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ならば、人間の筋肉と同等の力を出せる油圧ポンプがある。だからと言って、人間と同等とみなしていいのか？」</p>
+<blockquote>
+<p>「那如果有能输出和人类肌肉同等力量的液压泵。就能把它当成人类同等的存在吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……全部違います。いったいなんのつもりですか？」</p>
+<blockquote>
+<p>「…全都不一样。你到底想干什么？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ならばそれらを集めて、人間の身体と似たものを作り、人間と同等もしくはそれよりも上の能力を引き出せるようにした製品があるとする」</p>
+<blockquote>
+<p>「那如果把这些东西集合起来，做出和人类外形相似、并且能发挥出同等甚至更高能力的产物」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「力も人間と同じかそれ以上、人間と同じ思考方法でコミュニケーションも可能だ」</p>
+<blockquote>
+<p>「力量和人类相当甚至更强，能用和人类一样的思维方式交流」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それは人間と同じ位価値のある存在なのか？」</p>
+<blockquote>
+<p>「这样的存在，拥有和人类同等的价值吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「…………」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p>オレは答えられない。言葉が出ない。</p>
+<blockquote>
+<p>我答不上来。说不出话。</p>
+</blockquote>
+<p>レゥちゃんはあくまでも『プロダクツ』、つまり工業製品にすぎない。</p>
+<blockquote>
+<p>蕾终究只是『产品』，不过是工业制品而已。</p>
+</blockquote>
+<p>そう言われて反論の材料を必死に探した。</p>
+<blockquote>
+<p>我拼命寻找反驳的依据。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「つまりレゥ、いやレプリスとはそういう存在なんだ」</p>
+<blockquote>
+<p>「也就是说，蕾，不，雷普利斯就是这样的存在」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……それは冷静な理性による結論です。物事の本質の一断面でしかない。レゥちゃんはひとりの女の子、人間としてオレは見てます」</p>
+<blockquote>
+<p>「…那是基于冷静理性得出的结论。只是事物本质的一个切面而已。在我眼里，蕾是一个女孩子，是人类」</p>
+</blockquote>
+<p>オレはまっすぐ彼の顔を凝視した。</p>
+<blockquote>
+<p>我直直地凝视着他的脸。</p>
+</blockquote>
+<p>少しだけ、彼の微笑が崩れる。</p>
+<blockquote>
+<p>他的微笑微微动摇了一下。</p>
+</blockquote>
+<p>だがまたすぐにその表情が元に戻った。</p>
+<blockquote>
+<p>但立刻又恢复了原来的表情。</p>
+</blockquote>
+<p>そのなにかはぐらかした様子に苛立ちが募る。</p>
+<blockquote>
+<p>我对他这种刻意回避的态度越来越烦躁。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「その言葉……『恭介』も同じ事を言っていた」</p>
+<blockquote>
+<p>「这句话…恭介也说过同样的话」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……昔を懐かしがる位なら、なぜ彼を連れてこないんですか？」</p>
+<blockquote>
+<p>「…既然那么怀念过去，为什么不把他带来？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「このプロジェクトにおいて、恭介は必要じゃない。あくまでも目的はレゥの回収と原因の追求だ」</p>
+<blockquote>
+<p>「在这个项目里，恭介并不需要。我的目的只有回收蕾和追查原因」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それでレゥちゃんをひとりぼっちにさせて、心が痛まないんですか！？」</p>
+<blockquote>
+<p>「这样让蕾孤身一人，你心里不会痛吗！？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「さっきも言った通り、オレにとってレゥは調査および研究対象だ」</p>
+<blockquote>
+<p>「我刚才就说过，对我而言，蕾只是调查和研究的对象」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「例えそれによって、あなたの弟が悲しもうと？」</p>
+<blockquote>
+<p>「就算因此让你的弟弟伤心？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ、そうだ」</p>
+<blockquote>
+<p>「啊，没错」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「…………随分、残酷なんですね」</p>
+<blockquote>
+<p>「…你还真是残酷啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「よく言われるよ」</p>
+<blockquote>
+<p>「常有人这么说」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……あなたに失望しました」</p>
+<blockquote>
+<p>「…我对你很失望」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「別に構わない。そんな言葉は慣れている」</p>
+<blockquote>
+<p>「无所谓。这种话我听多了」</p>
+</blockquote>
+<p>オレはそのままきびすを返して歩き出した。</p>
+<blockquote>
+<p>我当即转身走开。</p>
+</blockquote>
+<p>レゥちゃんを物としてしか見ない態度。</p>
+<blockquote>
+<p>那种只把蕾当成物品的态度。</p>
+</blockquote>
+<p>そして否定するオレを見下す態度。</p>
+<blockquote>
+<p>还有轻视试图反驳的我的态度。</p>
+</blockquote>
+<p>レゥちゃんにとって一番いい方法ではなく、自分にとって何が大事か、それだけを貫く態度。</p>
+<blockquote>
+<p>不选择对蕾最好的方式，只坚持对自己重要的事物的态度。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「おい、最後に伝える事があるんだが」</p>
+<blockquote>
+<p>「喂，我还有最后一件事要告诉你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……手短にお願いします」</p>
+<blockquote>
+<p>「…请长话短说」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「あと少しで、レゥの再解析が終わる、それの結果次第だがあのボディにアタックを仕掛けた人間に報復を開始する」</p>
+<blockquote>
+<p>「再过不久，蕾的再解析就会结束，根据结果，我会开始对向那个身体下手的人报复」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ご自由に。ただし、レゥちゃんを傷つける真似をしたらただじゃおきませんから」</p>
+<blockquote>
+<p>「请便。但你要是敢伤害蕾，我绝不放过你」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「了解」</p>
+<blockquote>
+<p>「了解」</p>
+</blockquote>
+<p>最後の言葉に、過剰に反応したくなかった。</p>
+<blockquote>
+<p>对于最后这句话，我不想有多余的反应。</p>
+</blockquote>
+<p>オレは即座に後ろを振り向いて再び歩き始めた。</p>
+<blockquote>
+<p>我立刻头也不回地往前走。</p>
+</blockquote>
+<p>もはや、彼の全てに対して嫌悪を感じる。</p>
+<blockquote>
+<p>我已经对他的一切感到厌恶。</p>
+</blockquote>
+<p>彼と同じ空気を吸いたくない。</p>
+<blockquote>
+<p>我不想和他呼吸同一片空气。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ひろとくん！　もーどこいってたの！？」</p>
+<blockquote>
+<p>「浩人哥哥！你到底跑到哪里去了！？」</p>
+</blockquote>
+<p><strong>【由真】</strong>「心配したのよ」</p>
+<blockquote>
+<p>「我们很担心你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「もしかして……待っててくれたの？」</p>
+<blockquote>
+<p>「难道…你们一直在等我？」</p>
+</blockquote>
+<p><strong>【由真】</strong>「そんなわけないじゃない。行って、帰ってきたところ」</p>
+<blockquote>
+<p>「怎么可能。我刚出门，你就回来了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか……」</p>
+<blockquote>
+<p>「这样啊…」</p>
+</blockquote>
+<p><strong>【由真】</strong>「今日のお風呂どうするの？」</p>
+<blockquote>
+<p>「今天的洗澡怎么办？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「しょうがないから、パス」</p>
+<blockquote>
+<p>「没办法，跳过吧」</p>
+</blockquote>
+<p><strong>【由真】</strong>「まったく……ねえ、恭平さんとどんな話をしてたの？」</p>
+<blockquote>
+<p>「真是的…对了，你和恭平先生聊了什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……聞かないほうがいい」</p>
+<blockquote>
+<p>「…你还是别问比较好」</p>
+</blockquote>
+<p><strong>【由真】</strong>「え？　それってどういうことよ？」</p>
+<blockquote>
+<p>「哎？这是什么意思啊？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ひろとくん、みけんにしわしわ。よくないよ、ね？」</p>
+<blockquote>
+<p>「浩人哥哥，眉头皱紧紧的。这样不好哦，对吧？」</p>
+</blockquote>
+<p>レゥちゃんがオレを心配して話し掛けてきてくれる。</p>
+<blockquote>
+<p>蕾担心地向我搭话。</p>
+</blockquote>
+<p>オレは彼女の姿を見た。</p>
+<blockquote>
+<p>我看着她的样子。</p>
+</blockquote>
+<p>例えあいつが言うように、彼女があらかじめ仕込まれた動作しかしない悲しき人形だとしても、オレにはそれを認める事ができない。</p>
+<blockquote>
+<p>就算像他说的，她只是一个只会执行预设动作的可悲人偶，我也无法承认这一点。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃん……」</p>
+<blockquote>
+<p>「蕾…」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ん？　なに？」</p>
+<blockquote>
+<p>「嗯？怎么了？」</p>
+</blockquote>
+<p>オレは無言で彼女の頭を撫でた。</p>
+<blockquote>
+<p>我默默摸了摸她的头。</p>
+</blockquote>
+<p>レゥちゃんは一瞬びっくりしたけれども、それ以上は何も動かず、オレのなすがままになっていた。</p>
+<blockquote>
+<p>蕾虽然吓了一跳，但除此之外没有任何动作，乖乖任由我抚摸。</p>
+</blockquote>
+<p>これからもっと暑くなるのに、今夜は少しだけ風が冷たい。</p>
+<blockquote>
+<p>明明之后会越来越热，今晚的风却有点凉。</p>
+</blockquote>
+<p>同時に、涼やかな虫の鳴き声がいつまでも周囲を取り囲んでいた。</p>
+<blockquote>
+<p>同时，清爽的虫鸣久久环绕在四周。</p>
+</blockquote>
+<p>それは同時に、オレ達を慰めているかのようだった。</p>
+<blockquote>
+<p>那声音仿佛在安慰着我们。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

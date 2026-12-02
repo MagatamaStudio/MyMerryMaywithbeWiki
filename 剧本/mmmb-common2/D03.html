@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D03 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>D03</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a> ｜ 源文件 <code>D03.txt</code> ｜ 日文 185 行 ｜ 中文 185 行
+｜ 出场：サブ、浩人、篠片由真</p>
+</blockquote>
+<blockquote>
+<p>中日对照：185 / 185 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p><strong>【サブ】</strong>「しつれいしまーす。あの、岸森せんせい」</p>
+<blockquote>
+<p>「打扰了。那个，岸森老师」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ん？　どうした？　お前が職員室に来るなんて珍しいじゃないか」</p>
+<blockquote>
+<p>「嗯？ 怎么了？ 你会来职员室还真是稀奇啊」</p>
+</blockquote>
+<p>二年の教室でホームルームを終えて職員室に戻ると、席に着く間もなく名前を呼ばれた。</p>
+<blockquote>
+<p>刚在二年级的教室结束班会，回到办公室坐下还没一会儿就有人喊了我的名字。</p>
+</blockquote>
+<p><strong>【サブ】</strong>「正直言って、あんまり来たくなかったけど」</p>
+<blockquote>
+<p>「说实话，本来不太想来的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか、じゃあな」</p>
+<blockquote>
+<p>「是吗，那再见」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「待ってよ！　他愛のない冗談を本気にするなよ！　それじゃ差別じゃないか、先公の癖に扱いがひどい！」</p>
+<blockquote>
+<p>「等等！别把无聊的玩笑当真啊！那不是歧视吗，明明是老师却态度这么差！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あのね、これは差別でもなんでもないの。態度が悪い生徒にそれなりの対応して何が悪いんだ？」</p>
+<blockquote>
+<p>「我说啊，这既不是歧视也不是什么别的。对态度差的学生给予相应的对待有什么不对？」</p>
+</blockquote>
+<p><strong>【由真】</strong>「まあまあ、そんな目くじら立てないで。</p>
+<blockquote>
+<p>「好了好了，别那么生气。</p>
+</blockquote>
+<p>どうしたの？　良ければ私が聞くけど」</p>
+<blockquote>
+<p>怎么了？可以的话我来听听」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「い、いや、岸森せんせいに男の相談があるんですけど」</p>
+<blockquote>
+<p>「不，不是，我有男生的烦恼要找岸森老师商量」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なに？　男の相談？」</p>
+<blockquote>
+<p>「什么？男生的烦恼？」</p>
+</blockquote>
+<p><strong>【由真】</strong>「あら、よかったじゃない。先生冥利に尽きるじゃない」</p>
+<blockquote>
+<p>「哎呀，那不是很好吗。这才像个当老师的样子」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「からかうなよ。……とにかく、座れよ」</p>
+<blockquote>
+<p>「别取笑我了…总之，坐下吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あの、ここじゃちょっと」</p>
+<blockquote>
+<p>「那个，在这里有点…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「場所変えるか？」</p>
+<blockquote>
+<p>「换个地方？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「うん」</p>
+<blockquote>
+<p>「嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なら、どこか教室行くか。じゃあ篠片さん、少し行ってくるから」</p>
+<blockquote>
+<p>「那就去哪个教室吧。那筱片老师，我去一下」</p>
+</blockquote>
+<p><strong>【由真】</strong>「はい、行ってらっしゃい！　殴っちゃ駄目よ」</p>
+<blockquote>
+<p>「好的，慢走！不准打人哦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、今日は気をつけるよ」</p>
+<blockquote>
+<p>「嗯，今天我会注意的」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「え！？　せんせい、殴った事あんの？」</p>
+<blockquote>
+<p>「诶！？老师，你打过人吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「さあ？」</p>
+<blockquote>
+<p>「谁知道呢？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あ、う……やっぱやめようかな」</p>
+<blockquote>
+<p>「啊，嗯…果然还是算了吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「冗談だよ。ほら行こうか？」</p>
+<blockquote>
+<p>「开玩笑的。走吧？」</p>
+</blockquote>
+<p>オレとサブは、放課後、無人になった教室に向かった。</p>
+<blockquote>
+<p>我和萨布，放学后朝着空无一人的教室走去。</p>
+</blockquote>
+<p>外からは部活に励む生徒達の声が聞こえる。</p>
+<blockquote>
+<p>从外面传来学生们参加社团活动的声音。</p>
+</blockquote>
+<p>そろそろ太陽が傾きはじめる時間なのに暑さが引く気配がない。</p>
+<blockquote>
+<p>虽然已经到了太阳开始西斜的时间，但暑气却没有要消退的样子。</p>
+</blockquote>
+<p>窓は全て全開になっていて、そこからぬるい風がわずかに流れ込んでいる。</p>
+<blockquote>
+<p>窗户全都大开着，从那里吹进来些许温吞的风。</p>
+</blockquote>
+<p>そして、申し訳程度にカーテンが揺らめいていた。</p>
+<blockquote>
+<p>然后窗帘像是在敷衍般地轻轻摇动着。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「んで、どうしたんだ？」</p>
+<blockquote>
+<p>「那么，怎么了？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「……あの、ミリの事で」</p>
+<blockquote>
+<p>「…那个，关于米莉的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あのな、恋の相談は先生じゃなくて友達にするのが相場ってもんだ」</p>
+<blockquote>
+<p>「我说啊，恋爱的烦恼一般不是找老师而是找朋友商量才对吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「なんで恋の相談なんだよ！</p>
+<blockquote>
+<p>「谁说要商量恋爱了！</p>
+</blockquote>
+<p>……あんな……奴なんか……」</p>
+<blockquote>
+<p>…那种…家伙什么的…」</p>
+</blockquote>
+<p>サブはそう言いながら、顔を真っ赤にしてもじもじしていた。</p>
+<blockquote>
+<p>萨布一边这么说，一边脸涨得通红，扭扭捏捏的。</p>
+</blockquote>
+<p>まるで絵に描いたような仕草だ。</p>
+<blockquote>
+<p>动作就像画里画的那样。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……お前、ほんとわかりやすいよな」</p>
+<blockquote>
+<p>「…你这家伙，还真是好懂啊」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「だから！　そんなんじゃないって！　その、幼なじみとしてだよ！」</p>
+<blockquote>
+<p>「所以说了！不是那样的！那个，是作为青梅竹马！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「はいはい、『幼なじみの様子が気になる。なんだろうこれ？　先生、オレって病気になっちゃったのかナ？　なあ教えてくれよ！』」</p>
+<blockquote>
+<p>「是是，『我很在意青梅竹马的情况。这是什么啊？老师，我是不是生病了啊？快告诉我吧！』」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「『うむ、これは病だ、恋の病ってものだ！』」</p>
+<blockquote>
+<p>「『嗯，这是病，是叫恋爱病的病！』」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あのな！　真面目にやってくれよ！」</p>
+<blockquote>
+<p>「我说你啊！认真一点好不好！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……冗談だって。とりあえず座れよ」</p>
+<blockquote>
+<p>「…开玩笑的。总之坐下吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「まったくもう……」</p>
+<blockquote>
+<p>「真是的…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんなに怒るなよ。とにかく、話してみろよ。今度は真面目に聞くからさ」</p>
+<blockquote>
+<p>「别那么生气嘛。总之，说来听听吧。这次我会认真听的」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あのさ、ミリ、最近元気ないんだよな」</p>
+<blockquote>
+<p>「那个啊，米莉最近没什么精神啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「お前、この前は草津さんちのおじいさんが元気ないって言ってたじゃないか」</p>
+<blockquote>
+<p>「你之前不是还说草津家的爷爷没精神吗」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「うん、そうなんだけどさ」</p>
+<blockquote>
+<p>「嗯，是那样没错…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それにあの人、やっぱり元気だと思うけどな」</p>
+<blockquote>
+<p>「而且那个人，我觉得还是挺精神的啊」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「……まあその……な」</p>
+<blockquote>
+<p>「…嘛，那个…啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんだよ、歯切れ悪いな」</p>
+<blockquote>
+<p>「怎么回事啊，说话吞吞吐吐的」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「とにかくミリなんだよ」</p>
+<blockquote>
+<p>「总之是米莉的事」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんか心当たりはあるのか？」</p>
+<blockquote>
+<p>「你心里有什么线索吗？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ほら、学校サボったりとかしてた」</p>
+<blockquote>
+<p>「你看，她不是旷课了吗」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、あれか」</p>
+<blockquote>
+<p>「啊，那个啊」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「って言うか、せんせい何か知らない？」</p>
+<blockquote>
+<p>「或者说，老师你不知道些什么吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「は？　何でオレに聞くのさ？」</p>
+<blockquote>
+<p>「哈？为什么来问我？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「だって、せんせいはミリの家に風呂借りに行ったりしてるだろ」</p>
+<blockquote>
+<p>「因为，老师你不是会去米莉家借浴室吗」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「とは言ってもなあ……うーん、心当たりはない……かな」</p>
+<blockquote>
+<p>「虽然你这么说…嗯，线索…应该没有吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「『かな』ってなんだよ？」</p>
+<blockquote>
+<p>「什么叫『吧』啊？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ないもんはないんだよ」</p>
+<blockquote>
+<p>「没有的东西就是没有啊」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そっかあ……」</p>
+<blockquote>
+<p>「是么…」</p>
+</blockquote>
+<p>今日は、一年生の教室に行ってない。</p>
+<blockquote>
+<p>今天，没有去一年级的教室。</p>
+</blockquote>
+<p>本当なら授業見学とかあったのだが、別の用事で行く事ができなかった。</p>
+<blockquote>
+<p>本来是有听课安排之类的，但因为别的事情没能去成。</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そうかあ、やっぱ先生でも知らないのか……</p>
+<blockquote>
+<p>「是么，果然连老师也不知道啊…</p>
+</blockquote>
+<p>じゃあやっぱり理由はあっちかな……」</p>
+<blockquote>
+<p>那果然原因是在那边吗…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんだよ、あっちって？　お前、心当たりあるんじゃないか」</p>
+<blockquote>
+<p>「什么啊，那边是？你这不是有线索吗」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ん、えへへ、まあな」</p>
+<blockquote>
+<p>「嗯，嘿嘿，算是吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんだよ、もったいぶらないで教えてくれよ」</p>
+<blockquote>
+<p>「什么啊，别卖关子了快告诉我」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「おっと！　お客さん、タダで教えてもらおうってのか？　それなら払うもん払っていただきやしょうか？」</p>
+<blockquote>
+<p>「哦！客人，您想免费打听消息吗？那是不是该付的钱就付一下呢？」</p>
+</blockquote>
+<p>サブは得意満面で、手の平を出してオレに金をせびろうとする。</p>
+<blockquote>
+<p>萨布得意洋洋地伸出手掌，向我要钱。</p>
+</blockquote>
+<p>その手を掴み、軽くひねり上げた。</p>
+<blockquote>
+<p>我抓住那只手，轻轻向上扭去。</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あいた―！　ちょっとギブ、ギブだって！」</p>
+<blockquote>
+<p>「好痛！等等，我认输，认输了！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「お前も全然進歩しねえなあ」</p>
+<blockquote>
+<p>「你小子也完全没点进步啊」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ててて……ちぇ、単なる冗談のつもりなのに」</p>
+<blockquote>
+<p>「痛痛痛…切，明明只是开个玩笑」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それはいいから、お前の心当たりを教えろよ」</p>
+<blockquote>
+<p>「那事就算了，快告诉我你想到的线索」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あのな、ミリんちのじっちゃん、元気ないんだよ」</p>
+<blockquote>
+<p>「那个啊，米莉家的爷爷，没什么精神啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんなのさっき聞いたじゃないか」</p>
+<blockquote>
+<p>「那个刚才不是听过了吗」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「いや、あれから続報があるんだって！」</p>
+<blockquote>
+<p>「不，听说那之后又有后续消息了！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「続報？　なんだよ？」</p>
+<blockquote>
+<p>「后续消息？什么啊？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あのおじいさんが？　なにかの間違いだろ？」</p>
+<blockquote>
+<p>「那位爷爷？搞错什么了吧？」</p>
+</blockquote>
+<p>冗談だろうと鼻で笑おうとしたが、自信たっぷりのサブの顔に、思わず聞き返す。</p>
+<blockquote>
+<p>我本想嘲笑说开什么玩笑，但看到萨布自信满满的脸，不由得反问回去。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「おい、なにか知ってるのか？」</p>
+<blockquote>
+<p>「喂，你知道些什么吗？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ふっふっふ、ただじゃあ教えるわけには……</p>
+<blockquote>
+<p>「呼呼呼，可不能白白教你…</p>
+</blockquote>
+<p>いててててててて！！！」</p>
+<blockquote>
+<p>好痛痛痛痛痛！！！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「懲りない奴だ……まったく、さっさと教えろよ」</p>
+<blockquote>
+<p>「真是不长记性的家伙…真是的，快点说吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ててて……</p>
+<blockquote>
+<p>「痛痛痛…</p>
+</blockquote>
+<p>あの、昨日オレ、漁港行ったのよ」</p>
+<blockquote>
+<p>那个，昨天我去了渔港」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ、あの授業抜けだしたやつだな！」</p>
+<blockquote>
+<p>「啊，就是那个逃课的吧！」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ストップ！　もう怒られるのは勘弁だからな！　あの後、クラスの奴が校長先生に告げ口して、両手と頭にバケツ乗せて五時間目に廊下で立たされたんだから」</p>
+<blockquote>
+<p>「停！别再骂我了啊！之后班上的家伙跑去跟校长告状，我第五节课头上顶着水桶，两手也各拎一个，在走廊罚站来着」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「頭にバケツ？」</p>
+<blockquote>
+<p>「头上顶水桶？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「んで、その時の状況って聞いた？」</p>
+<blockquote>
+<p>「那你听说了当时的情况吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「聞いたも何も……オレ、あの時の当事者のひとり……」</p>
+<blockquote>
+<p>「听说什么的…我就是当时的当事人之一…」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ん？」</p>
+<blockquote>
+<p>「嗯？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ、いや、なんでもない」</p>
+<blockquote>
+<p>「啊，不，没什么」</p>
+</blockquote>
+<p>昨日の漁港の騒動にレゥちゃんが関係して、さらにその渦中にオレがいるって知ったら、なんて思われるかわかったもんじゃない。</p>
+<blockquote>
+<p>要是让萨布知道昨天的渔港骚动跟蕾有关，而且我就身处其中，真不知道他会怎么想。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それで？　何見たんだよ！？」</p>
+<blockquote>
+<p>「然后呢？你看到了什么！？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あのな、あの時の漁港って凄かったんだよ！」</p>
+<blockquote>
+<p>「那个啊，那个时候的渔港可不得了啊！」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「若い背の高い男と、ごっつい車椅子に乗ったじいちゃんと、港のあんちゃん達とで小競り合いしてたの」</p>
+<blockquote>
+<p>「一个年轻高个子的男人，和一个坐着超结实轮椅的老爷爷，还有港口的大哥他们发生了点小冲突」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……なに？」</p>
+<blockquote>
+<p>「…什么？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「オレ達の漁港を勝手に使うなって、地元のあんちゃん達が大騒ぎしててさ。それを無視するようにヘリがどんどん荷物置いてってさ。ありゃ絶対スパイ組織だね！」</p>
+<blockquote>
+<p>「因为擅自使用我们的渔港，本地的大哥们吵得很凶。可直升机无视他们，一个劲地把货物卸下来。那绝对是间谍组织！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そんな事があったのか？」</p>
+<blockquote>
+<p>「…还有这种事？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そうだよ、ありゃすごかった！」</p>
+<blockquote>
+<p>「是啊，那可真是厉害！」</p>
+</blockquote>
+<p>レゥちゃん達とあそこに行ったのは、そんな騒ぎがあった後という事か。</p>
+<blockquote>
+<p>我跟着蕾她们去那里，是在那场骚动之后吗。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「もしかして警察とかが来たのか？　騒動を収めるために」</p>
+<blockquote>
+<p>「难道警察之类的来了？为了平息骚动」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「違うよ……全然違う方法で騒ぎが収まったんだよ」</p>
+<blockquote>
+<p>「不是啊…是用完全不同的方法平息下来的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どんな方法？」</p>
+<blockquote>
+<p>「什么方法？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「……ミリのじっちゃんが収めたんだよ」</p>
+<blockquote>
+<p>「…是米莉的爷爷平息的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なに？」</p>
+<blockquote>
+<p>「什么？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あの人が騒動の真ん中に割り込んで、組合長をみんなの前で怒ったんだよ。よそから来た客に対してなんて仕打ちだ、漁師の腕前は上がったが、気概がねえって。……そしたら周りはしんとしたんだ」</p>
+<blockquote>
+<p>「那个人插到骚动中间，当着大家的面怒斥了工会长。说什么对远道而来的客人这么无理，你们的捕鱼技术是提高了，但志气却没了。…然后周围就安静了下来」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それで、騒ぎは収拾したのか？」</p>
+<blockquote>
+<p>「就这样骚动平息了吗？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「いいや」</p>
+<blockquote>
+<p>「没有」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なに？」</p>
+<blockquote>
+<p>「什么？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「一瞬、静かになった後『オレ達の大事な土地に土足で踏み込まれて文句をガマンするのが漁師の気概なのか』それで再び大乱闘だよ」</p>
+<blockquote>
+<p>「安静了一瞬间之后，又有人说『难道我们忍着别人随随便便踏入我们重要的土地而不抱怨，这就是渔夫的志气吗』然后再次上演了一场大乱斗」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あちゃあ……」</p>
+<blockquote>
+<p>「哎呀呀…」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「その時に、見たんだ……オレ……」</p>
+<blockquote>
+<p>「那时，我看到了…我…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「何を？」</p>
+<blockquote>
+<p>「看到什么？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「……その騒ぎのすぐそばで心配そうに見てるミリ、そしてその真ん中でたった一人で大立ち合いを繰り広げるじっちゃんをさ」</p>
+<blockquote>
+<p>「…在骚动旁边一脸担忧地看着的米莉，还有在正中间独自一人展开大战的爷爷」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「結局は多勢に無勢、血が登った漁師達がじっちゃんに襲い掛かる……</p>
+<blockquote>
+<p>「结果寡不敌众，血气上涌的渔夫们朝爷爷扑了过去…这时，发生了不得了的事情！」</p>
+</blockquote>
+<p>その時、とんでもない出来事が！」</p>
+<blockquote>
+<p>这时，发生了不得了的事情！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「いいから、早く先を教えろよ」</p>
+<blockquote>
+<p>「行了，快告诉我下文」</p>
+</blockquote>
+<p>オレは全身の毛が逆立つのを感じた。</p>
+<blockquote>
+<p>我感觉全身的汗毛都竖了起来。</p>
+</blockquote>
+<p>サブが得意満面に話せば話すほど、不安に駆られる。</p>
+<blockquote>
+<p>萨布越得意洋洋地说，我就越感到不安。</p>
+</blockquote>
+<p><strong>【サブ】</strong>「……じっちゃん、お腹にさらし巻いてるよな？」</p>
+<blockquote>
+<p>「…爷爷肚子上缠着腹带是吧？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。それがどうした？」</p>
+<blockquote>
+<p>「嗯。怎么了？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そのさらしの下にさらに巻いてあったんだよ……包帯が」</p>
+<blockquote>
+<p>「那个腹带下面还缠着东西…绷带」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「包帯？」</p>
+<blockquote>
+<p>「绷带？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そう、騒ぎでさらしが取れちまって、その時に包帯が見えて、最近できた大きな火傷が見えたんだよ。それが見えた瞬間、ミリが中に飛び込んだんだ。きっとガマンできなかったんだろうな」</p>
+<blockquote>
+<p>「对，骚动中腹带脱落了，那时露出了绷带，看到了最近留下的一大片烧伤。看到那个的瞬间，米莉冲了进去。一定是忍不住了吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「それからだよ、騒ぎが収まったのは。じっちゃん、多分その傷が開いちゃったんじゃないかな。それで、ミリもそれをすごく心配してるんじゃないかなって……</p>
+<blockquote>
+<p>「骚动平息是在那之后。爷爷大概是伤口裂开了吧。我想米莉是不是也非常担心这个呢…</p>
+</blockquote>
+<p>先生？」</p>
+<blockquote>
+<p>老师？」</p>
+</blockquote>
+<p>オレは言葉が出なかった。</p>
+<blockquote>
+<p>我一时说不出话来。</p>
+</blockquote>
+<p>これは、草津さんが元気ではない原因とみて、間違いないだろう。</p>
+<blockquote>
+<p>这毫无疑问，就是草津没什么精神的原因吧。</p>
+</blockquote>
+<p>身を挺して騒ぎを止めたおじいさん、そして無理する彼を必死で止めた草津さん。</p>
+<blockquote>
+<p>挺身而出平息骚动的爷爷，以及拼命阻止他乱来的草津。</p>
+</blockquote>
+<p>その様子を想像して、胸が苦しくなった。</p>
+<blockquote>
+<p>想象着那副情景，我心里难受了起来。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それで……おじいさんの火傷って一体……？」</p>
+<blockquote>
+<p>「那…爷爷的烧伤到底是…？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「噂によれば、あの船事故で助けに行った時に、爆風を浴びちゃったとかそういう話らしいよ」</p>
+<blockquote>
+<p>「听说好像是那起船难去救人时，被爆炸的冲击波伤到了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……オレの前では全然元気そうなのにな」</p>
+<blockquote>
+<p>「…在我面前明明看起来挺精神的啊」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ほら、じっちゃんは絶対弱い所見せないだろ。だからじゃないかな」</p>
+<blockquote>
+<p>「你看，爷爷是绝对不会让人看到自己弱点的吧。所以大概就是这样吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか」</p>
+<blockquote>
+<p>「是吗」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「それで、話はすっごくそれちゃったんだけど、ミリが元気ないからどうしたらいいのかなって」</p>
+<blockquote>
+<p>「然后，虽然话题扯得有点远，但米莉没精神，我该怎么办才好呢」</p>
+</blockquote>
+<p>いつも通りにしてればいい</p>
+<blockquote>
+<p>像平时一样就好</p>
+</blockquote>
+<p>オレからもフォローしておく</p>
+<blockquote>
+<p>我也会帮着关注的</p>
+</blockquote>
+<p><strong>【浩人】</strong>「草津さんの事を考えたら、サブはいつも通りの方がいいんじゃないか？」</p>
+<blockquote>
+<p>「考虑到草津的事，萨布你还是像平时一样比较好吧？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「え、でも」</p>
+<blockquote>
+<p>「诶，可是…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「多分気を遣っても、逆に変に意識しちゃうから余計ぎくしゃくするぞ」</p>
+<blockquote>
+<p>「你越是顾虑她，反而越是会让她意识到，结果变得更别扭」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そうかな、そんなもんかな」</p>
+<blockquote>
+<p>「是这样吗，是这么回事吗」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、腫れ物に触る扱いされても彼女が迷惑なだけだろ。だからお前はいつも通りにしとけよ」</p>
+<blockquote>
+<p>「嗯，被当成易碎品对待，她也只会觉得困扰吧。所以你还是像平时一样就好」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「……うん、わかった」</p>
+<blockquote>
+<p>「…嗯，知道了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「とにかく、お前は女の子の扱いは慣れてないんだから、慎重にな」</p>
+<blockquote>
+<p>「总之，你不擅长应付女孩子，所以要谨慎一点」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「せんせい、それなんだかやらしいよ」</p>
+<blockquote>
+<p>「老师，这话听起来好下流啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか、お前が考えすぎなんじゃないのか」</p>
+<blockquote>
+<p>「是吗，是你想太多了吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「そんな事ないよ！」</p>
+<blockquote>
+<p>「才没有呢！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「まあ、そんなところだ。いいか、普段どおりにしとけよ」</p>
+<blockquote>
+<p>「嘛，差不多就这样吧。记住了吗，像平时一样」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「わかってるよ。じゃあせんせい、ありがと」</p>
+<blockquote>
+<p>「知道了。那老师，谢谢」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。もう帰るのか？」</p>
+<blockquote>
+<p>「嗯。要回去了吗？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「もうって……結構いい時間だよ。さっさと帰って店の手伝いしないとな！」</p>
+<blockquote>
+<p>「要回去了吗…时间已经挺晚了啊。我得赶紧回去帮忙看店了！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか。がんばれよ」</p>
+<blockquote>
+<p>「是吗。加油吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ああ、それじゃあな！」</p>
+<blockquote>
+<p>「啊，那再见！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「気をつけて帰れよ」</p>
+<blockquote>
+<p>「路上小心」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「わかった。今晩風呂借りに行った時にでも、言っとくよ」</p>
+<blockquote>
+<p>「知道了。今晚去借浴室的时候，我会跟他说的」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「え？　いやそうじゃなくて、オレはどうしたらいいかの相談なんだけど」</p>
+<blockquote>
+<p>「诶？不，不是那样，我想商量的是我该怎么办啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「色々情報ありがとう、それじゃあな！」</p>
+<blockquote>
+<p>「谢谢你告诉我这么多，那再见！」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あ、おい、えー！？」</p>
+<blockquote>
+<p>「啊，喂，诶！？」</p>
+</blockquote>
+<p>サブの教えてくれた事は、おそらく本当だろう。</p>
+<blockquote>
+<p>萨布告诉我的事，大概是真的吧。</p>
+</blockquote>
+<p>嘘をつく必要もない。</p>
+<blockquote>
+<p>他也没必要撒谎。</p>
+</blockquote>
+<p>まさか、草津さんの浮かない顔の理由が、昨日の事と関連していたとは……</p>
+<blockquote>
+<p>没想到草津不开心的原因，会和昨天的事有关…</p>
+</blockquote>
+<p>渡良瀬さん率いる調査チームと、レゥちゃんやオレ。</p>
+<blockquote>
+<p>渡良濑率领的调查组，还有蕾和我。</p>
+</blockquote>
+<p>一見無関係に思えるそれらの事が、意外なところで繋がりを見せる。</p>
+<blockquote>
+<p>那些看起来毫无关系的事，却在意外的地方联系在了一起。</p>
+</blockquote>
+<p>あの日、正確には何が起きていたのだろうか？</p>
+<blockquote>
+<p>那天，到底发生了什么呢？</p>
+</blockquote>
+<p>とにかく気になる。</p>
+<blockquote>
+<p>总之我很在意。</p>
+</blockquote>
+<p>今晩にでも、それとなく聞いてみることに決めた。</p>
+<blockquote>
+<p>我决定今晚就找机会旁敲侧击地问问。</p>
+</blockquote>
+<p><strong>【由真】</strong>「おかえりー、どうだった？」</p>
+<blockquote>
+<p>「欢迎回来，怎么样了？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「サブにはサブなりの、思春期の心と身体の悩みがあって、中学生は大変だなあと思いました」</p>
+<blockquote>
+<p>「我觉得萨布有萨布自己的青春期身心烦恼，中学生真是辛苦啊」</p>
+</blockquote>
+<p><strong>【由真】</strong>「なによそれ？　それって甘酸っぱい悩み？　ねえ？」</p>
+<blockquote>
+<p>「什么嘛？那是酸酸甜甜的烦恼？呐？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なに身を乗り出して興味持ってるのさ」</p>
+<blockquote>
+<p>「你干嘛探出身子那么感兴趣啊」</p>
+</blockquote>
+<p><strong>【由真】</strong>「だってさ、気になるじゃない、ねえ？」</p>
+<blockquote>
+<p>「因为，很让人在意嘛，呐？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「駄目、秘密」</p>
+<blockquote>
+<p>「不行，秘密」</p>
+</blockquote>
+<p><strong>【由真】</strong>「ちぇ。ケチ！」</p>
+<blockquote>
+<p>「切。小气！」</p>
+</blockquote>
+<p>篠片さんには、秘密にしておいた。</p>
+<blockquote>
+<p>我对筱片老师保了密。</p>
+</blockquote>
+<p>サブの秘密を守ろうとかではなく、草津さんに対する印象が少し変わったからだった。</p>
+<blockquote>
+<p>并不是因为要守护萨布的秘密，而是因为我对草津的印象稍微改变了一些。</p>
+</blockquote>
+<p>彼女の、中学生特有のはねっかえりな所。</p>
+<blockquote>
+<p>她那中学生特有的叛逆之处。</p>
+</blockquote>
+<p>思春期の揺れ動く心。</p>
+<blockquote>
+<p>青春期摇摆不定的心。</p>
+</blockquote>
+<p>そして、自分の祖父を守ろうとした必死さ。</p>
+<blockquote>
+<p>以及，想要保护自己祖父的那份拼命。</p>
+</blockquote>
+<p>それらが混ざり合い、彼女に対する考え方が変わった。</p>
+<blockquote>
+<p>这些混在一起，让我对她的看法发生了变化。</p>
+</blockquote>
+<p>レゥちゃんと、彼女に関係する人々の複雑な関係。</p>
+<blockquote>
+<p>蕾和她周围的人们之间那复杂的关系。</p>
+</blockquote>
+<p>それらが、この町を舞台にして動き始めたような気がする。</p>
+<blockquote>
+<p>这些，感觉就要以这个小镇为舞台开始转动了。</p>
+</blockquote>
+<p>そしておそらく、そこにはオレも含まれているのだ。</p>
+<blockquote>
+<p>而且恐怕，我也被包含在其中。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

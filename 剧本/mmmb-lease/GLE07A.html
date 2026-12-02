@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GLE07A · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>GLE07A</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a> ｜ 源文件 <code>GLE07A.txt</code> ｜ 日文 177 行 ｜ 中文 177 行
+｜ 出场：恭平、浩人、渡良瀬、レゥ</p>
+</blockquote>
+<blockquote>
+<p>中日对照：177 / 177 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p>恭平さんがゴーサインを出したのは、辺りがもう、暗くなってからだった。</p>
+<blockquote>
+<p>恭平先生发出可以开始的信号时，周围已经暗了下来。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「これから催眠療法を始める」</p>
+<blockquote>
+<p>「接下来开始催眠疗法」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……はい？」</p>
+<blockquote>
+<p>「…啊？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「知らないのか？　催眠術」</p>
+<blockquote>
+<p>「你不知道吗？催眠术」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「知ってますけど……駄目ですよ、そんなの」</p>
+<blockquote>
+<p>「知道是知道…可是不行吧，这种事情」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「どうして？」</p>
+<blockquote>
+<p>「为什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「変な事、するんじゃないでしょうね」</p>
+<blockquote>
+<p>「不会要做什么奇怪的事吧」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「変な事って……お前なあ」</p>
+<blockquote>
+<p>「说什么奇怪的事…你这家伙啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「大体、レプリスに催眠術なんて利くんですか」</p>
+<blockquote>
+<p>「再说了，催眠术这种东西对雷普利斯有用吗」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「限りなく心に近い物には、同じ作用をもたらすと考えられる。どうだ、科学的だろう？」</p>
+<blockquote>
+<p>「对于无限接近于心的存在，可以认为同样的作用也会产生效果。怎么样，很科学吧？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……それは科学じゃありません」</p>
+<blockquote>
+<p>「…那才不叫科学」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いいんだよ。試してみるだけなんだから」</p>
+<blockquote>
+<p>「没关系啦，只是试试而已」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「勝手にマスターとか書き換えるつもりなんでしょ」</p>
+<blockquote>
+<p>「你们该不会是打算擅自改写主人权限之类的吧」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「しないよ。それはもっと、ハードウェア的な問題だ」</p>
+<blockquote>
+<p>「不会的。那更多是硬件方面的问题」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……でも、それじゃあ何のために？」</p>
+<blockquote>
+<p>「…可是，那是为了什么？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「恐怖の原因を取り除くためだ」</p>
+<blockquote>
+<p>「为了消除她恐惧的原因」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それは……」</p>
+<blockquote>
+<p>「那是…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ、わかってる。だからこそ、それを思い出させるんだ。アンナ・Ｏは知ってるか？」</p>
+<blockquote>
+<p>「嗯，我知道。所以才要让她想起来。你知道安娜・O吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「知りません。無知で悪かったですね」</p>
+<blockquote>
+<p>「不知道。这么无知抱歉啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いや、さっきまではオレも知らなかった。催眠療法の一つで、催眠浄化法というものがある。過去の恐怖や外傷体験を想起させ、浄化させるんだ」</p>
+<blockquote>
+<p>「不，其实直到刚才为止我也不知道。催眠疗法中，有一种称为催眠净化法的方法。就是让人想起过去的恐惧或创伤经历，再将其净化」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「まずは、あのベッドに寝かさなくちゃ話にならないからな」</p>
+<blockquote>
+<p>「因为首先不让她躺到那张床上就什么都开始不了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「えらく面倒なことをしますね」</p>
+<blockquote>
+<p>「还真是做了件麻烦事啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……誰のためだと思ってるんだ」</p>
+<blockquote>
+<p>「…你以为是为了谁」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ……レゥちゃんですか」</p>
+<blockquote>
+<p>「啊…是为了蕾吗」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ、それに、お前もだ」</p>
+<blockquote>
+<p>「嗯，然后还有你」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……う」</p>
+<blockquote>
+<p>「…呃」</p>
+</blockquote>
+<p>思い当たる節がありすぎる。</p>
+<blockquote>
+<p>能想到的原因太多了。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「まあそういうわけだ」</p>
+<blockquote>
+<p>「总之，就是这么回事」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「でも……さっきまでは知らなかったって？」</p>
+<blockquote>
+<p>「可是…你刚才说你之前还不知道？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いま読んで覚えた」</p>
+<blockquote>
+<p>「我刚刚看了，现在记住了」</p>
+</blockquote>
+<p>言いながら、さっきの紙の束をぽんぽんと叩く。</p>
+<blockquote>
+<p>他说着，轻轻拍了拍刚才那叠纸。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それだけの量をですか？」</p>
+<blockquote>
+<p>「那么多都记住了？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「必要があったからな。さて、始めるぞ？」</p>
+<blockquote>
+<p>「因为有必要。好了，开始吧？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「大丈夫なんですか？」</p>
+<blockquote>
+<p>「没问题吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「やればわかる。</p>
+<blockquote>
+<p>「做了就知道了。</p>
+</blockquote>
+<p>おい！　電気を消せ！」</p>
+<blockquote>
+<p>喂！把灯关掉！」</p>
+</blockquote>
+<p><strong>【スタッフＡ】</strong>「はい！」</p>
+<blockquote>
+<p>「是！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「うわ」</p>
+<blockquote>
+<p>「哇」</p>
+</blockquote>
+<p>急に、目の前が暗くなった。</p>
+<blockquote>
+<p>眼前突然暗了下来。</p>
+</blockquote>
+<p>少し先さえも、全く見通しがつかない。</p>
+<blockquote>
+<p>就连面前都完全看不清。</p>
+</blockquote>
+<p>小さな窓から入るはずのわずかな月明かりさえも、今はない。</p>
+<blockquote>
+<p>本该从小窗透进来的那点月光，现在也没有了。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……なにも、見えませんね」</p>
+<blockquote>
+<p>「…什么都看不见啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「窓も一応目張りさせてもらったからな。夜なのも都合がいい」</p>
+<blockquote>
+<p>「窗户也先让人封住了。现在是晚上也正方便」</p>
+</blockquote>
+<p><strong>【渡良瀬】</strong>「さあ、それでは始めようか」</p>
+<blockquote>
+<p>「好了，那就开始吧」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「了解です。レゥ、こちらを見ろ」</p>
+<blockquote>
+<p>「明白。蕾，看这边」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「え？　……う、うん」</p>
+<blockquote>
+<p>「诶？…啊，嗯」</p>
+</blockquote>
+<p>淡いライターの光が、劇的なまでに明るく映し出された。</p>
+<blockquote>
+<p>打火机那点微弱的光，却被映衬得异常明亮。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥ、これをよく見るんだ。目をそらさずに、なるべく瞬きもせずに」</p>
+<blockquote>
+<p>「蕾，好好看着这个。不要移开视线，也尽量不要眨眼」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……う、うん」</p>
+<blockquote>
+<p>「…嗯、嗯」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「浩人、レゥにそう命令してくれないか？」</p>
+<blockquote>
+<p>「浩人，你能像这样命令一下蕾吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「命令？」</p>
+<blockquote>
+<p>「命令？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「お前は一応レゥのマスターだ。催眠に必要なのは相手への信頼感だ。威光もそれに、すり替えることができる。命令という言い方が悪ければ、お願いしてくれ」</p>
+<blockquote>
+<p>「因为你是蕾的主人。催眠最先需要的是对对方的信任感。权威之类带来的影响力，也大多能替代这种作用」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんだかよくわかりませんが、そう言えばいいんですね？」</p>
+<blockquote>
+<p>「…虽然不大懂，但是我照着说就可以了吧？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ」</p>
+<blockquote>
+<p>「嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃん、目をそらさずに、なるべく瞬きもせずにその炎を見て」</p>
+<blockquote>
+<p>「蕾，不要移开视线，也尽量不要眨眼，看着那团火」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん」</p>
+<blockquote>
+<p>「嗯」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「その炎の中に、なんでもいい、思いついた形を言ってみてくれ」</p>
+<blockquote>
+<p>「看着那团火焰，什么都可以，把想到的形状试着说出来」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p>そこで、レゥちゃんは少し押し黙った。</p>
+<blockquote>
+<p>这时，蕾稍微沉默了一会儿。</p>
+</blockquote>
+<p>ロールシャッハテストのようなものだろうか？</p>
+<blockquote>
+<p>这算是类似罗夏墨迹测验的东西吗？</p>
+</blockquote>
+<p>正しい答えがあるとは思えない。</p>
+<blockquote>
+<p>我不觉得会有正确答案。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「なにが見える？　花の周りでゆらめく蝶か？　それとも……」</p>
+<blockquote>
+<p>「你看到什么了？是花边飞舞的蝴蝶？还是…」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん……ちょうちょにみえる」</p>
+<blockquote>
+<p>「嗯…看起来像蝴蝶」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そのまま……その蝶を追いかけるように、目を離さないでくれ」</p>
+<blockquote>
+<p>「就这样…像是在追着那只蝴蝶一样，不要移开视线」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p>その後、いくつか恭平さんが質問を繰り返していく内に、だんだんレゥちゃんの言葉が弱々しくなる。</p>
+<blockquote>
+<p>之后，在恭平先生反复问了几个问题的过程中，蕾的声音渐渐变得无力起来。</p>
+</blockquote>
+<p>炎の揺らめきと共にその身体がわずかに傾いだ。</p>
+<blockquote>
+<p>随着火焰摇曳，她的身体也微微倾斜了一下。</p>
+</blockquote>
+<p>その目は虚ろで、火をそのまま映し出している。</p>
+<blockquote>
+<p>她的眼神空洞，只映着那团火光。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「どうしてこんなに簡単にかかるか、不思議か？」</p>
+<blockquote>
+<p>「是不是觉得奇怪，为什么这么简单？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え？」</p>
+<blockquote>
+<p>「诶？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥならもう大丈夫だ。関係のない言葉は無視される」</p>
+<blockquote>
+<p>「蕾的话已经没问题了。无关的话会被忽略的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そう……なんですか。ええ、不思議です。さっきの質問とか、どういう意味だったんですか？」</p>
+<blockquote>
+<p>「是…这样吗。嗯，我确实觉得奇怪。刚才那些问题，到底有什么意义？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「蝶がうんぬんか？」</p>
+<blockquote>
+<p>「蝴蝶之类的？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ええ、正しい答えがあるようには思えなかったんで」</p>
+<blockquote>
+<p>「嗯，我不觉得这有什么正确答案」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「その通りだ。別に蝶でもなんでも、見えそうなものだったらなんでも良かったんだ」</p>
+<blockquote>
+<p>「就是这样。其实蝴蝶也好，别的什么也好，只要是看起来像的东西什么都行」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「でもレゥちゃんは、そうだって答えてましたけど？」</p>
+<blockquote>
+<p>「可是蕾也说是那样啊？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それが暗示だよ。答えなかったら、空の雲でもなんでも、反応するまで挙げていっただけだろう」</p>
+<blockquote>
+<p>【恭平」「那就是暗示。如果她没有回答，就说天上的云之类的，只是一直试到她有反应为止吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……暗示ですか」</p>
+<blockquote>
+<p>「…暗示吗」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「特にレゥやリースは精神が幼いからな。かかりやすいんだ」</p>
+<blockquote>
+<p>「尤其是蕾和莉丝，精神还很幼小，所以很容易被催眠」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え？　……リースもですか？」</p>
+<blockquote>
+<p>「诶？…莉丝也是吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ。ひょっとすると、レゥより幼いかもな」</p>
+<blockquote>
+<p>「嗯。说不定，比蕾还要幼小」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あのリースが？」</p>
+<blockquote>
+<p>「那个莉丝？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ことに、感情に限ったらだ。それまでは、そんなもの持っていなかったんだからな」</p>
+<blockquote>
+<p>「尤其是感情方面。毕竟在那之前，她根本没有那种东西」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そうですか」</p>
+<blockquote>
+<p>「…这样啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ。では、続けるか」</p>
+<blockquote>
+<p>「嗯，那就继续吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ、ちょっと待ってください」</p>
+<blockquote>
+<p>「啊，请等一下」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「どうかしたか？」</p>
+<blockquote>
+<p>「怎么了？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「目が、疲れたんで」</p>
+<blockquote>
+<p>「眼睛有点累了」</p>
+</blockquote>
+<p>長時間炎を眺めていたせいかな？</p>
+<blockquote>
+<p>也许是盯着火焰看了太久了？</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ、そりゃそうだろう。疲れさせるために火を見つめさせてるんだからな」</p>
+<blockquote>
+<p>「啊，那当然了。毕竟就是为了让她疲劳，才让她一直盯着火看的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「人間が知覚する情報の約七割は、視覚に頼っている。それを一時的に疲労させて、遮断するためさ。テレビの催眠術かなんかで、よく目をつぶらせるシーンがあるだろ？　あれと同じだ」</p>
+<blockquote>
+<p>「人类感知到的信息，大约有七成依赖视觉。就是为了让视觉暂时疲劳，将其切断。电视上的催眠术之类，不是经常会有让人闭上眼睛的场面吗？和那个是一样的」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「あとはそうだな。占い師が水晶玉を見つめるのも同じことだ。あれは自己催眠の一種なんだが……まあ今は関係ない話だったな」</p>
+<blockquote>
+<p>「还有就是。占卜师盯着水晶球看也是一样的道理。那算是自我催眠的一种…不过，这跟现在没啥关系」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「確かに……目は疲れました」</p>
+<blockquote>
+<p>「确实…眼睛有点累了」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「さて、じゃあそろそろ核心に触れるとするか」</p>
+<blockquote>
+<p>「好了，那差不多该进入核心了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……はい」</p>
+<blockquote>
+<p>「…好」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……質問をする。お前はそれに、答えるように」</p>
+<blockquote>
+<p>「…我会提问。你要回答我的问题」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……はい」</p>
+<blockquote>
+<p>「…是」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「お前の名前は？」</p>
+<blockquote>
+<p>「你的名字是？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ん？　どうした？」</p>
+<blockquote>
+<p>「嗯？　怎么了？」</p>
+</blockquote>
+<p>レゥちゃんは、何故か答えようとしない。</p>
+<blockquote>
+<p>蕾不知为何，并没有要回答的迹象。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「最初から、こんなもんなんですか？」</p>
+<blockquote>
+<p>「一开始应该是这样的吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いや、おかしい。まず手始めに、答えやすい質問から聞いてるんだが……もう一度聞く、お前の名前は？」</p>
+<blockquote>
+<p>「不对，有点奇怪。我是从好回答的问题开始问的…再问一次，你叫什么名字？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「Pmfh-00……」</p>
+<blockquote>
+<p>「Pmfh-00…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「型番号を聞いているんじゃない。お前の、名前だ」</p>
+<blockquote>
+<p>「我问的不是型号。是你的名字」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レプリスの弊害か？　……お前に与えられた、記号ではない名前を」</p>
+<blockquote>
+<p>「是蕾普莉丝的弊端吗？…说那个给你的、不是编号的名字」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……わたしは」</p>
+<blockquote>
+<p>「…我是」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「わたしは、レゥです」</p>
+<blockquote>
+<p>「我是，蕾」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「よし、それでは次の質問だ。六日前のことを、覚えているか？」</p>
+<blockquote>
+<p>「好，那就下一个问题。六天前的事，还记得吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……おぼえていません」</p>
+<blockquote>
+<p>「…不记得了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「覚えてないって言ってますよ？」</p>
+<blockquote>
+<p>「她说她不记得了哦？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「思い出したくないからブロックしているんだろう。では、その前の日のことから思い出していこう」</p>
+<blockquote>
+<p>「大概是因为不愿想起来，所以才把那段记忆封锁了。那就从前一天的事开始想吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……一週間前か」</p>
+<blockquote>
+<p>「…一周前吗」</p>
+</blockquote>
+<p>その日、オレは何をしていただろう？</p>
+<blockquote>
+<p>那天，我在做什么呢？</p>
+</blockquote>
+<p>そしてレゥちゃんも。</p>
+<blockquote>
+<p>还有蕾也是。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「でも、オレでさえ覚えていませんよ？　レゥちゃんは記憶がまだ……」</p>
+<blockquote>
+<p>「可是，连我都不记得了啊？蕾的记忆还…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「いや、実際にはお前も覚えているんだ。思い出せないだけだ。さあ、何をしていたか……少しずつでいい、話してみろ」</p>
+<blockquote>
+<p>「不，实际上你也记得，只是暂时想不起来了。来，说说你当时在做什么。慢慢来，一点一点说」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……おもいだせません」</p>
+<blockquote>
+<p>「…想不起来」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「朝起きて、なにをした？　そして朝食にはなにを？　その後どこに出掛けた？」</p>
+<blockquote>
+<p>「早上起床之后做了什么？然后早饭吃了什么？之后出门去了哪里？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「わか……わからない」</p>
+<blockquote>
+<p>「我…我不知道」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……覚めているのか？　レゥ、それは思い出せないだけなんだ。少しずつ、少しずつ思い出すんだ」</p>
+<blockquote>
+<p>「…你醒了吗？蕾，那只是暂时想不起来而已。一点一点，一点一点的想起来」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それでは質問を変えよう。お前のマスターは誰だ？」</p>
+<blockquote>
+<p>「那换个问题吧，你的主人是谁？」</p>
+</blockquote>
+<p>彼女は、今度ははっきりとした声でオレの名前を告げた。</p>
+<blockquote>
+<p>这一次，她用清楚的声音说出了我的名字。</p>
+</blockquote>
+<p>恭平さんが満足そうに頷く。</p>
+<blockquote>
+<p>恭平先生满意地点了点头。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「はっきり答えられるか……催眠状態から覚めているかどうかを調べたんだが、まだ有効だな」</p>
+<blockquote>
+<p>「能清楚回答啊…我本来是想确认她有没有从催眠状态中醒来，不过看来还有效」</p>
+</blockquote>
+<p>後半は、不思議そうな顔をしてしまったオレに、説明するようにつけ加えた。</p>
+<blockquote>
+<p>后半部分，是他看见我露出疑惑的表情后，为了说明而补充上的。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「もう一度聞く。一週間前、お前はなにをしていた？」</p>
+<blockquote>
+<p>「我再问一遍。一周前，你在做什么？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「わた……わたしは……」</p>
+<blockquote>
+<p>「我…我在」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「さあ」</p>
+<blockquote>
+<p>「说吧」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……わかりません」</p>
+<blockquote>
+<p>「…我不知道」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「覚えていないのか？　全く？」</p>
+<blockquote>
+<p>「是不记得吗？完全不记得？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「わかりません」</p>
+<blockquote>
+<p>「我不知道」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「覚えていない、ではなく、わからない？」</p>
+<blockquote>
+<p>「不是不记得，而是不知道？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……そうか、そういう事か」</p>
+<blockquote>
+<p>「…原来如此，是这么一回事啊」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どういうことですか？」</p>
+<blockquote>
+<p>「什么意思？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「最後に一つ、質問をする」</p>
+<blockquote>
+<p>「最后再问一个问题」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……恭平さん？」</p>
+<blockquote>
+<p>「…恭平先生？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「静かに。……いいか？　お前がマスターに認証されたのは、いつだ？　この世界にお前が生まれ出でたのは、いつのことだ？」</p>
+<blockquote>
+<p>「安静。…听好了。你被认证给主人的，是在什么时候？你诞生到这个世界上，又是在什么时候？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……う……うぅ」</p>
+<blockquote>
+<p>「…呜…呜呜」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ＹＥＳかＮＯで答えればいい。それは……」</p>
+<blockquote>
+<p>「回答是或不是就行。那是…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それは、六日前か？」</p>
+<blockquote>
+<p>「那是在六天前吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うあああああああ！」</p>
+<blockquote>
+<p>「呜啊啊啊啊啊啊！」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「おい！」</p>
+<blockquote>
+<p>「喂！」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……さすがに最新型のボディは違うな」</p>
+<blockquote>
+<p>「…最新型的机体果然不一样啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……だが」</p>
+<blockquote>
+<p>「…但是」</p>
+</blockquote>
+<p><strong>【渡良瀬】</strong>「恭平」</p>
+<blockquote>
+<p>「恭平」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「は……はい」</p>
+<blockquote>
+<p>「是…是」</p>
+</blockquote>
+<p><strong>【渡良瀬】</strong>「焦るな」</p>
+<blockquote>
+<p>「不要急」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「……失礼しました」</p>
+<blockquote>
+<p>「…失礼了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「彼女は？　今外に出て行ったのが？」</p>
+<blockquote>
+<p>「她呢？刚才跑出去的那个？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ああ……そういうことだ。おい！　電気をつけろ！」</p>
+<blockquote>
+<p>「嗯…就是这样。喂！把灯打开！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「追わなきゃ！」</p>
+<blockquote>
+<p>「我得去追她！」</p>
+</blockquote>
+<p>電気がつくのと同時に、走り出す。</p>
+<blockquote>
+<p>灯亮起来的同时，我冲了出去。</p>
+</blockquote>
+<p>慣れない光が強すぎて少しふらつきそうになるけど、今はそんなことはいっていられない。</p>
+<blockquote>
+<p>不习惯的强光刺得我有些站不稳，可现在顾不上这种事。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「おい待て……」</p>
+<blockquote>
+<p>「喂，等等…」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「って言って、聞くようなやつじゃなかったか」</p>
+<blockquote>
+<p>「就算这么说，他也不是会听的人啊」</p>
+</blockquote>
+<p><strong>【渡良瀬】</strong>「恭平……」</p>
+<blockquote>
+<p>「恭平…」</p>
+</blockquote>
+<p>ほとんど目をつぶるような形で外まで出ると、ようやく物がよく見えるようになる。</p>
+<blockquote>
+<p>我几乎闭着眼睛走到外面，这才终于能看清东西。</p>
+</blockquote>
+<p>月の淡い光でさえも、明る過ぎるくらいだった。</p>
+<blockquote>
+<p>就连那微弱的月光，都亮得有些刺眼。</p>
+</blockquote>
+<p>それだけ確認して、すぐに走り出す。</p>
+<blockquote>
+<p>确认能看清之后，我马上跑了起来。</p>
+</blockquote>
+<p>彼女が走り去った方角はわからなかった。</p>
+<blockquote>
+<p>我不知道她朝哪个方向跑了。</p>
+</blockquote>
+<p>でも―</p>
+<blockquote>
+<p>可是</p>
+</blockquote>
+<p>彼女と一番よく行った場所。</p>
+<blockquote>
+<p>和她最经常去的地方。</p>
+</blockquote>
+<p>短い時間ながら、何度か通った場所があるはずだ。</p>
+<blockquote>
+<p>虽然相处时间很短，但应该有个我们去过好几次的地方。</p>
+</blockquote>
+<p>どんなつもりで走り去ったにせよ、普通なら人のいない場所へ向かっている。</p>
+<blockquote>
+<p>不管是抱着什么打算跑的，正常来说，应该都是往没人的地方去了。</p>
+</blockquote>
+<p>そうでなければここから逃げ出す理由などない。</p>
+<blockquote>
+<p>不然的话，根本没有理由从这里逃出去。</p>
+</blockquote>
+<p>草津さんの家や、そして今出てきた倉庫は除外できるだろう。</p>
+<blockquote>
+<p>草津同学的家，还有刚出来的仓库应该都可以排除。</p>
+</blockquote>
+<p>行く当てもなく公民館の前に戻っている事も考えられる。</p>
+<blockquote>
+<p>也有可能是无处可去，回到了公民馆前。</p>
+</blockquote>
+<p>どこへ行くか―</p>
+<blockquote>
+<p>要去哪里</p>
+</blockquote>
+<p>海沿いの道</p>
+<blockquote>
+<p>海边道路</p>
+</blockquote>
+<p>診療所</p>
+<blockquote>
+<p>诊疗所</p>
+</blockquote>
+<p>公民館</p>
+<blockquote>
+<p>公民馆</p>
+</blockquote>
+<p>商店街</p>
+<blockquote>
+<p>商店街</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

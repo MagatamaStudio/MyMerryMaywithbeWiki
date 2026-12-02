@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D11 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>D11</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a> ｜ 源文件 <code>D11.txt</code> ｜ 日文 209 行 ｜ 中文 209 行
+｜ 出场：レゥ、浩人、サブ</p>
+</blockquote>
+<blockquote>
+<p>中日对照：209 / 209 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p>お昼を告げるサイレンがこの町に響き渡った。</p>
+<blockquote>
+<p>宣告正午的汽笛声响彻了这座小镇。</p>
+</blockquote>
+<p>今日も天気がいい。真っ青な空、その中に堂々と存在をアピールする太陽、それらに合わせるかのように真っ青な海がオレの視界いっぱいに広がっていた。</p>
+<blockquote>
+<p>今天天气依旧很好。湛蓝的天空，耀眼的太阳，还有与之呼应的湛蓝大海，填满了我的视野。</p>
+</blockquote>
+<p>あの朝の一騒動の後、オレは公民館のあの部屋で、一人で実習に備えて予習をしていた。</p>
+<blockquote>
+<p>早上那场风波过后，我独自在公民馆的房间里为实习做预习。</p>
+</blockquote>
+<p>それも一応の決着をつけて、昼飯の調達がてら一人で散歩する事にしたのだ。</p>
+<blockquote>
+<p>算是告一段落，我趁买午饭的时间独自出来散步。</p>
+</blockquote>
+<p>休日の海岸沿いの道というのに、人出はまばらだ。</p>
+<blockquote>
+<p>明明是假日的沿海道路，行人却稀稀拉拉。</p>
+</blockquote>
+<p>平日は確かこの時間位まで、水揚げされた魚を仕入れに仲買人がこの町に訪れるが、さすがに休日ともなると関係者は少ない。</p>
+<blockquote>
+<p>平日这个时间，会有批发商来采购刚捕捞的鱼，但一到假日，相关人员就少了很多。</p>
+</blockquote>
+<p>平日よりも休日の方が人が少なくなる町、それが清天町なのだろう。</p>
+<blockquote>
+<p>假日比平日人还少的小镇，这就是清天町吧。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ひろとくーん！」</p>
+<blockquote>
+<p>「浩人哥哥！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ん？　あれ、レゥちゃん……？」</p>
+<blockquote>
+<p>「嗯？咦，蕾…？」</p>
+</blockquote>
+<p>振り向くと、レゥちゃんが少し離れた所に一人でいた。</p>
+<blockquote>
+<p>我回头一看，蕾独自一人站在不远处。</p>
+</blockquote>
+<p>彼女は嬉しそうに駆け寄ってくる。</p>
+<blockquote>
+<p>她开心地朝我跑过来。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃん、こんな所でどうしたの？」</p>
+<blockquote>
+<p>「蕾，你怎么在这里？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あのね、おひるやすみだって！」</p>
+<blockquote>
+<p>「那个啊，午休啦！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あれ、でも今日はどうして？」</p>
+<blockquote>
+<p>「咦，那今天怎么回事？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「なにが？」</p>
+<blockquote>
+<p>「什么怎么回事？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だって、いつもあそこに行くとすぐに目を閉じて寝ているって……」</p>
+<blockquote>
+<p>「因为你平时一过去就会马上睡着的啊…」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん、そうなんだけどね、きょうはずっとおきてたの。こちょこちょってされなかったの」</p>
+<blockquote>
+<p>「嗯，是这样没错啦，可是今天一直都醒着哦。没有被挠痒痒」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうなんだ」</p>
+<blockquote>
+<p>「这样啊」</p>
+</blockquote>
+<p>意識を落とさないで検査をしていたという事なのだろうか。</p>
+<blockquote>
+<p>看来是没有让她失去意识，直接进行了检查。</p>
+</blockquote>
+<p>レゥちゃんに関する検査も、日々進行している事を感じさせた。</p>
+<blockquote>
+<p>这让我感觉到，关于蕾的检查正每天稳步推进。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ひろとくんはなにをしていたの？」</p>
+<blockquote>
+<p>「浩人哥哥刚才在做什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、昼飯を買いに行こうとして、ここで道草していたんだよ」</p>
+<blockquote>
+<p>「啊，我正要去买午饭，在这里随便逛逛」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「『みちくさ』？」</p>
+<blockquote>
+<p>「『随便逛逛』？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、途中でひとやすみ、よりみちのことだよ」</p>
+<blockquote>
+<p>「嗯，就是中途休息、绕点路的意思」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「そうなんだ！　じゃあじゃあひろとくん、おひる！」</p>
+<blockquote>
+<p>「原来是这样！那浩人哥哥，午饭！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え？」</p>
+<blockquote>
+<p>「哎？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ねえ、おひるいっしょにたべようよう、レゥはらぺこだよう！」</p>
+<blockquote>
+<p>「呐，一起吃午饭吧，蕾肚子好饿哦！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え？　ラボで用意してくれるんじゃないの？」</p>
+<blockquote>
+<p>「哎？研究所不是会准备吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「レゥはね、ひろとくんとたべたいの！　……ねえ、だめ？」</p>
+<blockquote>
+<p>「蕾啊，想和浩人哥哥一起吃！…呐，不行吗？」</p>
+</blockquote>
+<p>上目遣いでオレにねだる彼女。</p>
+<blockquote>
+<p>她抬眼看着我撒娇。</p>
+</blockquote>
+<p>その少し甘えたような声とせがむ仕草、それを断れるわけがない。</p>
+<blockquote>
+<p>那略带撒娇的声音和央求的样子，我根本无法拒绝。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「じゃあ、商店街でなにか弁当でも買って、そこらへんで食べようか？」</p>
+<blockquote>
+<p>「那我们去商业街买个便当，在这边吃吧？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「やったあ！」</p>
+<blockquote>
+<p>「太棒了！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ねえ、レゥちゃんは何が食べたい？」</p>
+<blockquote>
+<p>「呐，蕾想吃什么？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「なんでも！　ひろとくんがたべたいものをたべる！」</p>
+<blockquote>
+<p>「什么都可以！就吃浩人哥哥想吃的！」</p>
+</blockquote>
+<p>とは言うものの、この町にはコンビニなんてないし、都合良く、どこにでもあるような弁当屋なんていうものも見当たらない。</p>
+<blockquote>
+<p>话虽如此，这座小镇没有便利店，也找不到随处可见的便当店。</p>
+</blockquote>
+<p>暮らしていくのに必要最低限な店しかなさそうだ。</p>
+<blockquote>
+<p>看起来只有生活必需的最低限度的店铺。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ねえ、なににするの？」</p>
+<blockquote>
+<p>「呐，要吃什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そうだなあ、って言ってもなにもないなあ」</p>
+<blockquote>
+<p>「…这个嘛，可是也没什么选择呢」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あ！　あそこ！」</p>
+<blockquote>
+<p>「啊！那边！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ん？　何かいい店見つけたの？」</p>
+<blockquote>
+<p>「嗯？找到好吃的店了？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ブッチンだ！　おーい！」</p>
+<blockquote>
+<p>「布钦！喂！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「サブ？」</p>
+<blockquote>
+<p>「萨布？」</p>
+</blockquote>
+<p>かなり離れた所に、サブがのほほんとした様子で歩いていた。</p>
+<blockquote>
+<p>很远的地方，萨布正悠哉地走着。</p>
+</blockquote>
+<p>それにしてもレゥちゃんは、あんな遠くにいるのをよく見つけるな。</p>
+<blockquote>
+<p>话说回来，蕾居然能发现那么远的他。</p>
+</blockquote>
+<p>サブは気づかなかったので、レゥちゃんは駆け寄って、飛びついていた。</p>
+<blockquote>
+<p>萨布没有注意到，蕾跑过去扑到了他身上。</p>
+</blockquote>
+<p><strong>【サブ】</strong>「うおう！　わ！」</p>
+<blockquote>
+<p>「哇！哇！」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ブッチン！　ねえねえ、ここらへんでなにかおいしいものしらない？」</p>
+<blockquote>
+<p>「布钦！呐呐，你知不知道这附近有什么好吃的？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「え？　え、な、なんだ？」</p>
+<blockquote>
+<p>「哎？呃，什么？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ねえおしえてよう！　レゥはおなかとせなかがぺしゃんこなんだよう！」</p>
+<blockquote>
+<p>「快告诉我啦！蕾肚子饿得扁扁的啦！」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「え？　なに？　ぺしゃんこ？」</p>
+<blockquote>
+<p>「哎？什么？扁扁的？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「よう、サブ。休みの日に何してんだ？」</p>
+<blockquote>
+<p>「哟，萨布。假日在做什么？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あ、せんせい、おっす」</p>
+<blockquote>
+<p>「啊，老师，呦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「先生に向かってそんな挨拶はないだろ？」</p>
+<blockquote>
+<p>「对老师可不能这么打招呼吧」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「いいんだよ、半熟教師にはそれくらいで」</p>
+<blockquote>
+<p>「没事啦，对实习老师这样就够了」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ねえねえブッチン！　レゥのしつもんにこたえてよう！」</p>
+<blockquote>
+<p>「呐呐布钦！回答蕾的问题啦！」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「え？　質問？」</p>
+<blockquote>
+<p>「哎？问题？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ここらへんで弁当屋とか何かないか？」</p>
+<blockquote>
+<p>「这附近有没有便当店之类的？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ああ、そんなんはないよ。ただしこの町一番のベーカリーショップなら知ってるけどな！」</p>
+<blockquote>
+<p>「啊，那种地方没有哦。不过我知道这座小镇最好的面包店！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、普通のパン屋さんだろ？」</p>
+<blockquote>
+<p>【浩人」「啊，就是普通的面包店吧？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「え！？　パンやさん！？」</p>
+<blockquote>
+<p>「哎！？面包店！？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「おうよ！　それくらいしか昼飯を買い食いできる所は知らねえけど、どうする？」</p>
+<blockquote>
+<p>「哦！能外带午饭的地方我就知道这个，怎么样？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「レゥ、パンたべる！　ひろとくん、ねえそこにしよう！」</p>
+<blockquote>
+<p>「蕾要吃面包！浩人哥哥，呐就去那里吧！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「うん。じゃあそこで。どこにあるんだよ？」</p>
+<blockquote>
+<p>「嗯。那就去那边。在哪里？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「まあまあ焦るなよ、ほれ？」</p>
+<blockquote>
+<p>「别急别急，你看？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「はい、あくしゅ♪」</p>
+<blockquote>
+<p>「嘿咻♪」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「違うよ！　ほら、このサブ様に物を尋ねるなら、情報料を払いな！」</p>
+<blockquote>
+<p>「不对！你看，要是想向本萨布大人打听情报，就得付情报费！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、そうか。そうだったな」</p>
+<blockquote>
+<p>「啊，是吗。原来如此」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「いてててててててて！　いたい！　いたいってば！」</p>
+<blockquote>
+<p>「痛痛痛痛痛！痛！好痛啦！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「とりあえず、お前もこりねえなあ」</p>
+<blockquote>
+<p>「你真是一点都不吸取教训」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「わかった！　わかった！　ギブ！　ギブ！！！」</p>
+<blockquote>
+<p>「我知道了！我知道了！我投降！投降！！！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「もう、こっちはあんまり時間ないんだからさっさと教えろよ。どこにあるんだ？」</p>
+<blockquote>
+<p>「真是的，我没什么时间，快告诉我。在哪里？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「ほら、そこ。あそこの角を曲がってすぐだよ」</p>
+<blockquote>
+<p>「你看，那边。转过那个拐角马上就到」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、さんきゅ。さすがサブは物知りだな」</p>
+<blockquote>
+<p>「啊，谢了。不愧是萨布，消息真灵通」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「あたりまえだろ。あそこの店のおばちゃんは親切だからいっぱい買ってやれよ。じゃあな！」</p>
+<blockquote>
+<p>「那是当然。那家店的阿姨很亲切，多买点哦。那拜拜！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あれ？　サブはこれから何しに行くんだよ？」</p>
+<blockquote>
+<p>「哎？萨布你接下来要去做什么？」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「オレはその……ミリに……ごにょごにょ」</p>
+<blockquote>
+<p>「我要去…米莉那边…支支吾吾」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、わかった。はいはい。草津さんに変な事すんなよ」</p>
+<blockquote>
+<p>「啊，知道了。行行行。不准对草津做奇怪的事」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「すんなよブッチン」</p>
+<blockquote>
+<p>「不准做哦布钦」</p>
+</blockquote>
+<p><strong>【サブ】</strong>「するわけねえだろっ！　ばーか！！」</p>
+<blockquote>
+<p>【萨布」「我才不会做呢！笨蛋！！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……あいつも青春してるよな」</p>
+<blockquote>
+<p>「…那家伙也在享受青春啊」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ふぇ？　『せいしゅん』ってするものなの？」</p>
+<blockquote>
+<p>「哎？『青春』是要做什么的？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そういう言い方もあるの。さて、レゥちゃんのお昼休みがなくなっちゃうからさくっと買っちゃおうか？」</p>
+<blockquote>
+<p>「也有这种说法啦。好了，再不快点蕾的午休就要结束了，快去买吧？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん！」</p>
+<blockquote>
+<p>「嗯！」</p>
+</blockquote>
+<p>パンを買った後、結局オレ達は元の海沿いの道に戻って、ベンチに座って昼飯を食べていた。</p>
+<blockquote>
+<p>买完面包后，我们回到了原来的海边小路，坐在长椅上吃午饭。</p>
+</blockquote>
+<p>レゥちゃんは、菓子パンでも何でも、嬉しそうに食べる。</p>
+<blockquote>
+<p>蕾不管是甜面包还是什么，都吃得很开心。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「おいしい？」</p>
+<blockquote>
+<p>「好吃吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん！　レゥね、こんなおいしいパンははじめてだよ！」</p>
+<blockquote>
+<p>「嗯！蕾啊，第一次吃到这么好吃的面包！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうなの？」</p>
+<blockquote>
+<p>「是吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「そうだよ！　あのね、『つくみこうこう』じゃあね、もっとヘンなパンしかなかったんだもん！」</p>
+<blockquote>
+<p>「是啊！那个啊，在『津久见高中』的时候，只有更奇怪的面包哦！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どんなパン？」</p>
+<blockquote>
+<p>「什么样的面包？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「えっとね、たしかね……フランクフルトたいわんふうパンとか！」</p>
+<blockquote>
+<p>「嗯，我记得好像是……法兰克福台湾风味面包之类的！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？　なに？」</p>
+<blockquote>
+<p>【浩人」「…哎？什么？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あのね、フランクフルトがパンに、はいってるんだけど、バナナも一緒なの。それでケチャップがどばーっと」</p>
+<blockquote>
+<p>「那个啊，面包里有法兰克福香肠，还有香蕉。然后再挤上满满的番茄酱」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それ、人間の食い物？」</p>
+<blockquote>
+<p>「那算是人类的食物吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「みんなはね、おいしいおいしいってたべてたよ！」</p>
+<blockquote>
+<p>「大家都吃得津津有味哦！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「他には何かある？」</p>
+<blockquote>
+<p>「还有别的吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「えーっとねえ、チョコビーフ、つきみあんぱん、てりやきメロンとか、えーと、えーと……」</p>
+<blockquote>
+<p>「嗯…巧克力牛肉、望月豆沙包、照烧甜瓜之类的，嗯…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃん、も、もういいや。なんだかこっちの食欲までなくなるよ」</p>
+<blockquote>
+<p>「蕾，够、够了。我连食欲都要没了」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ふぇ？」</p>
+<blockquote>
+<p>「哎？」</p>
+</blockquote>
+<p>レゥちゃんが前にいた場所って、一体どんなとこなんだ？</p>
+<blockquote>
+<p>蕾之前待的地方到底是什么地方啊。</p>
+</blockquote>
+<p>そこにいた学生達の常識を疑ってしまうような感じだ。</p>
+<blockquote>
+<p>我甚至开始怀疑住在那里的学生们的常识。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「よく、そんな所で無事だったね？」</p>
+<blockquote>
+<p>「你居然能平安待在那种地方」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「どうして？」</p>
+<blockquote>
+<p>「为什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だって、それはまともな食い物じゃないと思うよ」</p>
+<blockquote>
+<p>「因为那根本不算是正常的食物啊」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「そうなんだ。でもね、おにいちゃんもじつはそういってたよ」</p>
+<blockquote>
+<p>「这样啊。但是啊，哥哥也这么说过哦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そっか。ねえ、そう言えばちゃんと聞いていなかったんだけど、その『つくみこうこうのあみりょう』ってどんな所なの？」</p>
+<blockquote>
+<p>「是吗。呐，说起来我之前没好好问，那个『津久见高中的阿见寮宿舍』是什么样的地方？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あのね、ぼろっちいところだった！」</p>
+<blockquote>
+<p>「那个啊，是破破的地方！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それは今の公民館も負けず劣らずだよ」</p>
+<blockquote>
+<p>「现在的公民馆也毫不逊色哦」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ううん、ここよりもおんぼろだよ。ゆかなんか、ぎしぎしうるさいんだから」</p>
+<blockquote>
+<p>「才不是，比这里更破哦。地板之类的，还嘎吱嘎吱响」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「楽しそうな所じゃない」</p>
+<blockquote>
+<p>「听起来不是什么开心的地方」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん。それでね、たえさんっていうひとが『りょうぼだいり』さんで、たえさんもがっこうにいってた」</p>
+<blockquote>
+<p>「嗯。然后啊，有个叫多惠的人是『宿舍管理员』，多惠也去过学校」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「その人はもしかして高校生なの？」</p>
+<blockquote>
+<p>「那个人该不会是高中生？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ちがうよ、こうこうじゃなくて、えーっと……」</p>
+<blockquote>
+<p>「不是哦，不是高中，嗯…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「大学生？」</p>
+<blockquote>
+<p>「大学生？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「きっとそれ。でね、そのひとはおさけと『ごうこん』がだいすきだった」</p>
+<blockquote>
+<p>「应该是吧。然后啊，那个人最喜欢酒和『混酿』了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんな人が学生寮を取り仕切っているなんて……すごいよな」</p>
+<blockquote>
+<p>「让这种人管理学生宿舍…也太厉害了吧」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ん？　すごいのそれ？」</p>
+<blockquote>
+<p>「嗯？厉害吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「とってもね」</p>
+<blockquote>
+<p>「非常厉害哦」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「でもたえさんはいつものんきさんだったよ。おとこのこも、おんなのこもえいやってあしらってたもん」</p>
+<blockquote>
+<p>「可是多惠总是很悠闲哦。不管男生还是女生，都一概轻松应付」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃん、ちょっと待って」</p>
+<blockquote>
+<p>「蕾，等一下」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「なに？」</p>
+<blockquote>
+<p>「怎么了？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「今、『男の子も、女の子も』って……」</p>
+<blockquote>
+<p>「你刚才说『不管男生还是女生』…」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん。『つくみこうこうのあみりょう』はおとこのこと、おんなのこがいっしょだったよ」</p>
+<blockquote>
+<p>「嗯。『津久见高中的阿见寮宿舍』是男生和女生一起住的哦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「うそ！？」</p>
+<blockquote>
+<p>「骗人！？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ほんとだよ！　レゥ、うそついてないもん！」</p>
+<blockquote>
+<p>「是真的！蕾才没有说谎！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だって……その、ハムスターをオスメス一緒くたにして同じ籠の中に入れとくようなもんだろう」</p>
+<blockquote>
+<p>「可是…那简直就像把公母仓鼠随便混养在同一个笼子里一样」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ふぇ？　よくわかんないよう！」</p>
+<blockquote>
+<p>「哎？我听不懂！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「とにかく……そこはすっごく危なかったという事だよ」</p>
+<blockquote>
+<p>「总之…那个地方非常危险」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「寝ていると気がついたら男がいたり、風呂を覗かれたりとか、そういうのがはびこってるとかそういうこと」</p>
+<blockquote>
+<p>【浩人」「比如睡着的时候有男生出现、被偷看洗澡之类的，到处都是这种事」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「レゥ、よくやったよ？」</p>
+<blockquote>
+<p>「蕾经常这么做哦？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんだって―！」</p>
+<blockquote>
+<p>「你说什么！」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん。おにいちゃんのおふとんによいしょよいしょって」</p>
+<blockquote>
+<p>「嗯。会爬上哥哥的被窝哦」</p>
+</blockquote>
+<p>……だから昨日の朝、オレの布団でやった事も平気でできたのか。</p>
+<blockquote>
+<p>…所以昨天早上，她才能毫不在意地钻进我的被窝。</p>
+</blockquote>
+<p>その『お兄ちゃん』である渡良瀬恭介に無駄な殺意を抱く。</p>
+<blockquote>
+<p>我对那个所谓『哥哥』的渡良濑恭介，无端产生了杀意。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そ、それで、その学生寮の外とかに遊び場やお友達は？」</p>
+<blockquote>
+<p>「那、那宿舍外面有游乐场或者朋友吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「こうえんとか、しょうてんがいとか、かわらとか！」</p>
+<blockquote>
+<p>「公园、商店街、河边之类的！」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「そこでね、みさおちゃんとよくあそんだ！」</p>
+<blockquote>
+<p>「在那里啊，我经常和操一起玩！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「みさおちゃん？」</p>
+<blockquote>
+<p>「操？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん！　みさおちゃんはね、こわがりなの」</p>
+<blockquote>
+<p>「嗯！操啊，很胆小的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「こわがりって？」</p>
+<blockquote>
+<p>「胆小？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「さいしょはね、いつもどきどきおどおどしてた！　けどなかよくなったらすっごくかわいいの！」</p>
+<blockquote>
+<p>「一开始啊，总是紧张兮兮的！可是关系变好之后就超可爱的！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ケンカとかしなかったの？」</p>
+<blockquote>
+<p>「没有吵过架吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うーんと、えーっと……」</p>
+<blockquote>
+<p>「嗯…呃…」</p>
+</blockquote>
+<p>彼女は一瞬考える素振りをするが、すぐまた元に戻ってにっこりとした。</p>
+<blockquote>
+<p>她一瞬间露出思考的样子，但很快又恢复笑容。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ないよ！」</p>
+<blockquote>
+<p>「没有哦！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そうか。じゃあ仲の良い友達なんだな」</p>
+<blockquote>
+<p>「是吗。那真是感情很好的朋友」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「うん！　ねえ、ひろとくん、どうしてそんなことをきくの？」</p>
+<blockquote>
+<p>「嗯！呐，浩人哥哥，为什么问这些？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ん。そうだね……知りたくなったんだよ。レゥちゃんの事が」</p>
+<blockquote>
+<p>「嗯。这个嘛…因为我想知道啊。关于蕾的事」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「レゥのこと？」</p>
+<blockquote>
+<p>「关于蕾的事？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃんの、ここに来る以前の事って何も知らないからさ」</p>
+<blockquote>
+<p>【浩人」「我完全不知道蕾来这里之前的事」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「少しだけね、気になったんだよ」</p>
+<blockquote>
+<p>「只是有点在意而已」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「そうなんだ……えへへ」</p>
+<blockquote>
+<p>「原来是这样…嘿嘿」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レゥちゃん？」</p>
+<blockquote>
+<p>「蕾？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「へへへ……ちょっぴし……うれしい、かな」</p>
+<blockquote>
+<p>「嘻嘻…有点…开心」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「え、どうして？」</p>
+<blockquote>
+<p>「哎，为什么？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「だってね、レゥね、ひろとくんにいままでそんなかんじにきかれなかったから。だれかにね、レゥのことをおぼえていてくれるってすてきだなって……へ、へんかな？」</p>
+<blockquote>
+<p>「因为啊，蕾从来没有被浩人哥哥这样问过。能有人记得蕾的事，真好…奇怪吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんなことないよ。そう言ってくれると、うれしいよ」</p>
+<blockquote>
+<p>「不会哦。你这么说，我很开心」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あのそうこのひとたちはいろいろきくけど、レゥがどんなにたのしくしゃべっても、うれしがってくれなかったの。だからね、ひろとくんがいっしょうけんめいきいてくれて……ね、ひろとくん」</p>
+<blockquote>
+<p>「虽然这里的人也会问很多问题，可是不管蕾说得多开心，他们都不会高兴。所以啊，浩人哥哥愿意认真听我说…呐，浩人哥哥」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なに？」</p>
+<blockquote>
+<p>「怎么了？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「レゥとのおもいでといましゃべったこと、わすれないでくれる？」</p>
+<blockquote>
+<p>「你不会忘记和蕾的回忆，还有现在说的话吧？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ、忘れないよ」</p>
+<blockquote>
+<p>「嗯，不会忘记」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「じゃあ、はい」</p>
+<blockquote>
+<p>「那，好」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ん？」</p>
+<blockquote>
+<p>「嗯？」</p>
+</blockquote>
+<p>レゥちゃんは、ちょこんと小指を出してきた。</p>
+<blockquote>
+<p>蕾乖乖地伸出小拇指。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「じゃあ、やくそくのしるしとして、ゆびきりして。ね？」</p>
+<blockquote>
+<p>「那，作为约定的证明，拉钩。好吗？」</p>
+</blockquote>
+<p>オレは彼女の小指に自分の小指を絡ませる。</p>
+<blockquote>
+<p>我用自己的小拇指勾住她的小拇指。</p>
+</blockquote>
+<p>そうしたら、レゥちゃんはしばらく小指を絡ませた後、残り指も、オレの指に絡ませてきた。</p>
+<blockquote>
+<p>接着，蕾在勾住小拇指后，又把其他手指也缠上了我的手指。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ね……ちょっとだけ、こうしてて、いい？」</p>
+<blockquote>
+<p>「呐…就这样，稍微抱一会儿，好吗？」</p>
+</blockquote>
+<p>オレは答えない代わりに少し、彼女の手を握る力を強くした。</p>
+<blockquote>
+<p>我没有回答，只是稍微用力握紧了她的手。</p>
+</blockquote>
+<p>レゥちゃんは何も言わずになすがままになっていた。</p>
+<blockquote>
+<p>蕾一言不发，任由我握着。</p>
+</blockquote>
+<p>波の音がオレ達を包む。</p>
+<blockquote>
+<p>海浪声包围着我们。</p>
+</blockquote>
+<p>海からの潮風がオレ達を囲む。</p>
+<blockquote>
+<p>海风轻抚着我们。</p>
+</blockquote>
+<p>周囲には誰もいない。</p>
+<blockquote>
+<p>周围没有任何人。</p>
+</blockquote>
+<p>まるで世界で残った最後の男女のような、そんな錯覚に陥る。</p>
+<blockquote>
+<p>我产生了一种错觉，仿佛我们是世界上仅剩的两个人。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ね……ひろとくん、あのね」</p>
+<blockquote>
+<p>「呐…浩人哥哥，那个」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……なに？」</p>
+<blockquote>
+<p>「…怎么了？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……ぜんぶ、おわったら、どこかひろとくんと……どこかいきたいな」</p>
+<blockquote>
+<p>「…等一切都结束后，想和浩人哥哥一起去某个地方」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どこかって……どこ？」</p>
+<blockquote>
+<p>「某个地方…是哪里？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「どこでもいい。ひろとくんがすきなところでもいいし、いきたいところでもいい。レゥ、ひろとくんと……」</p>
+<blockquote>
+<p>【蕾」「哪里都可以。浩人哥哥喜欢的地方，想去的地方都可以。蕾想和浩人哥哥一起…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……ん？」</p>
+<blockquote>
+<p>「…嗯？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ひろとくんと、おもいでがほしいから……」</p>
+<blockquote>
+<p>「因为想和浩人哥哥留下回忆…」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……じかん、きちゃったね」</p>
+<blockquote>
+<p>「…时间到了呢」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……じゃあね、またゆうがたね」</p>
+<blockquote>
+<p>「…那傍晚见」</p>
+</blockquote>
+<p>言葉とは裏腹にレゥちゃんは動かなかった。</p>
+<blockquote>
+<p>嘴上这么说，蕾却没有动。</p>
+</blockquote>
+<p>この時間を名残惜しんでいるようだった。</p>
+<blockquote>
+<p>看起来很舍不得这段时光。</p>
+</blockquote>
+<p>彼女の目はかすかに濡れて、わずかに瞳の奥の光は揺れていた。</p>
+<blockquote>
+<p>她的眼眶微微湿润，眼底的光芒微微晃动。</p>
+</blockquote>
+<p>オレの瞳を捉えて離さず、その表情は何かをオレに伝えたいような感じがする。</p>
+<blockquote>
+<p>她紧紧盯着我的眼睛，仿佛想告诉我什么。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……レゥちゃん？」</p>
+<blockquote>
+<p>「…蕾？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ううん……なんでもない。じゃあいくね。ゆうがたおむかえにきてね」</p>
+<blockquote>
+<p>「没有…没什么。那我走了。傍晚要来接我哦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「わかった」</p>
+<blockquote>
+<p>「知道了」</p>
+</blockquote>
+<p>そう言うと、ゆっくりと繋がりあった手が解かれていく。</p>
+<blockquote>
+<p>说完，我们紧紧相握的手缓缓松开。</p>
+</blockquote>
+<p>そしてそのままオレを見ながら後ろ向きにゆっくり歩いていった。</p>
+<blockquote>
+<p>她就这样一边看着我，一边慢慢向后退。</p>
+</blockquote>
+<p>そのせつなそうな表情に思わずオレは声をかけた。</p>
+<blockquote>
+<p>看着她难过的表情，我忍不住叫住了她。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ねー！　レゥちゃん！」</p>
+<blockquote>
+<p>「喂！蕾！」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……なにー？」</p>
+<blockquote>
+<p>「…怎么了？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なにか、あそこで、辛い事でも……！」</p>
+<blockquote>
+<p>「你在那里，是不是有什么难过的事…！」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ちーがーうーよー！　ただ、ひろとくんのかおをちょっとでもみていたいだけー！」</p>
+<blockquote>
+<p>「才—不—是—呢！只是，想再多看一眼浩人哥哥的脸！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…哎？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「へへへ……うーそー！　じゃあねー！」</p>
+<blockquote>
+<p>「嘻嘻…骗—你—的！拜拜！」</p>
+</blockquote>
+<p>レゥちゃんは最後にそう大きく叫んだ後、くるっと振り返って走り出した。</p>
+<blockquote>
+<p>蕾最后大喊一声，转过身跑了起来。</p>
+</blockquote>
+<p>しかし、数歩駆け出した後、すぐに海岸の砂に足を取られて転んだ。</p>
+<blockquote>
+<p>但是，刚跑出几步，就被海边的沙子绊倒了。</p>
+</blockquote>
+<p>オレは大きく笑った。</p>
+<blockquote>
+<p>我忍不住大笑起来。</p>
+</blockquote>
+<p>レゥちゃんは一瞬泣き出しそうになった。</p>
+<blockquote>
+<p>蕾一瞬间快要哭出来。</p>
+</blockquote>
+<p>でも、オレが大笑いをしているのに気づいて、一度は頬を膨らませながら怒り出す。</p>
+<blockquote>
+<p>但她注意到我在大笑，先是鼓起脸颊生气。</p>
+</blockquote>
+<p>結局はその大笑いにつられて、レゥちゃんも笑顔を見せてくれた。</p>
+<blockquote>
+<p>最后也被我的大笑传染，露出了笑容。</p>
+</blockquote>
+<p>レゥちゃんを見ていると、何か暖かい気持ちにさせられる。</p>
+<blockquote>
+<p>看着蕾，我心里就会变得暖暖的。</p>
+</blockquote>
+<p>そして彼女自身も、オレに同じものを求めているような、そんな気がした。</p>
+<blockquote>
+<p>我感觉，她也在向我寻求同样的温暖。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>
