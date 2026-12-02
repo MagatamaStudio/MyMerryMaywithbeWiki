@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCRE05 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>SCRE05</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a> ｜ 源文件 <code>SCRE05.txt</code> ｜ 日文 114 行 ｜ 中文 114 行
+｜ 出场：恭平、恭介、榛名ひとえ</p>
+</blockquote>
+<blockquote>
+<p>中日对照：114 / 114 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p>眠れない。</p>
+<blockquote>
+<p>睡不着。</p>
+</blockquote>
+<p>原因はもちろんレゥとのことだった。</p>
+<blockquote>
+<p>原因当然是蕾的事情</p>
+</blockquote>
+<p>さっきからずっと、二人のレプリスのことを考えている。</p>
+<blockquote>
+<p>从刚才开始，一直在思考两位雷普利斯的事情。</p>
+</blockquote>
+<p>確かにオレは、リースに対して心地よさを感じた。</p>
+<blockquote>
+<p>的确，我从莉丝身上感到了安心感。</p>
+</blockquote>
+<p>だけど、同時に違和感も感じていた。</p>
+<blockquote>
+<p>但是，同时也感到了违和感。</p>
+</blockquote>
+<p>彼女の微笑も気遣いも、全てプログラムされたものだという事。</p>
+<blockquote>
+<p>她的微笑也好体贴也好，全是被程序设定好的。</p>
+</blockquote>
+<p>それは、リースと一緒の時間を過ごしていくうちに、どんどん強くなっていった。</p>
+<blockquote>
+<p>这种感觉随着和莉丝相处的时间变长，变得愈发强烈</p>
+</blockquote>
+<p>なら、レゥは？</p>
+<blockquote>
+<p>那么，蕾呢？</p>
+</blockquote>
+<p>多分レゥも、ある地点までは、同じだったんだろう。</p>
+<blockquote>
+<p>大概蕾的某种地方也是这样的。</p>
+</blockquote>
+<p>最初からあったオレへの好意は、そうでないと説明がつかない。</p>
+<blockquote>
+<p>不然无法说明为什么从一开始就对我抱有好感。</p>
+</blockquote>
+<p>起動時に発生したバグの影響は、そこにまでは及んでいなかったらしい。</p>
+<blockquote>
+<p>启动时发生的故障，好像没有影响到那方面。</p>
+</blockquote>
+<p>でも……</p>
+<blockquote>
+<p>但是…</p>
+</blockquote>
+<p>レゥは明らかにリースとは違った。</p>
+<blockquote>
+<p>蕾明显和莉丝不同。</p>
+</blockquote>
+<p>泣いたり、笑ったり、時には怒ったりする。</p>
+<blockquote>
+<p>有时哭有时笑，还会生气。</p>
+</blockquote>
+<p>レゥは自分で考えて、自分で判断する。</p>
+<blockquote>
+<p>蕾会自己思考，自己判断。</p>
+</blockquote>
+<p>だから彼女は、レプリスではない。</p>
+<blockquote>
+<p>所以，她不是雷普利斯</p>
+</blockquote>
+<p>じゃあなんだ？</p>
+<blockquote>
+<p>那到底是什么？</p>
+</blockquote>
+<p>―ヒト―</p>
+<blockquote>
+<p>人</p>
+</blockquote>
+<p>正確じゃないけど、それが一番真実に近い。</p>
+<blockquote>
+<p>这个答案并不正确，但是最接近真相。</p>
+</blockquote>
+<p>結局オレの、レゥに対する考え方は間違っていたんだろうか？</p>
+<blockquote>
+<p>说到底，我对蕾的想法是不是错了？</p>
+</blockquote>
+<p>出した結論は……間違っていたんだろうか？</p>
+<blockquote>
+<p>得出的结论…难道错了吗？</p>
+</blockquote>
+<p>やがて朝が来る。</p>
+<blockquote>
+<p>终于天亮了。</p>
+</blockquote>
+<p>このサイクルは絶対的で揺るぎない。</p>
+<blockquote>
+<p>这个循环是绝对的，无法动摇的。</p>
+</blockquote>
+<p>こんなに完璧な世界なのに、そこに住むオレは不完全で愚かで、どうしようもない生き物だった。</p>
+<blockquote>
+<p>明明是这么完美的世界，居住在这里的我却是残缺、愚蠢、无可救药的生物。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「なんだ、恭介、元気ないな……やっぱり、レゥのことか？」</p>
+<blockquote>
+<p>「怎么了，恭介，没有精神呢…果然，是因为蕾的事情吗？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「まあ……ね。オレは正しかったんだろうか？」</p>
+<blockquote>
+<p>「嘛…是啊。我做的对吗？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「そんなのは、後になってからでないとわからない」</p>
+<blockquote>
+<p>「那种事情，只有事后才会知道」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「そんな！」</p>
+<blockquote>
+<p>「怎么这样！」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「無責任でそう言ってるわけじゃない。ただ、今回のことはお前にとって最善だと思えることをしたんだろう？　ならもっと自信を持て」</p>
+<blockquote>
+<p>「我并不是不负责任才这样说。只是，这次的事情你应该做到了你认为的最好吧?既然如此就拿出自信来」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「持てないから……悩んでるんだ」</p>
+<blockquote>
+<p>「就算没有自信…才会苦恼的啊」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「もし後悔するような結果になろうとも、それは後で絶対にお前のためになる」</p>
+<blockquote>
+<p>「就算结果会让你后悔，那也会在事后成为你的财富」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「それじゃ意味がないんだ」</p>
+<blockquote>
+<p>「那样就没有意义了」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「なあ、恭介」</p>
+<blockquote>
+<p>「我说，恭介」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「今回は自分で考えろ。それがお前の生きる道だ。</p>
+<blockquote>
+<p>「这次就自己思考吧。这就是你的生存之道。</p>
+</blockquote>
+<p>……ごっそさん。早くしないと遅刻するぞ」</p>
+<blockquote>
+<p>…多谢款待。不快点的话要迟到了哦」</p>
+</blockquote>
+<p>そう言ってアニキは先に席を立つ。</p>
+<blockquote>
+<p>大哥说着离开了座位。</p>
+</blockquote>
+<p>結局その後も、レゥについてぼんやり考えていたため、朝飯を半分以上残して慌てて学校に行く羽目になった。</p>
+<blockquote>
+<p>结果那之后，一直埋头想着蕾的事情，早饭还剩下一半就慌慌张张地赶去学校。</p>
+</blockquote>
+<p><strong>【先生】</strong>「で、ありますから、ここに、大英帝国の大艦隊がわんさかやってきましてですね……そりゃあ、たいへんな騒ぎになったのであります」</p>
+<blockquote>
+<p>「于是，因此，大英帝国的大舰队浩浩荡荡地来到了这里…那可真是引发了一场大骚动」</p>
+</blockquote>
+<p>授業は退屈だ。</p>
+<blockquote>
+<p>上课真无聊。</p>
+</blockquote>
+<p>話を聞くふりをして、ぼんやりと、まだ最終結論のつかないレゥのことを考えていた。</p>
+<blockquote>
+<p>装作在听讲的样子实际心不在焉，思考起了还没下定结论的蕾的事情。</p>
+</blockquote>
+<p>結局朝、レゥは見送りに来なかった。</p>
+<blockquote>
+<p>结果早上，蕾没有来送我。</p>
+</blockquote>
+<p>当たり前か……いくらなんでも来るはずもない。</p>
+<blockquote>
+<p>也是当然的吗…无论如何也不可能会来。</p>
+</blockquote>
+<p>ため息をついて、窓の外に視線を移す。</p>
+<blockquote>
+<p>叹了口气，看向窗外。</p>
+</blockquote>
+<p>外では女子が、持久走をしていた。</p>
+<blockquote>
+<p>外面的女孩子在进行长跑。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……はぁ」</p>
+<blockquote>
+<p>「…啊」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「ため息、似合わないよ」</p>
+<blockquote>
+<p>「叹气啥的，不适合你哦」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……なんだ、ひとえか」</p>
+<blockquote>
+<p>「…什么，仁绘啊」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「何だってなによ？　人がせっかく心配してあげてるのに！」</p>
+<blockquote>
+<p>「什么是什么意思啊？明明人家难得关心你！」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「悪い、今日はおまえのたわごとに付き合ってる暇はないんだ」</p>
+<blockquote>
+<p>「抱歉，今天没空和你胡闹」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「なによ、ヒマでしょうがないって、顔に書いてあるわよ」</p>
+<blockquote>
+<p>「什么嘛，明明一副闲的不行的表情」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……っさいなあ」</p>
+<blockquote>
+<p>「…真烦啊」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「悩み事なら、相談にのるけど」</p>
+<blockquote>
+<p>「有烦心事的话，倒是可以听你讲」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「いらない、間に合ってます」</p>
+<blockquote>
+<p>「不用了，已经够了」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「まあまあ、どうせ答えの出ない問題をずっと抱えてたんでしょ？　せっかくだからこのひとえ様に言ってごらんなさいよ」</p>
+<blockquote>
+<p>「好了好了，反正是在纠结没有答案的问题对吧？难得有机会不如和仁绘大人讲讲」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「いいよ、どうせ野次馬根性なんだろ？」</p>
+<blockquote>
+<p>「不用了，反正你也就是想凑个热闹对吧？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「まったく、そんなんじゃないってば！　ほら来なさいよ！　パンでもおごってあげるから」</p>
+<blockquote>
+<p>「真是的，才不是你说的那样！好啦快过来！可以请你面包啥的」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「やれやれ……」</p>
+<blockquote>
+<p>「哎。真是的…」</p>
+</blockquote>
+<p>ひとえは、奇跡的に買うことのできたメロンパンを食べながら、オレの少し前を歩いている。</p>
+<blockquote>
+<p>仁绘吃着奇迹般买到的蜜瓜面包，走在我面前。</p>
+</blockquote>
+<p>一方オレは、ひとえがおごってくれた、購買部で一番安い『耳ハニー』を片手にその後ろをついていった。</p>
+<blockquote>
+<p>另一边，我一只手拿着仁绘请的小卖部最便宜的『蜂蜜面包边』，跟在后面。</p>
+</blockquote>
+<p>パンの耳に蜂蜜をぬって軽く焼いただけの、あまりおいしくない代物だったけど、不満は言わない。</p>
+<blockquote>
+<p>只是在面包边涂上蜂蜜稍微烤一下，虽然不太好吃，但也没抱怨的。</p>
+</blockquote>
+<p>言う気力がなかった。</p>
+<blockquote>
+<p>连抱怨的力气都没了。</p>
+</blockquote>
+<p>それでも腹は減る。</p>
+<blockquote>
+<p>尽管如此肚子还是饿了。</p>
+</blockquote>
+<p>無意識のうちに、袋から耳ハニーを一掴みして、口の中に放り込んでいた。</p>
+<blockquote>
+<p>无意识中，从袋子里拿出把蜂蜜面包边，放入口中。</p>
+</blockquote>
+<p>その甘さと硬さがアンバランスで、まずい。</p>
+<blockquote>
+<p>甜味和硬度不平衡，真难吃。</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「で、どうしたの？」</p>
+<blockquote>
+<p>「所以，发生了什么？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「なにが？」</p>
+<blockquote>
+<p>「什么是指？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「悩み事よ」</p>
+<blockquote>
+<p>「你的烦心事啊」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「ひとえには関係ないだろ？」</p>
+<blockquote>
+<p>「和仁绘没关系吧？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「その通り！　関係ないけど、だからこそ、冷静な意見が出来るってものなのよ、さ、話してみなさい」</p>
+<blockquote>
+<p>「是这样的！虽然没有关系，但正因如此，可以给出冷静的意见，好了，快说来听听」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「ったく……あの、さ」</p>
+<blockquote>
+<p>「真是的…那个」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「ん？」</p>
+<blockquote>
+<p>「嗯？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「例えばの話なんだけど……」</p>
+<blockquote>
+<p>「只是说假设…」</p>
+</blockquote>
+<p>こういった場合の『例えば』という言葉の意味を、ひとえだって理解している。</p>
+<blockquote>
+<p>这种场合的『假设』的意思，仁绘也是明白的。</p>
+</blockquote>
+<p>その顔が、真面目になった。</p>
+<blockquote>
+<p>她的表情，变得认真了。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「おまえは自由だ。ここから出ていくか、ここに残るのか、好きな方を選択しろ」</p>
+<blockquote>
+<p>「你是自由的。无论是离开这里，还是留在这里，选择自己喜欢的」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「もし……一緒に暮らしている大事な人にそう言われたとしたら、おまえはどう思う？」</p>
+<blockquote>
+<p>「如果…被一起生活的重要的人这样讲了，你会怎么想？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「げ、まさか恭介、そんなこと言われたの？」</p>
+<blockquote>
+<p>「诶，难道说恭介，被人这样说了吗？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「だから、例えばって言っただろ？」</p>
+<blockquote>
+<p>「所以说，不是说了这是假设？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「恭介って彼女いたっけ？」</p>
+<blockquote>
+<p>「恭介有女朋友吗？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「だから！」</p>
+<blockquote>
+<p>「所以说！」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「はいはいわかってます。例えばの話でしょ？」</p>
+<blockquote>
+<p>「好的好的我知道了。假设是吧？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「そう、で、ひとえの意見は？」</p>
+<blockquote>
+<p>「是，所以，仁绘的意见是什么？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「死んじゃう」</p>
+<blockquote>
+<p>「想死」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「え！」</p>
+<blockquote>
+<p>「诶！」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「やだ、冗談。そんなに驚かなくていいじゃない」</p>
+<blockquote>
+<p>「哎呀，开玩笑的。也不用那么吃惊吧」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「今は……冗談は止めてくれ」</p>
+<blockquote>
+<p>「现在…请别开玩笑」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「でもね、それくらいの気持ちにはなると思うよ、私」</p>
+<blockquote>
+<p>「但是呢，我觉得差不多是那种心情，我的话」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「おまえは、だろ？」</p>
+<blockquote>
+<p>「那是因为是你，对吧？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「なによう、人を特殊例みたいに言わないでよ。</p>
+<blockquote>
+<p>「什么呀，把我说得像特例一样。</p>
+</blockquote>
+<p>でもね、好きな人からそう言われたら、きっと私は悲しいだろうな」</p>
+<blockquote>
+<p>但是，如果被喜欢的人那样说，我肯定也会伤心吧」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「だってそうだよ。自分が信じて信じてやまない人に、もう必要ないって言われているようなもんだもん」</p>
+<blockquote>
+<p>「因为是这样的啊。被自己信任得不行的人，说了已经不需要了之类的话」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「いや、ニュアンスが違う。好きな方を選ぶように言ったんだぞ？」</p>
+<blockquote>
+<p>「不，意思不一样。说的是选择自己喜欢的？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「なんで突然そんなこと言うの？　それがおかしいじゃない」</p>
+<blockquote>
+<p>「为什么突然说那种话？不是很奇怪吗」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……おかしいか？」</p>
+<blockquote>
+<p>「…奇怪吗？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「だって、今まで一緒に暮らしてたんでしょ？　それを変化させようとしているのはあなたじゃない……どう考えたってそういう意味にとらえるわよ」</p>
+<blockquote>
+<p>「因为，至今为止一直生活对吧？想要改变的不是你吗…怎么想都会觉得是那种意思」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「でも……オレは……」</p>
+<blockquote>
+<p>「但是…我…」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「あんたが本当に一緒にいたいんだったら、どうしてそう言わないのよ……一緒にいたいって」</p>
+<blockquote>
+<p>「如果是真的想在一起的话，为什么不说出来呢…说想要在一起」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「オレは……」</p>
+<blockquote>
+<p>「但是我…」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「オレは……なんてそんな顔で言うんじゃないわよ……例えばの話でしょう？」</p>
+<blockquote>
+<p>「不要用这种表情说但是我啥的…不是说是假设吗？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「ま、だいたい事情はわかったけどね……私が今言ったこと、その人に伝えてあげて」</p>
+<blockquote>
+<p>「好了，大概的情况我明白了…把我刚才说的话，转告给那个人」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……ああ」</p>
+<blockquote>
+<p>「…好的」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「もう、二度と間違えちゃダメよ……だから、がんばんなさい」</p>
+<blockquote>
+<p>「再犯错可不行了…所以，要加油哦」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……さんきゅー、それも伝えておくよ」</p>
+<blockquote>
+<p>「…谢谢，我会去说清楚的」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「そうしなさいな」</p>
+<blockquote>
+<p>「就那样做」</p>
+</blockquote>
+<p>短くため息をついて、少し遠くの景色に目をやる。</p>
+<blockquote>
+<p>短叹一口气，看向稍远处的风景。</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「ちょっと、恭介！」</p>
+<blockquote>
+<p>「等等，恭介！」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……なに？」</p>
+<blockquote>
+<p>「…什么？」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「なにを抱え込んでいるか知らないけれども、そんなに抱え込まないの。結局はどこまで相手の事を大切に出来るかってことなんだから」</p>
+<blockquote>
+<p>「虽然不知道你在烦恼什么，但也不要这样子一个人憋着。到头来重要的是有多珍惜对方」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【ひとえ】</strong>「とにかく、元気出しなさいって！」</p>
+<blockquote>
+<p>「总之，打起精神来！」</p>
+</blockquote>
+<p>ひとえがオレの背中をバンバン叩いた。</p>
+<blockquote>
+<p>仁绘用力地拍我的背</p>
+</blockquote>
+<p>その力に流されるままに、前後に身体が揺れた。</p>
+<blockquote>
+<p>身体随着那股力前后晃动了一下。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

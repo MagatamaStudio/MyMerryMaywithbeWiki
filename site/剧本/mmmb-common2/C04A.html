@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C04A · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>C04A</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a> ｜ 源文件 <code>C04A.txt</code> ｜ 日文 160 行 ｜ 中文 160 行
+｜ 出场：浩人、ライカ、篠片由真</p>
+</blockquote>
+<blockquote>
+<p>中日对照：160 / 160 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p><strong>【浩人】</strong>「少し狭い部屋なんだけど、いい？」</p>
+<blockquote>
+<p>「房间有点小，没关系吗？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「それで実は、同居人がいるんだ。女の子なんだけどさ」</p>
+<blockquote>
+<p>「其实，我还有个同住的人。是个女孩子」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「しかも、ひとつの部屋を仕切って使っているんだ……全く、適当な話だよな」</p>
+<blockquote>
+<p>「而且我们是把一个房间隔开用的…说起来实在是太随便了」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……もしもし？」</p>
+<blockquote>
+<p>「…喂，听得到吗？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……うん」</p>
+<blockquote>
+<p>「…嗯」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ねえ」</p>
+<blockquote>
+<p>「我说」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あ……</p>
+<blockquote>
+<p>「啊…</p>
+</blockquote>
+<p>な、なに？」</p>
+<blockquote>
+<p>怎、怎么了？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……そんな顔したって、何も始まらないと思うよ」</p>
+<blockquote>
+<p>「就算摆出那种表情，也解决不了任何事哦」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「たいしたことないって。記憶なんて、すぐに取り戻せるさ」</p>
+<blockquote>
+<p>「没什么大不了的，记忆很快就能找回来的」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あ、ううん……違うの」</p>
+<blockquote>
+<p>「啊，不是的…不是那样的」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なにが？」</p>
+<blockquote>
+<p>「不是什么？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「心配なのはそこじゃなくて……さっきの皆の目」</p>
+<blockquote>
+<p>「我担心的不是那个…是刚才大家的眼神」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「皆の目……？」</p>
+<blockquote>
+<p>「大家的眼神…？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「うん……なんだか皆に受け入れられていないなぁ……って。その、『レゥ』って子があたしの身体にいて、もしかしたらあたしは……ねえ、『レプリス』ってなに？　あたしは『レプリス』で、浩人とは違うの？」</p>
+<blockquote>
+<p>「嗯…总觉得，好像没有被大家接受…那个叫「蕾」的孩子曾经在我身体里，难道我…对了，「雷普利斯」是什么？我是雷普利斯，和浩人不一样吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……いや、その」</p>
+<blockquote>
+<p>「…不是，那个」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「教えて」</p>
+<blockquote>
+<p>「告诉我」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……もしかしたら、君にとってショックなことかもしれないよ？」</p>
+<blockquote>
+<p>「…说不定对你来说会是很震惊的事哦？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「それでも構わない。自分がなんなのか知りたいもの」</p>
+<blockquote>
+<p>「就算那样也没关系，我想知道自己到底是什么」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……わかった。帰りながら話そう」</p>
+<blockquote>
+<p>「…知道了，我们边走边说吧」</p>
+</blockquote>
+<p>オレは深呼吸をして、話を始めた。</p>
+<blockquote>
+<p>我深呼吸了一口，开始解释。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……ひとつ聞いてもいい？」</p>
+<blockquote>
+<p>「…我能问你一个问题吗？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「なに？」</p>
+<blockquote>
+<p>「什么？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「君自身は、自分の事をなんだと思っている？」</p>
+<blockquote>
+<p>「你自己觉得，你是什么？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あたし？</p>
+<blockquote>
+<p>「我？</p>
+</blockquote>
+<p>もちろんあたしは―あたしは……</p>
+<blockquote>
+<p>我当然是…我是…</p>
+</blockquote>
+<p>なんだろう」</p>
+<blockquote>
+<p>是什么呢」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「大丈夫。急かすつもりはないから……何でも言ってみて」</p>
+<blockquote>
+<p>「没关系，我不催你，想到什么就说什么」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あたしは……あたし、それしか言えない。自分の中にあるものは『ライカ』という名前しか知らない……」</p>
+<blockquote>
+<p>「我…我只能说出这个，我只知道自己的名字叫『莱卡』…」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「ねえ、あたしって誰？　何？　あたしは浩人達とは違うの？」</p>
+<blockquote>
+<p>「喂，我是谁？是什么？我和浩人你们不一样吗？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「ねえ、なんでもいいから教えて。それで空っぽのあたしの中をなんでもいいから埋めて……お願い」</p>
+<blockquote>
+<p>「求求你，随便什么都好，告诉我，把空洞的我填满…拜托」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……落ち着こう、焦って答えを求めても駄目だ」</p>
+<blockquote>
+<p>「…冷静点，越着急找答案越没用」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「君は、何度も言われているように、レプリスという存在なんだ」</p>
+<blockquote>
+<p>「你就像大家说的那样，是叫做雷普利斯的存在」</p>
+</blockquote>
+<p>その言葉を言うのを、少しだけためらう。</p>
+<blockquote>
+<p>说出这句话时，我犹豫了一下。</p>
+</blockquote>
+<p>別に『人間』とか『レプリス』とかで区別するつもりはないけれど、他の『人』―例えば彼女が、そう思うかどうかは別問題だ。</p>
+<blockquote>
+<p>我并没有要区分人类或雷普利斯的意思，但对她来说，是否会那么想就是另一回事了。</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……そんな不安にならないで。大丈夫。続けてよ」</p>
+<blockquote>
+<p>「…别那么不安，没关系，继续说」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「レプリスっていうのは、人が作った人とそっくりな存在なんだ」</p>
+<blockquote>
+<p>「雷普利斯，就是人类制造的、和人长得一模一样的存在」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ライカと同じ存在が、世界中にいる。その、君の仲間達を作ったのがさっきの倉庫にいた彼等なんだ」</p>
+<blockquote>
+<p>「和你一样的存在，全世界都有。刚才仓库里的那些人，就是制造你们同类的人」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「この町にもいるらしいって話は聞いてる。でも、オレは残念ながら会った事がない」</p>
+<blockquote>
+<p>「我听说这个镇上也有，但很可惜，我还没见过」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そして……とても嫌な事だけど、君達の事を人間よりも低く見る人もいる。……これは事実だ」</p>
+<blockquote>
+<p>「而且…虽然很不想说，但也有人把你们看得比人类低等…这是事实」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「そう……じゃあ、『レゥ』もあたしと同じ仲間なの？」</p>
+<blockquote>
+<p>「这样啊…那『蕾』也是和我一样的同类吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ。そして君の身体の中にいた」</p>
+<blockquote>
+<p>「嗯，她曾经在你的身体里」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「正確には、君の身体を借りていたんだ。原因はわかっていないけど、君は眠っているような状態で、その身体でレゥちゃんが生活していたんだ」</p>
+<blockquote>
+<p>【浩人」「准确来说，是借用了你的身体。虽然原因不明，但你一直像是在沉睡，而蕾就用那个身体生活着」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そして……その子は今までオレ達と一緒に暮らしていた。そして、君に身体を返したんだ」</p>
+<blockquote>
+<p>「然后…那个孩子直到刚才，都和我们生活在一起，现在把身体还给你了」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……そうなんだ。ね、レゥはいい子だったの？」</p>
+<blockquote>
+<p>「…原来是这样。那，蕾是个好孩子吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……君と同じくらいにね」</p>
+<blockquote>
+<p>「…和你一样好」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「そっか……ごめんなさい、今まで楽しく暮らしていたのをあたしのせいで壊しちゃって」</p>
+<blockquote>
+<p>「这样啊…对不起，把你们一直开心生活的日子破坏了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……違うんだ。君のせいなんかじゃない」</p>
+<blockquote>
+<p>「…不是的，根本不是你的错」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あのまま暮らしていたら、その身体が駄目になる可能性があった……だから、今の状態が君と、レゥちゃん両方にとってベストなんだ」</p>
+<blockquote>
+<p>「如果继续那样下去，你的身体可能会坏掉…所以现在这样，对你和蕾来说都是最好的」</p>
+</blockquote>
+<p>そう、あのままではレゥちゃんは生き続ける事ができない。</p>
+<blockquote>
+<p>没错，再那样下去，蕾就无法继续活下去。</p>
+</blockquote>
+<p>先程玉村先生は確かにそう言った。</p>
+<blockquote>
+<p>刚才玉村医生确实是这么说的。</p>
+</blockquote>
+<p>だから、それを信じて今回の事態を受け入れたんだ。</p>
+<blockquote>
+<p>所以我选择相信这句话，接受了现在的状况。</p>
+</blockquote>
+<p>そして目の前にいる、レゥちゃんの身体を共有する少女には、なんの罪もない。</p>
+<blockquote>
+<p>而眼前这个和蕾共享身体的少女，根本没有任何错。</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「ねえ……ひとつ聞いてもいい？　……その彼女の事が好きだったの？」</p>
+<blockquote>
+<p>「喂…我能问一个问题吗？…你喜欢那个孩子吗？」</p>
+</blockquote>
+<p>好きだと思う</p>
+<blockquote>
+<p>觉得是喜欢</p>
+</blockquote>
+<p>好きだったと思う</p>
+<blockquote>
+<p>觉得曾经喜欢</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……うん、好きだと思う」</p>
+<blockquote>
+<p>「…嗯，我觉得是喜欢的」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……ごめんなさい」</p>
+<blockquote>
+<p>「…对不起」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だからこそ、オレは彼女には眠ってもらったんだ」</p>
+<blockquote>
+<p>「正因为如此，我才让她沉睡了」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「え？」</p>
+<blockquote>
+<p>「诶？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「さっきも言った通り、レゥちゃんがあのままだったら未来はなかった。そして、君をないがしろにして生き続けさせる事はできない」</p>
+<blockquote>
+<p>「就像刚才说的，蕾再那样下去就没有未来了，我也不能无视你，让她继续活下去」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「だからこそ、レゥちゃんには眠ってもらった」</p>
+<blockquote>
+<p>「正因为这样，我才让蕾沉睡了」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「そっか……でも、折角の浩人の思いを無駄にしているような気がする……あたし、何も覚えていないし」</p>
+<blockquote>
+<p>「这样啊…可是，我总觉得浪费了浩人的心意…我什么都记不起来」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「そんなことないよ。生きているだけ、生まれてきただけで充分さ」</p>
+<blockquote>
+<p>「才没有那种事，能活着、能来到这里，就已经足够了」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p>彼女の頬がほんのり紅くなる。</p>
+<blockquote>
+<p>她的脸颊微微泛红。</p>
+</blockquote>
+<p>オレは慌てて言葉を繋げた。</p>
+<blockquote>
+<p>我慌忙接着解释。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ、いや……そういう意味じゃなくて、いや別にそれで君を否定するわけでもなくて、ええと、その……なんかややこしくなってきた」</p>
+<blockquote>
+<p>「啊，不是…我不是那个意思，也不是要否定你，就是…有点说不清楚了」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「ぷっ……！　あっははははは！」</p>
+<blockquote>
+<p>「噗…！啊哈哈哈哈！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「わ……笑うなよ」</p>
+<blockquote>
+<p>「你…别笑啊」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「ごめんごめん……でも、ほんとにありがと。あたしが今まで生きてきた中で一番嬉しい言葉</p>
+<blockquote>
+<p>「抱歉抱歉，可是，真的谢谢你。这大概是我出生以来，听过最开心的话</p>
+</blockquote>
+<p>……だと思うよ、多分」</p>
+<blockquote>
+<p>我是这么觉得的，大概吧」</p>
+</blockquote>
+<p>言ってておかしいと自分でも気づいたのか照れて下を向いた。</p>
+<blockquote>
+<p>她自己也觉得说得奇怪，害羞地低下头。</p>
+</blockquote>
+<p>その仕草には、彼女の身体の中にある電子的なものを忘れさせるなにかがあった。</p>
+<blockquote>
+<p>那个模样，让人几乎忘记她身体里藏着的机械部分。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ああ……好きだったと思う」</p>
+<blockquote>
+<p>「…是啊，我曾经喜欢过她」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「だった？」</p>
+<blockquote>
+<p>「曾经？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「どこかで、セーブしていた部分があったと思うんだ。レゥちゃんに対して」</p>
+<blockquote>
+<p>【浩人」「我想，我心里有某个部分，一直对蕾保持着距离」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「そうなの？」</p>
+<blockquote>
+<p>「是吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「会った瞬間から、どこか頭の中で必ず離ればなれになるってね。だから、必要以上に何かを期待していなかったと思う」</p>
+<blockquote>
+<p>「从遇见她的那一刻起，我心里就知道，我们总有一天会分开。所以我没有过度期待什么」</p>
+</blockquote>
+<p>その結果が、これなのかもしれない。</p>
+<blockquote>
+<p>也许结果就是现在这样。</p>
+</blockquote>
+<p>頭のどこかで、それが本当に正しいのかと問いかけてもいる。</p>
+<blockquote>
+<p>我心里的某个角落，也在质疑这是否真的正确。</p>
+</blockquote>
+<p>ただ、その迷いを彼女に見せてはならない。</p>
+<blockquote>
+<p>只是，我不能把这份迷茫让她看到。</p>
+</blockquote>
+<p>一番迷っているのは、目の前にいる彼女だったから。</p>
+<blockquote>
+<p>因为最迷茫的，正是眼前的她。</p>
+</blockquote>
+<p>自分のルーツを探ろうと、必死になっている。</p>
+<blockquote>
+<p>她正拼命寻找自己的根源。</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「それなら……あたしもそうだと思う？　浩人とはいつか必ず離ればなれになるって？」</p>
+<blockquote>
+<p>「那…我是不是也一样？总有一天会和浩人分开？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……さあね、どうだろ？」</p>
+<blockquote>
+<p>「…谁知道呢」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「よーし、それなら！　今日出会った記念にあたしが得意</p>
+<blockquote>
+<p>「好，那既然这样！为了纪念今天相遇，我来做我最擅长的</p>
+</blockquote>
+<p>……だと思う料理を作る！」</p>
+<blockquote>
+<p>…料理吧！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「料理、できるの？」</p>
+<blockquote>
+<p>「你会做饭？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……多分」</p>
+<blockquote>
+<p>「…应该吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「なんだか頼りない言葉だなあ」</p>
+<blockquote>
+<p>「听起来很不可靠啊」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「でも作らせて……浩人に対するあたしからのお礼だよ」</p>
+<blockquote>
+<p>「但让我做嘛…这是我对浩人的感谢」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「お礼か……期待しないで楽しみにしておくよ」</p>
+<blockquote>
+<p>「感谢吗…那我就不抱期待地期待着吧」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「『ライカ』」</p>
+<blockquote>
+<p>「莱卡」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「さっきから浩人ってばあたしの事『キミ』としか言ってくれないんだもん……ね、これからはちゃんと名前で呼んで？」</p>
+<blockquote>
+<p>「你从刚才开始，就一直叫我『你』…以后可以直接叫我的名字吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ライカ……ちゃん」</p>
+<blockquote>
+<p>「莱卡…酱」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「違う。『ちゃん』なんかいらない……呼び捨てが言われる方としてはしっくり来るの……駄目？」</p>
+<blockquote>
+<p>「不用加『酱』，直接叫名字就好…这样叫我，我觉得很安心…不行吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……ライカ」</p>
+<blockquote>
+<p>「…莱卡」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……うん、じょうできです、へへ」</p>
+<blockquote>
+<p>「…嗯，答对了，嘿嘿」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……え？」</p>
+<blockquote>
+<p>「…诶？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「ん……なに？」</p>
+<blockquote>
+<p>「嗯…怎么了？」</p>
+</blockquote>
+<p>『……うん、じょうできです、へへ』</p>
+<blockquote>
+<p>「…嗯，答对了，嘿嘿」</p>
+</blockquote>
+<p>確かに、聞き覚えがある言葉だった。</p>
+<blockquote>
+<p>这句话，我确实听过。</p>
+</blockquote>
+<p>……二人が重なる。</p>
+<blockquote>
+<p>…两个人的身影重叠在一起。</p>
+</blockquote>
+<p>レゥちゃんは、完全に眠ったのだろうか？</p>
+<blockquote>
+<p>蕾，是真的完全沉睡了吗？</p>
+</blockquote>
+<p>彼女の心を示すものは、もうその身体にはないのか？</p>
+<blockquote>
+<p>象征她心意的东西，已经不在这个身体里了吗？</p>
+</blockquote>
+<p>ライカ自身の何気ない一言で、再び彼女に対する思いが頭の中を駆けめぐった。</p>
+<blockquote>
+<p>莱卡无意间的一句话，让我对蕾的思念再次涌上心头。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……いや、なんでもないよ……ごめん」</p>
+<blockquote>
+<p>「…没什么，对不起」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「変なの……大丈夫？」</p>
+<blockquote>
+<p>「你好奇怪…没事吧？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……大丈夫！　そ、それよりも！　今日、なにを作ってくれるのかな？」</p>
+<blockquote>
+<p>「…没事！对了！今天你要做什么给我吃？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あ、そっか……えーとね」</p>
+<blockquote>
+<p>「啊，对哦…那个」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「カレー！」</p>
+<blockquote>
+<p>「咖喱！」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……それは」</p>
+<blockquote>
+<p>「…这也太」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あたしカレー作るのは得意なんだよ……きっと　ふふふ！」</p>
+<blockquote>
+<p>「我很会做咖喱哦…一定，嘻嘻嘻！」</p>
+</blockquote>
+<p>もう夜の帳が辺りを包みきった時にオレ達は公民館についた。</p>
+<blockquote>
+<p>夜幕完全笼罩四周时，我们回到了公民馆。</p>
+</blockquote>
+<p>ライカはその建物を見て、絶句していた。</p>
+<blockquote>
+<p>莱卡看着建筑，说不出话。</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「うわー……おんぼろー……」</p>
+<blockquote>
+<p>「哇…好破旧…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「これを豪華に思う奴はいないだろうね」</p>
+<blockquote>
+<p>「应该没人会觉得这很豪华吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「このぶんなら、もうひとりの同居人ともうまくやっていけるかな」</p>
+<blockquote>
+<p>「这样看来，你应该能和另一个同住的人和睦相处」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「どういうこと？」</p>
+<blockquote>
+<p>「什么意思？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……全く同じ反応をしたんだよ」</p>
+<blockquote>
+<p>「…她刚才也说了一模一样的话」</p>
+</blockquote>
+<p><strong>【由真】</strong>「……おかえり」</p>
+<blockquote>
+<p>「…你回来了」</p>
+</blockquote>
+<p>玄関を開けたら、明かりもつけずに篠片さんが立っていた。</p>
+<blockquote>
+<p>打开玄关，筱片同学没开灯就站在那里。</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……篠片さん？」</p>
+<blockquote>
+<p>「…筱片同学？」</p>
+</blockquote>
+<p><strong>【由真】</strong>「……レゥちゃんは？」</p>
+<blockquote>
+<p>「…蕾呢？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あの……それなんだけどさ」</p>
+<blockquote>
+<p>「那个…其实是这样的」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「…………あのぉ……おじゃまします……」</p>
+<blockquote>
+<p>「…那个，打扰了…」</p>
+</blockquote>
+<p><strong>【由真】</strong>「もしかして、今日は穂乃香さんの所に泊まり？」</p>
+<blockquote>
+<p>「你今天要住在穗乃香那里吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……あ、いや……それよりも、彼女を紹介するよ、こちら……ライカ」</p>
+<blockquote>
+<p>「…啊，不是…我来介绍一下，这位是…莱卡」</p>
+</blockquote>
+<p><strong>【由真】</strong>「…………よろしく」</p>
+<blockquote>
+<p>「…请多指教」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あ、よろしくお願いします……今日から……」</p>
+<blockquote>
+<p>「啊，请多指教…从今天开始…」</p>
+</blockquote>
+<p><strong>【由真】</strong>「ごめん、今日はもう疲れちゃったから、寝るね」</p>
+<blockquote>
+<p>「抱歉，我今天太累了，先睡了」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……篠片さん？」</p>
+<blockquote>
+<p>「…筱片同学？」</p>
+</blockquote>
+<p><strong>【由真】</strong>「今日の事はあしたゆっくり聞くから……よろしく、じゃ」</p>
+<blockquote>
+<p>「今天的事，明天再慢慢听你说…晚安」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「あ、おい……」</p>
+<blockquote>
+<p>「喂，等一下…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「……なんだよ」</p>
+<blockquote>
+<p>「…搞什么啊」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「あの……やっぱりあたし……倉庫に」</p>
+<blockquote>
+<p>「那个…果然我还是回…仓库去吧」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「ううん、気にしなくていいよ」</p>
+<blockquote>
+<p>「不会的，别在意」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「でも……」</p>
+<blockquote>
+<p>「可是…」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「彼女は混乱しているんだ。最初のオレと同じように。話せばきっとわかってくれる……だからこそ、ここで生活しよう」</p>
+<blockquote>
+<p>「她只是混乱了，和我当初一样。好好说清楚，她一定会明白的…所以，就在这里住下吧」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「…………でも」</p>
+<blockquote>
+<p>「…可是」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「でもじゃない……大丈夫、何も心配いらないから」</p>
+<blockquote>
+<p>「没有可是…没关系，什么都不用担心」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……大丈夫？」</p>
+<blockquote>
+<p>「…真的没关系吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「大丈夫、それとも、他に頼れる人が？」</p>
+<blockquote>
+<p>「没关系，不然你还有其他可以依靠的人吗？」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……ううん。知っている人で信頼できるのは……覚えてる人ですがる事ができるのは…………浩人だけ。これからいっぱい頼ることになるけど、いいの？」</p>
+<blockquote>
+<p>「…没有。我认识又能信任的人，记得的人里…能依靠的，只有…浩人。以后我可能会常常依赖你，可以吗？」</p>
+</blockquote>
+<p><strong>【浩人】</strong>「信頼しているなら、そんな質問はするなよ」</p>
+<blockquote>
+<p>「既然信任我，就别问这种问题」</p>
+</blockquote>
+<p><strong>【ライカ】</strong>「……そっか」</p>
+<blockquote>
+<p>「…是吗」</p>
+</blockquote>
+<p>そう言って、ライカは目を閉じた。</p>
+<blockquote>
+<p>说完，莱卡闭上了眼睛。</p>
+</blockquote>
+<p>抱えている不安、そしてこれから彼女の身に起こるであろう様々なこと。</p>
+<blockquote>
+<p>像是做好觉悟，去承受心中的不安，以及未来将要发生的一切。</p>
+</blockquote>
+<p>それに耐える覚悟をしているようであった。</p>
+<blockquote>
+<p>我静静地看着她的身影。</p>
+</blockquote>
+<p>オレはその姿を静かに見つめていた。</p>
+<blockquote>
+<p>现在的我，只能看着她，陪在她身边。</p>
+</blockquote>
+<p>見つめる事、そしてそばにいる事しか、今はできない。</p>
+<blockquote>
+<p>就这样，在这座公民馆的生活，再次开始了。</p>
+</blockquote>
+<p>こうして、この公民館での生活が、また始まった。</p>
+<blockquote>
+<p>就这样，在这座公民馆的生活，再次开始了。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

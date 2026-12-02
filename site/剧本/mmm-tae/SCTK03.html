@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCTK03 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>SCTK03</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a> ｜ 源文件 <code>SCTK03.txt</code> ｜ 日文 180 行 ｜ 中文 180 行
+｜ 出场：恭介、恭平、リース、レゥ、杵築たえ</p>
+</blockquote>
+<blockquote>
+<p>中日对照：180 / 180 行有译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p>……寒気がする。</p>
+<blockquote>
+<p>…感觉好冷。</p>
+</blockquote>
+<p>結局たえさんは、部屋に来なかった。</p>
+<blockquote>
+<p>直到最后，多惠小姐都没有回到房间。</p>
+</blockquote>
+<p>バカなことに、それをずっと待ってたオレは、ようやく明るくなったころに眠りについた。</p>
+<blockquote>
+<p>说来也好笑，我一直都在等她回来，直到天亮了才得以入睡。</p>
+</blockquote>
+<p>寝不足もあるんだけど、それよりも悪寒と身体のだるさが強い。</p>
+<blockquote>
+<p>虽然有睡眠不足的原因，但更严重的是恶寒和浑身乏力。</p>
+</blockquote>
+<p>はっきり言って体調は最悪だった。</p>
+<blockquote>
+<p>说白了就是身体的状态很糟糕。</p>
+</blockquote>
+<p>部屋には誰もいない。</p>
+<blockquote>
+<p>屋子里一个人都没有。</p>
+</blockquote>
+<p>アニキはとっくに起きているらしく、すでにどこかに行っている。</p>
+<blockquote>
+<p>大哥似乎早就起床去了其他地方。</p>
+</blockquote>
+<p>レゥも最近は起こしに来ない。</p>
+<blockquote>
+<p>蕾最近也不来叫醒我了。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……はあ……」</p>
+<blockquote>
+<p>「…哈啊…」</p>
+</blockquote>
+<p>起きあがる気力は、全くない。</p>
+<blockquote>
+<p>完全没有力气爬起来。</p>
+</blockquote>
+<p>このまま、遅刻ぎりぎりの時間まで待ってれば、アニキか誰かが来てくれることがわかっていたから、それほど心配もせずにごろごろしていられそうだ。</p>
+<blockquote>
+<p>因为我知道，就这么一直等到快迟到的点，大哥或者谁总会来的，所以倒也不用太担心，可以悠哉地赖着。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「おい……恭介！　寝ている場合じゃないだろう」</p>
+<blockquote>
+<p>「喂…恭介！现在不是睡觉的时候吧」</p>
+</blockquote>
+<p>そんな声で、浅い眠りから目覚めた。</p>
+<blockquote>
+<p>这样的声音，让我从浅睡中醒来。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……あ……アニキ……風邪、引いた」</p>
+<blockquote>
+<p>「…啊…大哥…好像感冒了」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「あ？</p>
+<blockquote>
+<p>「啊？</p>
+</blockquote>
+<p>ほんとか？」</p>
+<blockquote>
+<p>真的吗？」</p>
+</blockquote>
+<p>アニキのひんやりした手が、額の上に置かれた。</p>
+<blockquote>
+<p>大哥将他冰凉的手，放在了我的额头上。</p>
+</blockquote>
+<p>たえさんにも、最近そんなことをしてもらった気がする。</p>
+<blockquote>
+<p>最近多惠小姐好像也对我做过类似的事情。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「ふむ……風邪だな」</p>
+<blockquote>
+<p>「嗯…感冒了」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「だから……そう言った」</p>
+<blockquote>
+<p>「所以说…这种情况」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「よし、学校にはオレから連絡しておいてやろう」</p>
+<blockquote>
+<p>「好了，学校那边我会帮你联系的」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「頼んだ」</p>
+<blockquote>
+<p>「拜托了」</p>
+</blockquote>
+<p><strong>【リース】</strong>「恭介様……大丈夫ですか？」</p>
+<blockquote>
+<p>「恭介大人…您不要紧吧？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「ああ、ありがとう……寝てればすぐ良くなると思う」</p>
+<blockquote>
+<p>「啊，谢谢关心…我想睡一觉的话会好很多」</p>
+</blockquote>
+<p><strong>【リース】</strong>「そうですか……本当は私が看病できれば良いのですが、今日は恭平様と街を視察に行く予定が入っていまして」</p>
+<blockquote>
+<p>「这样子吗…如果我能留下来照顾您就好了，但是今天我要陪恭平大人去街道上视察」</p>
+</blockquote>
+<p>視察？　観光のことかな？</p>
+<blockquote>
+<p>视察？是观光的意思吗？</p>
+</blockquote>
+<p><strong>【恭介】</strong>「ま、まあ大丈夫だよ」</p>
+<blockquote>
+<p>「没什么，我没问题的」</p>
+</blockquote>
+<p><strong>【リース】</strong>「一応レゥに頼んでおきましたけど、そのためのスキルが入っていないようでした」</p>
+<blockquote>
+<p>「我姑且拜托蕾了，不过她好像还没有相关技能的样子」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「おいおい、いつまでそこにいるつもりだ？」</p>
+<blockquote>
+<p>「喂喂，你打算在那待到什么时候？」</p>
+</blockquote>
+<p><strong>【リース】</strong>「恭平様、失礼しました。</p>
+<blockquote>
+<p>「恭平大人，失礼了。</p>
+</blockquote>
+<p>出かける用意はできております」</p>
+<blockquote>
+<p>我已经准备好出门了」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「恭介、そういうわけでオレらは出かけるけど、ただの風邪なら大丈夫だな？」</p>
+<blockquote>
+<p>「恭介，就是这样，我们要出去了，只是感冒的话没什么问题吧？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……大丈夫とは言ったけど、なんかこの前オレの病気がどうとか言ってたくせに、ほっとくのかよ」</p>
+<blockquote>
+<p>「…我是说过没关系，但是之前是谁在那说什么我生病了怎么样的，现在就要丢下我不管了吗」</p>
+</blockquote>
+<p>どうも風邪を引くと人恋しくなるようで、今ここを出ていこうとしている薄情な肉親を、普段なら絶対思わないくらいに引き留めようとしていた。</p>
+<blockquote>
+<p>一感冒就会变得想依赖别人，现在我正试图挽留这个冷漠的家人，放在平时是绝对想象不到的。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「お前のはただの風邪だ、オレが保証してやろう……そういうわけでオレ達が街を見て回る予定は変更できんな」</p>
+<blockquote>
+<p>「我敢这样保证，你这就是普通的感冒……所以呢，我们上街视察的计划并不会改变」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「はあ……もういいよ、いってらっしゃい」</p>
+<blockquote>
+<p>「哼…算了，随便你们吧，路上小心」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「レゥには頼んで置いたけど」</p>
+<blockquote>
+<p>「虽然我已经拜托过蕾了」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「その方が不安なんだけど」</p>
+<blockquote>
+<p>「反而让我有点不安」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「もっともだ……保険はかけといたけどな」</p>
+<blockquote>
+<p>「说的也是，不过我有买保险啦」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「ほけん？」</p>
+<blockquote>
+<p>「保险？」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それよりも、お前も風邪ばっか引いてるようなやわな身体は、鍛えるようにしないとな」</p>
+<blockquote>
+<p>「比起那个，你这病怏怏的身体老是感冒，得好好锻炼才行啊」</p>
+</blockquote>
+<p>引きたくて引いた訳じゃないって。</p>
+<blockquote>
+<p>又不是我想感冒才感冒的。</p>
+</blockquote>
+<p>寝不足もいけないんだ。</p>
+<blockquote>
+<p>睡眠不足也是不行的。</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それに、あんまり夜更かしもどうかと思うぞ……</p>
+<blockquote>
+<p>「而且，熬夜太多我也觉得不太好……</p>
+</blockquote>
+<p>よしリース、行くぞ」</p>
+<blockquote>
+<p>好了莉丝，我们走吧」</p>
+</blockquote>
+<p><strong>【リース】</strong>「はい。</p>
+<blockquote>
+<p>「是。</p>
+</blockquote>
+<p>それでは恭介様、お大事に」</p>
+<blockquote>
+<p>那么恭介大人，请多保重」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「様は……やめてくれないか？　柄じゃないんで」</p>
+<blockquote>
+<p>「大人吗…能不能别加这个了？听起来怪别扭的」</p>
+</blockquote>
+<p><strong>【リース】</strong>「かしこまりました、以後気をつけます」</p>
+<blockquote>
+<p>「明白了，今后我会注意的」</p>
+</blockquote>
+<p><strong>【恭平】</strong>「それだけ文句が言えれば充分だ」</p>
+<blockquote>
+<p>「能这样抱怨就足够了」</p>
+</blockquote>
+<p>そうして、病人を一人残して誰もいなくなった。</p>
+<blockquote>
+<p>就这样，留下病人一个，人都走光了。</p>
+</blockquote>
+<p>夜更かしって言ってたけど……まさかね。</p>
+<blockquote>
+<p>虽然说了熬夜的事情…不至于吧</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「おにいちゃん！？」</p>
+<blockquote>
+<p>「哥哥！？」</p>
+</blockquote>
+<p>あ、不安の材料が来た。</p>
+<blockquote>
+<p>啊，不安的因素来了</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「カゼひいたんだって？」</p>
+<blockquote>
+<p>「听说是感冒？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「あ、ああ」</p>
+<blockquote>
+<p>「啊，没错」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「きょうはレゥが、おにいちゃんのカンゴをまかされたんだからね」</p>
+<blockquote>
+<p>「我今天啊，被委托来照顾哥哥了哦」</p>
+</blockquote>
+<p>そう言って、誇らしげに胸を張った。</p>
+<blockquote>
+<p>这样说着，自豪地挺起了胸膛。</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「はい、じゃあまずはタオルをみずでぬらして……っと」</p>
+<blockquote>
+<p>「好，那么先把毛巾用水弄湿……唔」</p>
+</blockquote>
+<p>洗面器に水を張って、それをオレの枕元にもってこようとしている。</p>
+<blockquote>
+<p>脸盆里放了水，就这样把它拿到我的枕边。</p>
+</blockquote>
+<p>……嫌な予感がするのは、テレビや漫画の見過ぎでしょうか？</p>
+<blockquote>
+<p>…有种不祥的预感，是不是电视和漫画看太多了？</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ああ！」</p>
+<blockquote>
+<p>「啊！」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……」</p>
+<blockquote>
+<p>「…」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あ……あは、あはは……</p>
+<blockquote>
+<p>「啊…啊哈，啊哈哈…</p>
+</blockquote>
+<p>は？」</p>
+<blockquote>
+<p>欸？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……レゥ？」</p>
+<blockquote>
+<p>「…蕾？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ああ～～ん、こんなはずじゃなかったのに～」</p>
+<blockquote>
+<p>「啊～～不应该是这样的啊～」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「レゥ……頼むから後悔してないで……タオルでも持ってきてくれ」</p>
+<blockquote>
+<p>「蕾…拜托你别光顾着后悔…先把毛巾拿给我」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「はいは～い」</p>
+<blockquote>
+<p>「好，好~」</p>
+</blockquote>
+<p>悪びれた様子は微塵もない。</p>
+<blockquote>
+<p>丝毫没有羞愧的样子。</p>
+</blockquote>
+<p>それよりも……楽しそうだ。</p>
+<blockquote>
+<p>不如说…看起来很开心。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「やばい……」</p>
+<blockquote>
+<p>「不好…」</p>
+</blockquote>
+<p>歯がガチガチと音を立てて鳴った。</p>
+<blockquote>
+<p>牙齿咯咯地发出响声。</p>
+</blockquote>
+<p>より冷やすために氷も入っていたらしい。</p>
+<blockquote>
+<p>为了让我更凉快好像还放了冰。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「うわっ」</p>
+<blockquote>
+<p>「呜哇」</p>
+</blockquote>
+<p>身体を起こそうと動かすと、襟から背中に氷が入り込んできた。</p>
+<blockquote>
+<p>想要动身坐起来，冰块就从衣领滑到后背去了。</p>
+</blockquote>
+<p>……最悪だ。</p>
+<blockquote>
+<p>…糟透了。</p>
+</blockquote>
+<p>なにもタオルを用意するだけで、ここまで最悪な状況にもっていかないで欲しい。</p>
+<blockquote>
+<p>只是准备一下毛巾而已，拜托别把事情搞到这种糟糕的地步。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「恭介？　なんか変な音がしたけど」</p>
+<blockquote>
+<p>「恭介？好像有什么奇怪的声音」</p>
+</blockquote>
+<p>……部屋に入ったたえさんが初めに見たものは、びしょびしょに濡れて歯をガタガタといわせて震えているオレだった。</p>
+<blockquote>
+<p>…走进房间的多惠小姐首先看到的是，浑身湿透、牙齿咯咯打颤、瑟瑟发抖的我。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「ね……ねえ、風邪引いたんじゃなかったの？」</p>
+<blockquote>
+<p>「那…那个，不是感冒了吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「あ、たえさん。レゥがおにいちゃんのカンビョーするようにたのまれたんだよ」</p>
+<blockquote>
+<p>「啊，多惠小姐。蕾被拜托来照顾哥哥呢」</p>
+</blockquote>
+<p>やっぱりレゥは嬉しそうだ。</p>
+<blockquote>
+<p>果然蕾看起来很高兴。</p>
+</blockquote>
+<p>リースもアニキも、なんでレゥに頼むんだよ……</p>
+<blockquote>
+<p>莉丝也是哥哥也是，为什么要拜托蕾啊……</p>
+</blockquote>
+<p>レゥの看病とやらが始まって二分。</p>
+<blockquote>
+<p>蕾所谓的照顾才开始两分钟。</p>
+</blockquote>
+<p>事態は悪くなれど、一向に良くはならない。</p>
+<blockquote>
+<p>事态只有恶化，一点好转的迹象都没有。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「あ……あの、乾いたタオルを」</p>
+<blockquote>
+<p>「那…那个，干毛巾」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「あ、</p>
+<blockquote>
+<p>「啊，</p>
+</blockquote>
+<p>じゃあレゥちゃんそれ、貸してくれる？」</p>
+<blockquote>
+<p>蕾，那个能借我一下吗？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「ええ！？」</p>
+<blockquote>
+<p>「欸！？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「頼む……レゥ」</p>
+<blockquote>
+<p>「拜托了……蕾」</p>
+</blockquote>
+<p>なぜか渋るレゥが、ようやくたえさんにタオルを渡し、そこからたえさんの寮母としての手腕が冴え渡った。</p>
+<blockquote>
+<p>不知为何有点不情愿的蕾，终于把毛巾递给了多惠小姐，然后，多惠小姐作为舍管非常知道如何照顾人。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「はい、じゃあ振り向かないからはやく乾いた新しい寝間着に着替えなさい」</p>
+<blockquote>
+<p>「好了，那我转过身去，你快点换上干的睡衣」</p>
+</blockquote>
+<p>そう言いながら、濡れた布団を干し始める。</p>
+<blockquote>
+<p>一边说着，一边开始晾干湿掉的被子。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「お兄さんの布団をとりあえず借りちゃいなさい。天気がいいから夜までには乾くでしょう」</p>
+<blockquote>
+<p>「先把你哥的被子借来用吧。今天天气这么好晚上就能干了」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「わかりました……」</p>
+<blockquote>
+<p>「我知道了…」</p>
+</blockquote>
+<p>アニキの使っている予備の布団を引っ張り出して、自分で敷いた。</p>
+<blockquote>
+<p>我把大哥的被子拉出来，自己铺好。</p>
+</blockquote>
+<p>その間にも、たえさんはお湯を沸かして何かを作ろうとしている。</p>
+<blockquote>
+<p>在此期间，多惠小姐将水烧好了，似乎还打算做点什么。</p>
+</blockquote>
+<p>レゥは……その様子をただただ呆然と眺めている。</p>
+<blockquote>
+<p>蕾……只是茫然地注视着这一幕。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「レゥ……気持ちはありがたいけど、たえさんがなんとかしてくれるから、おまえはその分のたえさんの仕事を手伝ってあげてくれないか？」</p>
+<blockquote>
+<p>「蕾…你的心意我很感激，不过多惠小姐会想办法的，你能不能去帮助多惠小姐分担一下她那部分的工作？」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……レゥが、おにいちゃんのおせわをたのまれたのに……」</p>
+<blockquote>
+<p>「…蕾呢，明明是被拜托要照顾哥哥的…」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「だから……たえさんの仕事を手伝ってくれれば、それで充分オレのために何かしてくれたことになるから」</p>
+<blockquote>
+<p>「所以啊…你去帮多惠小姐打下手，那样就已经算是帮大忙了」</p>
+</blockquote>
+<p>このまま、レゥがなにかがんばろうとしてかえって事態を悪くしてしまうのだけは勘弁だった。</p>
+<blockquote>
+<p>就这样下去，蕾只会努力把事情变得更糟，那可饶了我吧。</p>
+</blockquote>
+<p>少ししょんぼりした様子のレゥにそんなことを言うのは忍びなかったけど、この場合はしょうがない。</p>
+<blockquote>
+<p>虽然对着垂头丧气的蕾说这种话有点于心不忍，但是这种情况也没办法。</p>
+</blockquote>
+<p>ひょいと台所から顔を出したたえさんが、その心中を察してくれてか、レゥに優しく言い聞かせてくれた。</p>
+<blockquote>
+<p>从厨房探出头来的多惠小姐，也许是看出了我的心思，温柔地对蕾说。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「う～ん……恭介もそう言ってることだし、ここはワタシがなんとかするから、レゥちゃんは休んでていいわよ」</p>
+<blockquote>
+<p>「嗯~…恭介都这么说了，这里就交给我吧，蕾去休息也没关系哦」</p>
+</blockquote>
+<p><strong>【レゥ】</strong>「……わかった」</p>
+<blockquote>
+<p>「…知道了」</p>
+</blockquote>
+<p>レゥは不満そうだったけど、ようやく部屋から出ていく。</p>
+<blockquote>
+<p>蕾虽然一脸不满，但总算还是离开了房间。</p>
+</blockquote>
+<p>たえさんが、蜂蜜とレモンの入った温かい飲み物を作り終えて運んできてくれたのと、ほぼ同時だった。</p>
+<blockquote>
+<p>与此同时，多惠小姐端着做好的蜂蜜柠檬热饮进来了。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「あら……悪いことしちゃったかな、おにいちゃんのお世話が本当にしたかったのね」</p>
+<blockquote>
+<p>「那个…我是不是说的太过分了，她看起来真的很想照顾哥哥呢」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「風邪を引いてる時以外だったら、歓迎するんですけどね」</p>
+<blockquote>
+<p>「除了感冒的时候，我还是会很欢迎她的」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「まあ、治ったら遊んであげなさいよ、最近恭介が遊びに来ないもんだから、レゥちゃんあんまり機嫌が良くないのよ」</p>
+<blockquote>
+<p>「算啦，等你身体好了再陪她好好玩吧，最近恭介都不怎么来玩，蕾那孩子的心情不太好哦」</p>
+</blockquote>
+<p>レゥの方から遊びに来ることも、減った。</p>
+<blockquote>
+<p>蕾主动来找我玩的次数，也变少了。</p>
+</blockquote>
+<p>それは多分……みさおちゃんとのことが関係しているとは思うんだけれど。</p>
+<blockquote>
+<p>大概…和操的事情有关吧。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「とにかく、これ飲んで寝ちゃいなさいよ、風邪にはよく休んでよく寝ること」</p>
+<blockquote>
+<p>「总之，把这个喝了就去睡吧。感冒呢，就是要好好休息、好好睡觉」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「そうします」</p>
+<blockquote>
+<p>「嗯，我会的」</p>
+</blockquote>
+<p>たえさんは、手にしたマグカップをオレに渡す前に、ふうふうと息を吹きかけて冷まそうとしている。</p>
+<blockquote>
+<p>多惠小姐把手里的马克杯递给我之前，正呼呼地吹着气，想把它吹凉点</p>
+</blockquote>
+<p><strong>【恭介】</strong>「あの……いいですよ、そんなことしなくて」</p>
+<blockquote>
+<p>「那个…不用，不用这样做」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「やけどしないようによ……ふう……ふう……はい、こんなもんでしょう」</p>
+<blockquote>
+<p>「别烫着了…呼…呼…好了，这样就差不多了」</p>
+</blockquote>
+<p>レモンとハチミツで出来た温かい飲み物は、急激に冷やされた身体を、暖かくするにはうってつけだった。</p>
+<blockquote>
+<p>蜂蜜和柠檬做成的热饮，用来温暖急速冷却的身体来说是最好不过了。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「ふう……」</p>
+<blockquote>
+<p>「呼…」</p>
+</blockquote>
+<p>ようやく人心地がついて、寝不足のせいもあってすぐに眠くなった。</p>
+<blockquote>
+<p>终于有点人样了，由于睡眠不足的原因很快就睡着了。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「はい……おやすみなさい、昼にまた来ておじやでも作ってあげるからね」</p>
+<blockquote>
+<p>「好了…晚安，中午我会过来给你做点粥的」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「あ……はい」</p>
+<blockquote>
+<p>「啊…好」</p>
+</blockquote>
+<p>昨夜来なかった理由を聞こうと思ったけど、結局できなかった。</p>
+<blockquote>
+<p>本来想问她昨晚为什么没回来，结果还是没说出口。</p>
+</blockquote>
+<p>でも……その答えが望む物でなかったときのことを考えると、それでよかったのかもしれない。</p>
+<blockquote>
+<p>但是…如果答案不是我想的那样，或许这样也好。</p>
+</blockquote>
+<p>そう思うようになった。</p>
+<blockquote>
+<p>我是这么认为的。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「恭介……起きなさいよ」</p>
+<blockquote>
+<p>「恭介…该起床啦」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「まだ……ねむい」</p>
+<blockquote>
+<p>「别…有点困」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「ちょっと恭介？　それはどういう意味？」</p>
+<blockquote>
+<p>「喂，恭介？你这是什么意思？」</p>
+</blockquote>
+<p>少ない睡眠から、無理矢理に起こされる。</p>
+<blockquote>
+<p>从短暂的睡眠中被强行叫起来。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「え？　なんですか？」</p>
+<blockquote>
+<p>「唔？怎么了？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「あのね～、人が心配してきてみれば、なんで君はいびきをかいて気持ちよさそうに寝てるのよ」</p>
+<blockquote>
+<p>「我说啊~，人家因为担心所以过来看一下，你倒是打着呼噜睡的很香啊」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「いびき……かいてました？」</p>
+<blockquote>
+<p>「打呼噜…了吗？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「そうよ……</p>
+<blockquote>
+<p>「没错…</p>
+</blockquote>
+<p>それも気持ちよさそうにね」</p>
+<blockquote>
+<p>而且还很舒服的样子呢」</p>
+</blockquote>
+<p>額に載せてあったタオルを、たえさんが取った。</p>
+<blockquote>
+<p>额头上的毛巾被多惠小姐拿走了。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「仕方ないじゃないですか。寝不足だったんですから」</p>
+<blockquote>
+<p>「没办法。因为我睡眠不足啊」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「寝不足？　なんでまた」</p>
+<blockquote>
+<p>「睡眠不足？这是为什么」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「それは……」</p>
+<blockquote>
+<p>「那是因为…」</p>
+</blockquote>
+<p>続きを言うのをためらった。</p>
+<blockquote>
+<p>我犹豫着要不要说下去。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「ねえ……なんでよ？」</p>
+<blockquote>
+<p>「嗯…为什么？」</p>
+</blockquote>
+<p>このまま、何も聞かないほうがいいんだろうか？</p>
+<blockquote>
+<p>这样子，还是什么都别问比较好吧？</p>
+</blockquote>
+<p><strong>【たえ】</strong>「ほら、言いなさいよ」</p>
+<blockquote>
+<p>「来，告诉我吧」</p>
+</blockquote>
+<p>思いっきり顔が近づけられて、さらにたえさんが詰め寄る。</p>
+<blockquote>
+<p>多惠小姐将脸凑近，向我步步紧逼。</p>
+</blockquote>
+<p><strong>【恭介】</strong>「わぁ、や、やめてください……言います、言いますから」</p>
+<blockquote>
+<p>「哇，等、等一下…我说，我说就是了」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「はいはい、青少年の悩み相談ならいつでもオッケーよ」</p>
+<blockquote>
+<p>「好啦好啦，青少年的烦恼咨询什么的随时都OK哦」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「昨日の夜は……どうしたんですか？」</p>
+<blockquote>
+<p>「昨天晚上…你怎么了？」</p>
+</blockquote>
+<p>言った……言ってしまった。</p>
+<blockquote>
+<p>说出来了…还是说出来了。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「昨日？　べつに普通に夜に家に帰ってきてから寝たけど？」</p>
+<blockquote>
+<p>「昨天？没什么特别的，晚上回家之后就睡着了啊？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「夜に家に帰ってきた？」</p>
+<blockquote>
+<p>「晚上回家了？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「昨日は絶対に出なくちゃいけない授業があってね……そのあと友達と夕食をとったけど？」</p>
+<blockquote>
+<p>「昨天有非去不可的课…之后和朋友吃了晚饭，怎么了？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「じゃ、じゃあ何で昨日はあんなに気合い入ってたんですか？」</p>
+<blockquote>
+<p>「那，那你昨天为什么那么有干劲？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「きあい？」</p>
+<blockquote>
+<p>「干劲？」</p>
+</blockquote>
+<p>わけがわからないと言った様子で、たえさんが首を傾げる。</p>
+<blockquote>
+<p>一副搞不懂的样子，多惠小姐歪了歪头</p>
+</blockquote>
+<p><strong>【たえ】</strong>「あ……洋服のこと？」</p>
+<blockquote>
+<p>「啊…是衣服的事情？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「そ……そうですけど」</p>
+<blockquote>
+<p>「对…就是这个」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「……あ……わかっちゃった」</p>
+<blockquote>
+<p>「…啊…我明白了」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「な……なにがですか？」</p>
+<blockquote>
+<p>「明…明白什么？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「ワタシのこと待ってて、それで寝不足になったんでしょう？」</p>
+<blockquote>
+<p>「你是因为在这等我，所以才睡眠不足吧？」</p>
+</blockquote>
+<p>ばれてる。</p>
+<blockquote>
+<p>被发现了。</p>
+</blockquote>
+<p>こういうときの女性の勘はあなどれない。</p>
+<blockquote>
+<p>这种时候女性的第六感不容小视啊。</p>
+</blockquote>
+<p>というよりオレがお子さますぎて、バレバレだったのか？</p>
+<blockquote>
+<p>或者说是我太孩子气，暴露得太明显了？</p>
+</blockquote>
+<p><strong>【たえ】</strong>「そっか～～ワタシが合コンに行ってると思ったんだ」</p>
+<blockquote>
+<p>「原来如此～～你以为我去联谊了？」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「悪いですか？」</p>
+<blockquote>
+<p>「不可以吗？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「バカね」</p>
+<blockquote>
+<p>「笨蛋」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「……なにがです？」</p>
+<blockquote>
+<p>「…什么笨蛋？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「このまえ君が自分で言ってたじゃない」</p>
+<blockquote>
+<p>「之前不是你自己说的吗」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「だから……なにをです？」</p>
+<blockquote>
+<p>「所以…我说了什么啊？」</p>
+</blockquote>
+<p><strong>【たえ】</strong>「ワタシが合コンに行って、夜に来なかったら嫌だって」</p>
+<blockquote>
+<p>「你说我去联谊，晚上没来的话你会不开心」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「な……」</p>
+<blockquote>
+<p>「什…」</p>
+</blockquote>
+<p>覚えてるのか？</p>
+<blockquote>
+<p>原来记得吗？</p>
+</blockquote>
+<p>じゃあ……あのあとにあったことも全部？</p>
+<blockquote>
+<p>那…那之后发生的事情也全都？</p>
+</blockquote>
+<p><strong>【たえ】</strong>「おじやできてるからよそってくるね」</p>
+<blockquote>
+<p>「粥好了，我去盛过来哦。」</p>
+</blockquote>
+<p>何事もなかったかのように……というよりは少し嬉しそうだったけれど、オレの反応を全く気にしないでたえさんは台所へ向かった。</p>
+<blockquote>
+<p>就像是什么都没发生过一样…或者说看起来有点高兴，多惠小姐完全没在意我的反应，向着厨房走去。</p>
+</blockquote>
+<p><strong>【たえ】</strong>「はい、残さず食べるのよ」</p>
+<blockquote>
+<p>「来，要全部吃完哦」</p>
+</blockquote>
+<p><strong>【恭介】</strong>「う、うん」</p>
+<blockquote>
+<p>「嗯」</p>
+</blockquote>
+<p>なにかと周りのことを片づけた後、たえさんは自分の部屋に戻っていった。</p>
+<blockquote>
+<p>把事情都收拾妥当之后，多惠小姐回自己房间去了。</p>
+</blockquote>
+<p>……あの夜のキスのことは、聞けなかった。</p>
+<blockquote>
+<p>…那晚接吻的事情，没能问出口。</p>
+</blockquote>
+<p>風邪引いてるのと恥ずかしいのとで、身体が熱かったのだからしょうがない。</p>
+<blockquote>
+<p>因为感冒和害羞，身体发热也是没办法的事。</p>
+</blockquote>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

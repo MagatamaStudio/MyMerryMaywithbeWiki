@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MC_C04 · MMM Wiki</title>
+<style>:root{--fg:#1c1c1e;--muted:#6b6b70;--line:#e3e3e6;--accent:#3b5bdb;--bg:#fff;--side:#fafafa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Hiragino Sans","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
+color:var(--fg);background:var(--bg);line-height:1.85;font-size:15px}
+#wrap{display:flex;min-height:100vh}
+nav{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);
+padding:22px 16px;overflow-y:auto;position:sticky;top:0;height:100vh;font-size:13.5px}
+nav a{color:#333;text-decoration:none;display:block;padding:2px 6px;border-radius:4px}
+nav a:hover{background:#ececf1;color:var(--accent)}
+nav h1{font-size:15px;margin:0 0 10px}
+nav h2{font-size:12px;color:var(--muted);margin:16px 0 6px;letter-spacing:.06em;text-transform:uppercase}
+nav ul{padding-left:14px;margin:0}
+nav li{list-style:none}
+main{flex:1;min-width:0;padding:38px 52px 90px;max-width:960px}
+h1{font-size:26px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-top:0}
+h2{font-size:19px;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:16px;margin-top:24px}
+a{color:var(--accent)}
+table{border-collapse:collapse;margin:14px 0;font-size:13.5px;width:100%}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f4f4f7;font-weight:600;white-space:nowrap}
+tr:nth-child(even) td{background:#fcfcfd}
+code{background:#f1f1f4;padding:1px 5px;border-radius:3px;font-size:12.5px}
+details{margin:6px 0;border-left:3px solid var(--line);padding-left:12px}
+summary{cursor:pointer;color:var(--muted);font-size:13px}
+blockquote{margin:12px 0;padding:6px 14px;border-left:3px solid var(--accent);color:#444;background:#fafaff}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+main p{margin:.45em 0}
+main h2+p,main h3+p{margin-top:.2em}
+ul,ol{padding-left:22px}
+.crumb{font-size:12.5px;color:var(--muted);margin-bottom:14px}</style></head><body><div id="wrap">
+<nav><h1>目录</h1>
+<ul>
+<li><a href="../../index.html">首页</a></li>
+<li><a href="../../%E4%BD%9C%E5%93%81/index.html">作品</a></li>
+<li><a href="../../%E5%85%B3%E4%BA%8E%E6%9C%ACwiki.html">关于本 wiki</a></li>
+</ul>
+<h2>章节</h2>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/index.html">章节总览</a>
+<ul>
+<li><a href="../../%E7%AB%A0%E8%8A%82/beginning.html">序章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/append.html">Append story</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/metempsychosis.html">Metempsychosis</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-reu-lease.html">レゥ＆リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-motomi.html">吾妻もとみ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-tae.html">杵築たえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-hitonoe.html">榛名ひとえ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-misao.html">結城みさお</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmm-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-laika.html">ライカ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-lease.html">リース</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-reu.html">レゥ</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-mikagami.html">水上鏡</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-honoka.html">玉村穂乃香</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-yuma.html">篠片由真</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-minori.html">草津みのり</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common1.html">共通剧本 1</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common2.html">共通剧本 2</a></li>
+<li><a href="../../%E7%AB%A0%E8%8A%82/mmmb-common3.html">共通剧本 3</a></li>
+</ul>
+</li>
+</ul>
+<h2>角色</h2>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/index.html">角色一览</a>
+<ul>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B5%A9%E4%BA%BA.html">浩人</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E4%BB%8B.html">恭介</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AC%E3%82%A5.html">レゥ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%81%AD%E5%B9%B3.html">恭平</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%AF%A0%E7%89%87%E7%94%B1%E7%9C%9F.html">篠片由真</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A6%9B%E5%90%8D%E3%81%B2%E3%81%A8%E3%81%88.html">榛名ひとえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%9D%B5%E7%AF%89%E3%81%9F%E3%81%88.html">杵築たえ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%8E%89%E6%9D%91%E7%A9%82%E4%B9%83%E9%A6%99.html">玉村穂乃香</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E7%B5%90%E5%9F%8E%E3%81%BF%E3%81%95%E3%81%8A.html">結城みさお</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AA%E3%83%BC%E3%82%B9.html">リース</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E8%8D%89%E6%B4%A5%E3%81%BF%E3%81%AE%E3%82%8A.html">草津みのり</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B0%B4%E4%B8%8A%E9%8F%A1.html">水上鏡</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%B8%A1%E8%89%AF%E7%80%AC.html">渡良瀬</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%90%BE%E5%A6%BB%E3%82%82%E3%81%A8%E3%81%BF.html">吾妻もとみ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BA%AE.html">亮</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%A9%E3%82%A4%E3%82%AB.html">ライカ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%A0%A1%E9%95%B7%E5%85%88%E7%94%9F.html">校長先生</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%82%B5%E3%83%96.html">サブ</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%81%8B%E3%81%A4%E3%81%8D.html">かつき</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E4%BB%A4.html">令</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E3%83%AD%E3%83%93%E3%83%B3.html">ロビン</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%A4%95%E5%AD%90.html">夕子</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E6%98%A5%E9%83%BD.html">春都</a></li>
+<li><a href="../../%E8%A7%92%E8%89%B2/%E5%85%B6%E4%BB%96%E8%A7%92%E8%89%B2.html">其他角色</a></li>
+</ul>
+</li>
+</ul>
+<h2>其他</h2>
+<ul>
+<li><a href="../../%E7%94%A8%E8%AF%AD/index.html">用语</a></li>
+<li><a href="../../%E6%94%BB%E7%95%A5/index.html">攻略</a></li>
+</ul>
+</nav>
+<main><h1>MC_C04</h1>
+<blockquote>
+<p>所属：<a href="../../%E7%AB%A0%E8%8A%82/epilogue.html">终章</a> ｜ 源文件 <code>MC_C04.txt</code> ｜ 日文 224 行 ｜ 中文 0 行
+｜ 出场：恭平、恭介、レゥ、結城みさお</p>
+</blockquote>
+<blockquote>
+<p>本场景尚无中文译文。</p>
+</blockquote>
+<h2>正文</h2>
+<p><strong>【恭平】</strong>「……辛いのか」</p>
+<p><strong>【恭介】</strong>「……」</p>
+<p><strong>【恭平】</strong>「恭介」</p>
+<p><strong>【恭介】</strong>「質問が漠然としているよ」</p>
+<p><strong>【恭平】</strong>「言葉の通りだよ、今おまえは辛いのか、ってな」</p>
+<p><strong>【恭介】</strong>「何に対して？」</p>
+<p><strong>【恭平】</strong>「自分に対して」</p>
+<p><strong>【恭介】</strong>「なら、大丈夫だよ、辛くない」</p>
+<p><strong>【恭平】</strong>「……嘘はつかなくていいんだぞ。自分の中に閉じ込めるより、外に吐き出した方がいい」</p>
+<p><strong>【恭介】</strong>「オレはそこまで子どもじゃないよ」</p>
+<p><strong>【恭平】</strong>「大人ッてな、そういうのを上手に吐き出す人間のことを言うんだ」</p>
+<p><strong>【恭介】</strong>「……そうなんだ」</p>
+<p><strong>【恭平】</strong>「おまえは、ひとりでかかえすぎなんだよ」</p>
+<p><strong>【恭介】</strong>「……そうかな」</p>
+<p>―今日の電話はアニキからかけてきた。</p>
+<p>それに出たのは亮だ。</p>
+<p>奴は、眠そうな目でオレへの電話を告げると、さっさといなくなった。</p>
+<p>どうやら、男からの電話は興味がないらしい……たとえそれが、滅多にかかってこないオレの肉親からの海外電話だとしても。</p>
+<p><strong>【恭平】</strong>「……オレはおまえに何か間違いをしたのか」</p>
+<p><strong>【恭介】</strong>「珍しいね、アニキが自分のしたことを反省しようとしている」</p>
+<p><strong>【恭平】</strong>「オレだって完璧じゃない。後悔くらいはあるさ」</p>
+<p><strong>【恭介】</strong>「それが……オレに関することだから？」</p>
+<p>アニキは、一瞬言葉が詰まったようだった。</p>
+<p><strong>【恭平】</strong>「……実の肉親を心配しない奴がどこにいる？」</p>
+<p><strong>【恭介】</strong>「いるよ、オヤジとか」</p>
+<p><strong>【恭平】</strong>「オヤジは、一番おまえのことを考えているよ、いつだって」</p>
+<p><strong>【恭介】</strong>「それにしては、オヤジは、連絡をしてきたことがないよ」</p>
+<p><strong>【恭平】</strong>「愛情表現にもバリエーションがあるということを知った方がいい」</p>
+<p><strong>【恭介】</strong>「……そう。今は何してるの？」</p>
+<p><strong>【恭平】</strong>「きっと仕事中さ。いくら親子でも、必要がなきゃ、オレ達は会わないさ。偉い人は偉いことを考えるのが仕事だから、オレにはよくわからん」</p>
+<p>オヤジの声はもう随分聞いていない。</p>
+<p><strong>【恭平】</strong>「それよりもだ、恭介……なんでもいい、なにか気になってることがあったら話してみろ」</p>
+<p><strong>【恭介】</strong>「……いいよ、なにもない」</p>
+<p><strong>【恭平】</strong>「わかりやすい嘘はつくもんじゃない」</p>
+<p><strong>【恭平】</strong>「……少なくとも、オレはお前の味方だよ」</p>
+<p>ずきん、と、その言葉が胸に刺さる。</p>
+<p>その優しい言葉は、同時に限りない残酷さが含んでいるような気がした。</p>
+<p>だから、オレは、そのアニキの言葉に背中を押されるように、唇を開いた。</p>
+<p>その優しさの影に潜んでいる残酷さを問いただすために。</p>
+<p><strong>【恭介】</strong>「あのさ」</p>
+<p><strong>【恭平】</strong>「……なんだ」</p>
+<p><strong>【恭介】</strong>「罪って、どうやって贖うことができるのかな」</p>
+<p>沈黙―アニキは即答しなかった。</p>
+<p>即答もしなければ、逡巡や戸惑いや焦りも見せなかった。</p>
+<p>ただ、無音だけが続いていた。</p>
+<p><strong>【恭介】</strong>「……わかりにくかったかな」</p>
+<p><strong>【恭平】</strong>「いや……大丈夫。言葉を探している」</p>
+<p><strong>【恭介】</strong>「だったら、質問を変えるよ―自分の犯した罪は科学によって贖われるのかな」</p>
+<p><strong>【恭平】</strong>「……恭介」</p>
+<p><strong>【恭介】</strong>「……ねえ」</p>
+<p>昨日の電話と今の電話で―オレはアニキに仕掛けた戦い。</p>
+<p>何一つ具体的なことを言わずに、ゆっくりとアニキを責めあげる。</p>
+<p>しかし、その行為は同時に、自分を罰していることは自覚していた。</p>
+<p>オレが犯した過ち。</p>
+<p>そして、アニキ達は、それをなかったことにするために科学を駆使した。</p>
+<p><strong>【恭介】</strong>「神さまという存在がもしいるとして、その人は、科学によって罪をなかったことにしようとする人間をどう思うんだろうね」</p>
+<p><strong>【恭介】</strong>「もしくは、みずからの形に似せてつくった人間達が、みずから魂のない者を作り出すことをどう思っているんだろう？」</p>
+<p><strong>【恭平】</strong>「……オレ達は神秘学者でも、宗教者でもない」</p>
+<p><strong>【恭介】</strong>「でも、科学者―科学は人を幸せにする。じゃあ、それは罪を帳消しにする現代の免罪符なの？」</p>
+<p><strong>【恭平】</strong>「……レゥのことか」</p>
+<p><strong>【恭介】</strong>「違う、オレ自身のことだよ」</p>
+<p><strong>【恭介】</strong>「それに、レゥはここにいないよ、もう」</p>
+<p><strong>【恭平】</strong>「……え」</p>
+<p><strong>【恭介】</strong>「もう、レゥはここにいない」</p>
+<p><strong>【恭平】</strong>「だから、レゥは……」</p>
+<p><strong>【恭介】</strong>「……うそつき」</p>
+<p>自分の犯した過ちに向かい合わなけりゃいけないとしたら、それはとても辛い行為だと、オレはもうわかっている。</p>
+<p>レゥはもう、ここにいない。</p>
+<p>あの、若葉が濡れた五月雨と共に、オレの前から消えた。</p>
+<p>今、オレのそばにいるのは、レゥという存在を強いられた自動人形だ。</p>
+<p>それを見ると、無言で問い詰められるような錯覚がする。</p>
+<p>『おまえは彼女を殺した』と。</p>
+<p><strong>【恭平】</strong>「恭介、おまえは疲れているんだ……だから少し休めよ……な？」</p>
+<p><strong>【恭介】</strong>「そんな、オレだけ子ども扱いを―」</p>
+<p><strong>【恭介】</strong>「……っく！？」</p>
+<p><strong>【恭平】</strong>「恭介……どうした？」</p>
+<p><strong>【恭介】</strong>「……また……っぐ！」</p>
+<p><strong>【恭平】</strong>「恭介！？」</p>
+<p>全身がしびれるような感覚がする……なんだよこれ？</p>
+<p>受話器を握っている手が震える。</p>
+<p>しまいには握っていることもできなくなり、思わず受話器が手から滑りおちた。</p>
+<p><strong>【恭介】</strong>「……や、やばい……っぐ！」</p>
+<p><strong>【恭平】</strong>「恭介、おい恭介！？」</p>
+<p>しびれと、震えと、そしてさらに全身が軋むような痛みに襲われる。</p>
+<p>オレを支えている骨の全てが、その結合から逃れようと好き勝手な方向に伸びるような感じがする。</p>
+<p><strong>【恭介】</strong>「……があっ！？」</p>
+<p>……あ、だめだ。</p>
+<p>視界すらもおかしい。</p>
+<p>もしかして、オレ……死ぬのかな。</p>
+<p>ようやく神様が迎えに来てくれたのかな。</p>
+<p>オレがしでかした罪を罰するために。</p>
+<p>だったら、少し安心する……だって、ようやく贖うことができるのだから。</p>
+<p>オレは、かすかなうれしさが身を包んでいるのを実感して、うれしくなった。</p>
+<p>罰せられるのがうれしい……なんだよそれ……。</p>
+<p>あ……でも、こんな安らかな感覚……久しぶりかも。</p>
+<p>だって、もしかしたら、またレゥに会えるのかもしれないのだから。</p>
+<p><strong>【レゥ】</strong>「……おにいちゃん」</p>
+<p><strong>【恭平】</strong>「……レゥ、少し離れてろ」</p>
+<p><strong>【レゥ】</strong>「でもでも」</p>
+<p><strong>【恭平】</strong>「いいから。注射を打ったから、もう少しで覚醒するはずだ……恭介、大丈夫か」</p>
+<p>誰かに誘われる声に導かれるようにオレは光を感じた。</p>
+<p>手首を誰かがそっと持っている感覚がする。</p>
+<p>力がはいらない。</p>
+<p>目を動かすこともできない。</p>
+<p>オレはただ、天井に日が差し込んでいる様子を、焦点のずれた瞳でみつめるしかなかった。</p>
+<p><strong>【恭平】</strong>「……オレの声が聞こえるか」</p>
+<p><strong>【恭介】</strong>「アニキ……？」</p>
+<p><strong>【恭平】</strong>「そうだ」</p>
+<p>アニキは少しうれしそうに、くしゃくしゃとオレの頭を撫でた。</p>
+<p><strong>【恭介】</strong>「どうして……ここに……」</p>
+<p><strong>【恭平】</strong>「オレは、お前の危機だったら、地球の裏側にいようともすぐ駆けつけるさ」</p>
+<p><strong>【恭介】</strong>「……二時間でこれたの？」</p>
+<p><strong>【恭平】</strong>「すまん……あれは、さすがに無理だった」</p>
+<p><strong>【恭介】</strong>「……うそつき」</p>
+<p><strong>【恭平】</strong>「そう決めつけるなよ。次回こそ、な」</p>
+<p><strong>【恭介】</strong>「……」</p>
+<p><strong>【恭平】</strong>「今、注射を打った。だからすぐに、お前の身体はもとに戻る」</p>
+<p><strong>【恭介】</strong>「すぐって……どれくらい？」</p>
+<p><strong>【恭平】</strong>「タイレルの科学力を舐めるなよ。あと数分から数十分といったところだな」</p>
+<p><strong>【恭介】</strong>「……また、科学で人の運命を変えようとしたんだ」</p>
+<p><strong>【恭平】</strong>「オレは、恭介のためだったら、神に背き、悪魔を騙してみせるさ」</p>
+<p><strong>【恭介】</strong>「たとえ、オレがそこまでしてほしくなくても？」</p>
+<p><strong>【恭平】</strong>「……さあな。さ、これ以上の無駄話はおしまいだ。もう少しだけ応急処置の続きをさせてくれ」</p>
+<p><strong>【恭介】</strong>「……っつ」</p>
+<p>ぼやけた視界で、自分の腕をなんとか見ると、アニキがまた注射している。</p>
+<p>注射は、正直行って、あまり好きじゃない。</p>
+<p>だからこそ、何をされているか、目を離すことができない。</p>
+<p>しかし、オレは別の理由で、オレの腕を凝視していた。</p>
+<p><strong>【恭介】</strong>「……アニキ」</p>
+<p><strong>【恭平】</strong>「いいから静かに」</p>
+<p><strong>【恭介】</strong>「……」</p>
+<p>アニキは注射をしている。</p>
+<p>その注射器の中身は、緑色をした液体だった。</p>
+<p>それってまるで―</p>
+<p><strong>【恭平】</strong>「今の注射の効き目を確認したら、また二本ほど打つぞ。ピンクとブルーのものをな」</p>
+<p><strong>【恭介】</strong>「アニキ……今のって……」</p>
+<p><strong>【恭平】</strong>「今はなにも考えずに寝てろ……大丈夫だ」</p>
+<p><strong>【恭介】</strong>「……っつ」</p>
+<p><strong>【恭平】</strong>「おまえは、絶対に死なせないから」</p>
+<p><strong>【恭介】</strong>「……アニキ…………」</p>
+<p>その言葉を最後に、また意識が混濁して、落ちるように眠りに落ちていった……。</p>
+<p>それからしばらくの間、オレは布団で寝る日々が続いた。</p>
+<p>アニキは毎日、定期的に例の注射をしていた。</p>
+<p>しかし、そんなことをされても元気になるような感覚はなく、また実際、そんなオレの気持ちを汲み取るかのように身体の軋みは収まるようなことはなかった。</p>
+<p>奇妙なことだけど、オレはそんな現実に安堵しているのかもしれない。</p>
+<p>この軋みは、オレ自身の犯した罪を忘れさせないための拘束具のように思えたから。</p>
+<p>『彼女』は定期的にオレのまわりをうろうろしていた。</p>
+<p>あんまりな話だけど、会話らしい会話はできなかった。</p>
+<p>たとえ、彼女に優しく接しても、過去が清算されるとは到底思えないから。</p>
+<p>それに、どうしても、彼女の存在が生きているとは思えなかったから。</p>
+<p>もう、消え去った存在を無様にコピーするだけの存在にしか、オレは見ることができない。</p>
+<p>アニキは、そんなオレの態度に何も言ってこなかった。</p>
+<p>それよりも、オレの健康状態にしか関心がないようにも見えた。</p>
+<p>そして、いつかの電話―オレが何を、どこまで知っているのかすら話題にのぼることもない。</p>
+<p>オレはそんな扱いを受けて、少しだけ寂しかった。</p>
+<p>だって、叱責に値する人間ですらないと感じるしかなかったから。</p>
+<p>オレは、もうこの部屋からでなくなって数日が経とうとしている。</p>
+<p>オレにとっての世界は、もうこの部屋しかないのかもしれない。</p>
+<p>そして、オレにとって外の世界はアニキと『彼女』、そしてそれでもオレを訪ねてくる者―みさおちゃんだけだ。</p>
+<p><strong>【みさお】</strong>「……今年は雨が降らないね」</p>
+<p><strong>【みさお】</strong>「結構晴れの日が続いてる……そう思わない、恭介？」</p>
+<p><strong>【恭介】</strong>「……そうだね」</p>
+<p><strong>【みさお】</strong>「これならすぐに行けるかもね」</p>
+<p><strong>【恭介】</strong>「どこに？」</p>
+<p><strong>【みさお】</strong>「やだ、忘れちゃったの。梅雨明け宣言がされたらすぐに海に行く話」</p>
+<p><strong>【恭介】</strong>「……ああ、忘れてた」</p>
+<p><strong>【みさお】</strong>「……もう」</p>
+<p>みさおちゃんは、窓際に立って外を眺めている。</p>
+<p>その後ろ姿は、日差しを浴びて少し輝いていた。</p>
+<p>オレの素っ気ない言葉に振り向いた彼女は意外なことに微笑んでいた。</p>
+<p>それが少し辛く、少しだけ安堵する。</p>
+<p>彼女の表情はどことなく、死にゆく者に対する安らぎを与えたように思えたから。</p>
+<p>オレは罪に対する報いを待つしか、望みはないのかもしれない。</p>
+<p><strong>【みさお】</strong>「調子はどう？」</p>
+<p><strong>【恭介】</strong>「いつもどおり」</p>
+<p><strong>【みさお】</strong>「そっか……残念」</p>
+<p><strong>【恭介】</strong>「違うよ」</p>
+<p>みさおちゃんは、少し不思議そうな顔をした。</p>
+<p>オレはそっと微笑んで、彼女を見つめた。</p>
+<p><strong>【恭介】</strong>「ホントは、立ってどこまでも歩けるような気がする。けど、まわりがオレを病人にしたがってる」</p>
+<p><strong>【みさお】</strong>「無理しないで……私のためにも」</p>
+<p><strong>【恭介】</strong>「……ごめん」</p>
+<p><strong>【みさお】</strong>「ううん」</p>
+<p>そっと布団から手を出して、みさおちゃんの手に触れた。</p>
+<p>彼女はそれを拒否することもなく、自分の指を絡ませた。</p>
+<p>彼女の手は温かかった。</p>
+<p>おかしな話だけど、みさおちゃんと手を繋ぎながらなにかを共有していたのかもしれない。</p>
+<p>世界でオレ達しか抱いていない、罪の意識―魂の無き者を結果的にあやめてしまった事を。</p>
+<p><strong>【恭介】</strong>「……みさおちゃん、ひとつ聞きたいことがあるんだ、いい？」</p>
+<p><strong>【みさお】</strong>「……海に行く時の水着だったら、まだ決めてない。恭介はどういうのが好き？」</p>
+<p><strong>【恭介】</strong>「悪いけど違うよ……君は……」</p>
+<p><strong>【恭介】</strong>「……いや、いいや。ごめん」</p>
+<p><strong>【みさお】</strong>「やだ、いいかけたならちゃんと言ってよ」</p>
+<p><strong>【恭介】</strong>「……本当にいいんだ」</p>
+<p><strong>【みさお】</strong>「言って」</p>
+<p><strong>【恭介】</strong>「……」</p>
+<p>彼女の瞳は、真剣だった。</p>
+<p>その瞳に押し切られるようにして、ホントは言うべきではないことを自覚しながら、口を開いていた。</p>
+<p><strong>【恭介】</strong>「みさおちゃん……」</p>
+<p><strong>【みさお】</strong>「ん……？」</p>
+<p><strong>【恭介】</strong>「今も重い？」</p>
+<p><strong>【みさお】</strong>「……なにが？」</p>
+<p><strong>【恭介】</strong>「君が昔……レプリスを殺したという、罪を」</p>
+<p><strong>【みさお】</strong>「……え？」</p>
+<p>―躊躇した理由は、ひとつ。</p>
+<p>それは、互いの罪の意識を共有しているとは言っても、彼女にまで、その辛い記憶を思い起こすのは酷だと思ったから。</p>
+<p>みさおちゃんの瞳は戸惑いの表情に変わっていた。</p>
+<p>しかし、決して逃げ出す素振りだけはなかった。</p>
+<p>そして、ふっと微笑んだ彼女の表情は、どこか大人びて見えた。</p>
+<p><strong>【みさお】</strong>「……どうしてそんなことを聞くの？」</p>
+<p>言葉には、決して責めている感じはない。</p>
+<p>その証として、彼女は繋がっている手を優しく握り締めてくれた。</p>
+<p><strong>【恭介】</strong>「ごめん、やっぱり言うべきじゃなかったね」</p>
+<p><strong>【みさお】</strong>「一度発した言葉は取り返すことはできないよ……ただ、私はどうしてそう思ったのか、知りたいだけ」</p>
+<p><strong>【恭介】</strong>「……みさおちゃん」</p>
+<p><strong>【みさお】</strong>「教えて、恭介」</p>
+<p>彼女が手に力を入れる代わりに、オレの手の力がゆっくりと抜けてゆく。</p>
+<p>そして、オレは改めて、彼女の瞳を見つめた。</p>
+<p><strong>【恭介】</strong>「だって……オレは」</p>
+<p><strong>【恭介】</strong>「オレは、きっと、レゥを殺したのだから」</p>
+<p><strong>【みさお】</strong>「……え？」</p>
+<p>今まで、何千回とめぐらせた想いを、初めて口に出した。</p>
+<p>オレと同じ境遇の彼女の前で。</p>
+<p>この世界で、彼女だけが、この気持ちを受け止めてくれると信じて。</p>
+<hr />
+<!-- 待补充：场景概要 / 选择支 / BGM / 立绘 -->
+</main></div></body></html>

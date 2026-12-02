@@ -1,0 +1,70 @@
+site_name: My Merry May / My Merry May be Wiki
+site_description: KID《My Merry May》/《My Merry May be》剧情资料
+docs_dir: docs
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - 首页: index.md
+  - 作品: 作品/index.md
+  - 关于本 wiki: 关于本wiki.md
+  - 章节:
+      - 章节总览: 章节/index.md
+      - 序章: 章节/beginning.md
+      - Append story: 章节/append.md
+      - Metempsychosis: 章节/metempsychosis.md
+      - 终章: 章节/epilogue.md
+      - レゥ＆リース: 章节/mmm-reu-lease.md
+      - 吾妻もとみ: 章节/mmm-motomi.md
+      - 杵築たえ: 章节/mmm-tae.md
+      - 榛名ひとえ: 章节/mmm-hitonoe.md
+      - 結城みさお: 章节/mmm-misao.md
+      - 共通剧本 1: 章节/mmm-common1.md
+      - 共通剧本 2: 章节/mmm-common2.md
+      - ライカ: 章节/mmmb-laika.md
+      - リース: 章节/mmmb-lease.md
+      - レゥ: 章节/mmmb-reu.md
+      - 水上鏡: 章节/mmmb-mikagami.md
+      - 玉村穂乃香: 章节/mmmb-honoka.md
+      - 篠片由真: 章节/mmmb-yuma.md
+      - 草津みのり: 章节/mmmb-minori.md
+      - 共通剧本 1: 章节/mmmb-common1.md
+      - 共通剧本 2: 章节/mmmb-common2.md
+      - 共通剧本 3: 章节/mmmb-common3.md
+  - 角色:
+      - 角色一览: 角色/index.md
+      - 浩人: 角色/浩人.md
+      - 恭介: 角色/恭介.md
+      - レゥ: 角色/レゥ.md
+      - 恭平: 角色/恭平.md
+      - 篠片由真: 角色/篠片由真.md
+      - 榛名ひとえ: 角色/榛名ひとえ.md
+      - 杵築たえ: 角色/杵築たえ.md
+      - 玉村穂乃香: 角色/玉村穂乃香.md
+      - 結城みさお: 角色/結城みさお.md
+      - リース: 角色/リース.md
+      - 草津みのり: 角色/草津みのり.md
+      - 水上鏡: 角色/水上鏡.md
+      - 渡良瀬: 角色/渡良瀬.md
+      - 吾妻もとみ: 角色/吾妻もとみ.md
+      - 亮: 角色/亮.md
+      - ライカ: 角色/ライカ.md
+      - 校長先生: 角色/校長先生.md
+      - サブ: 角色/サブ.md
+      - かつき: 角色/かつき.md
+      - 令: 角色/令.md
+      - ロビン: 角色/ロビン.md
+      - 夕子: 角色/夕子.md
+      - 春都: 角色/春都.md
+      - 其他角色: 角色/其他角色.md
+  - 用语: 用语/index.md
+  - 攻略: 攻略/index.md
